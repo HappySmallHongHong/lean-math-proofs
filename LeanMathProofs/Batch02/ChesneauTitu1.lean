@@ -1,0 +1,48 @@
+import Mathlib.Data.Real.Basic
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ring
+
+/-!
+Christophe Chesneau, JCSAM 8(2) (2026), pp.217–223, DOI 10.37418/jcsam.8.2.5.
+Theorem 2.1.
+https://www.research-publication.com/jcsam/uploads/papers/vol-08/iss-02/JCSAM-2026-N02-05.pdf
+-/
+namespace ChesneauTitu1
+
+private theorem step (a b c k : ℝ) (ha : 0<a) (hb : 0<b) (hc : 0<c) (hk : 0<k) :
+    2*a^2/(k+1)-(a*(b+k*c))/(k+1)^2 ≤ a^3/(b+k*c) := by
+  have hK : 0<k+1 := by positivity
+  have hD : 0<b+k*c := by positivity
+  have hgap : a^3/(b+k*c) - (2*a^2/(k+1)-(a*(b+k*c))/(k+1)^2) =
+      a*((k+1)*a-(b+k*c))^2/((k+1)^2*(b+k*c)) := by
+    field_simp [ne_of_gt hD,ne_of_gt hK]
+    ring
+  have hn : 0 ≤ a*((k+1)*a-(b+k*c))^2/((k+1)^2*(b+k*c)) := by positivity
+  rw [← hgap] at hn
+  linarith
+
+theorem solution (a b c k : ℝ) (ha : 0<a) (hb : 0<b) (hc : 0<c) (hk : 0<k) :
+    (a^2+b^2+c^2)/(k+1) ≤
+      a^3/(b+k*c)+b^3/(c+k*a)+c^3/(a+k*b) := by
+  have hK : 0<k+1 := by positivity
+  have h1 := step a b c k ha hb hc hk
+  have h2 := step b c a k hb hc ha hk
+  have h3 := step c a b k hc ha hb hk
+  have hs : 0≤a^2+b^2+c^2-a*b-b*c-c*a := by
+    nlinarith [sq_nonneg (a-b),sq_nonneg (b-c),sq_nonneg (c-a)]
+  have hden : 0≤(k+1)*(a^2+b^2+c^2)-((a*(b+k*c))+(b*(c+k*a))+(c*(a+k*b))) := by
+    have hp := mul_nonneg (show 0≤k+1 by positivity) hs
+    nlinarith only [hp]
+  have hi : (2*a^2/(k+1)-(a*(b+k*c))/(k+1)^2)+(2*b^2/(k+1)-(b*(c+k*a))/(k+1)^2)+(2*c^2/(k+1)-(c*(a+k*b))/(k+1)^2) -
+      (a^2+b^2+c^2)/(k+1) =
+      ((k+1)*(a^2+b^2+c^2)-((a*(b+k*c))+(b*(c+k*a))+(c*(a+k*b))))/(k+1)^2 := by
+    field_simp [ne_of_gt hK]
+    ring
+  have hn := div_nonneg hden (sq_nonneg (k+1))
+  rw [← hi] at hn
+  linarith
+
+#print axioms solution
+end ChesneauTitu1
