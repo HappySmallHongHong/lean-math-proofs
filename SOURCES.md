@@ -1,5 +1,7 @@
 # Sources, statement correspondence and search notes
 
+**Batch 13:** [60 additional source and proof records](Batch13/README.md). Bounded public screening, source correspondence and actual strict verification; independently checked local corrections indexed in [Errata](Errata/README.md).
+
 **Batch 12:** [60 additional source and proof records](Batch12/README.md). Bounded public screening, source correspondence and actual strict verification; independently checked local corrections indexed in [Errata](Errata/README.md).
 
 **Batch 11:** [60 additional source and proof records](Batch11/README.md). Bounded public screening, source correspondence and actual strict verification; independently checked local corrections indexed in [Errata](Errata/README.md).
