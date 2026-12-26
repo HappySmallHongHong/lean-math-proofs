@@ -219,3 +219,26 @@ SHA256 3e8f444b80719cc32098a119f7096e865a31b662c337e6eec89561c1b30eab5d
 'OrientedBondle.model' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OrientedBondle.actualNontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
 EXIT=0
+
+=== Errata/WitkowskiSineMeanSign.lean ===
+SHA256 57adcb9d039d17cc49259b6f0acb0dba8da5939e41f73fed017bbd50e8f76088
+'WitkowskiSineMeanSign.printed_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitkowskiSineMeanSign.corrected_eq_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitkowskiSineMeanSign.corrected_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/CruxMA96Radius.lean ===
+SHA256 15c23021cb7c8c162a07297c747355a846cfbbb418f33d408fa199b4f0c937ac
+'CruxMA96Radius.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CruxMA96Radius.corrected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CruxMA96Radius.exists_corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CruxMA96Radius.negative_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CruxMA96Radius.coincident_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/JakseticSteffensenInterval.lean ===
+SHA256 f5f3c170133eef32a8152ad73ef42110655862c27c136eea638aff67feebf4ba
+'JakseticSteffensenInterval.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JakseticSteffensenInterval.full_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JakseticSteffensenInterval.printed_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

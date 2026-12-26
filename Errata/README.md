@@ -34,6 +34,9 @@ During formalization we sometimes encounter a precisely stated mathematical erro
 | [Abi-Khuzam (2000), Proposition 2](AbiKhuzam-2000-Equality.md) | Nonnegative equality clause omits zero cases / 非负情形遗漏零边界等号 | Exact counterexample and corrected iff all strictly positive entries are equal |
 | [Symmetry (2021), affine singquandle Example 1](AffineBondle-2021-Examples1-2.md) | Missing coefficient condition / 缺失参数条件 | Mod5 counterexample and exact field product condition; prior mathematical correction credited |
 | [Symmetry (2021), affine bondle Example 2](AffineBondle-2021-Examples1-2.md) | Restriction fails for permitted trivial quandle / 平凡拟群反例 | Mod5 counterexample and exact field condition including α=1 |
+| [Witkowski (2015), Theorem 10.2 Eq. (23)](Witkowski-2015-SineMeanSign.md) | Inconsistent sign in sine mean / 分子绝对值与正弦参数符号不一致 | Exact sign counterexample and repaired symmetric two-sided bound |
+| [Crux MA96(b) (2020 problem, 2021 solution)](Crux-2020-MA96-Radius.md) | Radius missing absolute value for negative ordinates / 负纵坐标时半径缺绝对值 | Correct radius, exact characterization and existence; coincident points clarified |
+| [Jakšetić–Pečarić (2015), Theorem 5 Eq. (9)](JakseticPecaric-2015-Theorem5.md) | Reversed endpoints make mass interval empty / 测度区间端点反写 | Exact Dirac counterexample and corrected finite-measure inequality |
 
 [Verification logs and SHA-256](VERIFICATION.txt). Several notes link already-counted modules (including Batch09 CausalSite and ReferentialSuccess). The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
 
