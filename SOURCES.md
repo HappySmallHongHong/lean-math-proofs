@@ -1,5 +1,7 @@
 # Sources, statement correspondence and search notes
 
+**Batch 05:** [60 additional source and proof records](Batch05/README.md). Includes precise scope, public prior-art exclusions and lightweight independent review.
+
 **Batch 04:** [60 additional source and proof records and one replacement](Batch04/README.md). [Later Batch 03 public prior-art correction](Batch04/PRIOR_ART_UPDATE.md).
 
 **Batch 03:** [60 additional source and proof records](Batch03/README.md).

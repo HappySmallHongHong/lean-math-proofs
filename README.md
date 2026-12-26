@@ -4,14 +4,14 @@
 
 This is a personal learning project initiated by an undergraduate student. The project explores independently encoded, publicly sourced mathematics problems, journal propositions and specialized axiomatic systems using Lean 4 with Mathlib. The formalization and debugging are AI-assisted; the repository documents the actual machine checks and the sources of the mathematical problems.
 
-> **Disclaimer:** This is an exploratory learning project, not a peer-reviewed mathematical publication. We do not claim to have discovered new mathematics or to have produced the world's first formalizations. Public searches did not locate matching existing Lean proofs for the selected statements, but these searches are not complete and do not establish priority. Mechanical proof checking verifies the precise formal statements in the files, not automatically that every informal source was encoded without error. Please independently review the statement-to-source correspondence and report issues. The original problems and mathematical ideas remain credited to their respective sources; the formalizations are AI-assisted.
+> **Disclaimer:** This is an exploratory learning project, not a peer-reviewed mathematical publication. We do not claim to have discovered new mathematics or to have produced the world's first formalizations. Bounded public searches did not locate matching existing Lean statements or proofs for the qualifying candidates, but these searches are not complete and do not establish priority. Mechanical proof checking verifies the precise formal statements in the files, not automatically that every informal source was encoded without error. Please independently review the statement-to-source correspondence and report issues. The original problems and mathematical ideas remain credited to their respective sources; the formalizations are AI-assisted.
 
 ## What is included
 
-- **202 checked modules (200 qualifying candidates after the documented public screening):** first batch 20 problems; [second batch 60 modules](Batch02/README.md) (20 competition/published-sheet problems, 20 journal mathematical propositions, and 20 specialized axiomatic-system studies), plus one replacement contest problem after the stricter Batch 01 recheck; [third batch 60 modules](Batch03/README.md) (20 publicly sourced problems, 20 journal propositions, and 20 specialized axiomatic-system studies); [fourth batch 60 modules](Batch04/README.md) (20 publicly sourced problems, 20 journal propositions and 20 specialized axiomatic-system studies), plus one replacement journal proposition after the Batch 03 rescreen. Axioms are explicit assumptions, not newly asserted global axioms; the studies verify derived consequences and concrete models.
+- **262 checked modules (260 qualifying candidates after the documented public screening):** first batch 20 problems; [second batch 60 modules](Batch02/README.md) (20 competition/published-sheet problems, 20 journal mathematical propositions, and 20 specialized axiomatic-system studies), plus one replacement contest problem after the stricter Batch 01 recheck; [third batch 60 modules](Batch03/README.md) (20 publicly sourced problems, 20 journal propositions, and 20 specialized axiomatic-system studies); [fourth batch 60 modules](Batch04/README.md) (20 publicly sourced problems, 20 journal propositions and 20 specialized axiomatic-system studies), plus one replacement journal proposition after the Batch 03 rescreen; [fifth batch 60 modules](Batch05/README.md) (20 publicly sourced problems, 20 journal propositions and 20 specialized axiomatic-system studies). Axioms are explicit assumptions, not newly asserted global axioms; the studies verify derived consequences and concrete models.
 - Source links, mathematical restatements, proof outlines, and the scope/limitations of prior-formalization searches in [SOURCES.md](SOURCES.md).
-- Verification records, theorem axiom reports and SHA-256 hashes: [Batch 01](VERIFICATION.txt), [Batch 02](Batch02/VERIFICATION.txt), [Batch 03](Batch03/VERIFICATION.txt), [Batch 04](Batch04/VERIFICATION.txt).
-- Individual source correspondence and public prior-formalization screening for the new modules: [Batch 02 source index](Batch02/README.md), [Batch 03 source index](Batch03/README.md), [Batch 04 source index](Batch04/README.md).
+- Verification records, theorem axiom reports and SHA-256 hashes: [Batch 01](VERIFICATION.txt), [Batch 02](Batch02/VERIFICATION.txt), [Batch 03](Batch03/VERIFICATION.txt), [Batch 04](Batch04/VERIFICATION.txt), [Batch 05](Batch05/VERIFICATION.txt).
+- Individual source correspondence and public prior-formalization screening for the new modules: [Batch 02 source index](Batch02/README.md), [Batch 03 source index](Batch03/README.md), [Batch 04 source index](Batch04/README.md), [Batch 05 source index](Batch05/README.md).
 - A pinned Lean and Mathlib environment. No `sorry`, user-defined axioms, or `native_decide` in the completed proofs.
 
 ## First 20 problems / 首批 20 题
@@ -59,6 +59,12 @@ See the [source, proof and lightweight review index](Batch03/README.md). All acc
 
 [Source, proof and lightweight review index](Batch04/README.md). Each included module receives source correspondence, bounded public novelty screening, strict Lean compilation, dependency auditing and integrated build verification.
 
+## Fifth batch / 第五批 60 项
+
+[Source, proof and lightweight review index](Batch05/README.md). The accepted modules have been individually checked in the pinned environment, screened against public Lean material (including unfinished exact declarations), and built in the combined project. Candidates discovered to overlap with previous public Lean work were replaced rather than counted. The journal group includes a precisely scoped correction to the published reverse direction of Zhang–Xi Theorem 3.8, with a checked counterexample.
+
+第五批继续20道竞赛题、20条期刊命题、20种专门公理体系，逐项轻量审核和严格复验，保守排除已出现的公开精确或近同形式化。
+
 ## Reproduce
 
 Install [Lean via elan](https://lean-lang.org/), then from the repository root:
@@ -76,4 +82,4 @@ Lean version: `leanprover/lean4:v4.19.0`. Mathlib is pinned at commit `c44e0c8ee
 
 这是一个由大学本科生发起的个人学习项目，尝试把公开竞赛题、数学问题改写成 Lean 4 的严格形式化证明。源码由 AI 辅助编写与调试，同时记录题源、自然语言说明和实际机器验证结果。
 
-**免责声明：** 本仓库仅用于学习和探索，不代表经过同行评审的学术成果，不宣称数学原创突破，也不宣称全球首次形式化。虽然筛选时未检索到完全匹配的既有 Lean 证明，但公开检索并不穷尽所有资料。Lean 检查通过表明形式化后的精确定理成立，不能自动保证原题与形式化表述不存在偏差。欢迎独立复核并提出错误或改进意见。题目及相关数学思想归原作者或发布机构，形式化过程使用 AI 辅助。
+**免责声明：** 本仓库仅用于学习和探索，不代表经过同行评审的学术成果，不宣称数学原创突破，也不宣称全球首次形式化。虽然筛选时未检索到完全匹配的既有公开 Lean 陈述或证明（包含未完成证明），但公开检索并不穷尽所有资料。Lean 检查通过表明形式化后的精确定理成立，不能自动保证原题与形式化表述不存在偏差。欢迎独立复核并提出错误或改进意见。题目及相关数学思想归原作者或发布机构，形式化过程使用 AI 辅助。
