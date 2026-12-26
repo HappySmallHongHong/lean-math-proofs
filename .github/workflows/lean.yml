@@ -11,6 +11,8 @@ on:
       - 'lakefile.toml'
       - 'lake-manifest.json'
       - 'check.sh'
+      - 'CATALOG.csv'
+      - 'generate_catalog.py'
       - '.github/workflows/lean.yml'
   workflow_dispatch:
     inputs:
@@ -35,6 +37,8 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
+      - name: Check catalogue coverage and recorded SHA-256
+        run: python3 generate_catalog.py . --check
       - name: Set up the pinned Lean toolchain
         uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64 # v1.7.0
         with:
