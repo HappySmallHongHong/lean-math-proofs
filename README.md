@@ -8,10 +8,10 @@ This is a personal learning project initiated by an undergraduate student. The p
 
 ## What is included
 
-- **262 checked modules (260 qualifying candidates after the documented public screening):** first batch 20 problems; [second batch 60 modules](Batch02/README.md) (20 competition/published-sheet problems, 20 journal mathematical propositions, and 20 specialized axiomatic-system studies), plus one replacement contest problem after the stricter Batch 01 recheck; [third batch 60 modules](Batch03/README.md) (20 publicly sourced problems, 20 journal propositions, and 20 specialized axiomatic-system studies); [fourth batch 60 modules](Batch04/README.md) (20 publicly sourced problems, 20 journal propositions and 20 specialized axiomatic-system studies), plus one replacement journal proposition after the Batch 03 rescreen; [fifth batch 60 modules](Batch05/README.md) (20 publicly sourced problems, 20 journal propositions and 20 specialized axiomatic-system studies). Axioms are explicit assumptions, not newly asserted global axioms; the studies verify derived consequences and concrete models.
+- **322 checked modules (320 qualifying candidates after the documented public screening):** first batch 20 problems; [second batch 60 modules](Batch02/README.md) (20 competition/published-sheet problems, 20 journal mathematical propositions, and 20 specialized axiomatic-system studies), plus one replacement contest problem after the stricter Batch 01 recheck; [third batch 60 modules](Batch03/README.md) (20 publicly sourced problems, 20 journal propositions, and 20 specialized axiomatic-system studies); [fourth batch 60 modules](Batch04/README.md) (20 publicly sourced problems, 20 journal propositions and 20 specialized axiomatic-system studies), plus one replacement journal proposition after the Batch 03 rescreen; [fifth batch 60 modules](Batch05/README.md) (20 publicly sourced problems, 20 journal propositions and 20 specialized axiomatic-system studies); [sixth batch 60 modules](Batch06/README.md) (same categories). Axioms are explicit assumptions, not newly asserted global axioms; the studies verify derived consequences and concrete models.
 - Source links, mathematical restatements, proof outlines, and the scope/limitations of prior-formalization searches in [SOURCES.md](SOURCES.md).
-- Verification records, theorem axiom reports and SHA-256 hashes: [Batch 01](VERIFICATION.txt), [Batch 02](Batch02/VERIFICATION.txt), [Batch 03](Batch03/VERIFICATION.txt), [Batch 04](Batch04/VERIFICATION.txt), [Batch 05](Batch05/VERIFICATION.txt).
-- Individual source correspondence and public prior-formalization screening for the new modules: [Batch 02 source index](Batch02/README.md), [Batch 03 source index](Batch03/README.md), [Batch 04 source index](Batch04/README.md), [Batch 05 source index](Batch05/README.md).
+- Verification records, theorem axiom reports and SHA-256 hashes: [Batch 01](VERIFICATION.txt), [Batch 02](Batch02/VERIFICATION.txt), [Batch 03](Batch03/VERIFICATION.txt), [Batch 04](Batch04/VERIFICATION.txt), [Batch 05](Batch05/VERIFICATION.txt), [Batch 06](Batch06/VERIFICATION.txt).
+- Individual source correspondence and public prior-formalization screening for the new modules: [Batch 02 source index](Batch02/README.md), [Batch 03 source index](Batch03/README.md), [Batch 04 source index](Batch04/README.md), [Batch 05 source index](Batch05/README.md), [Batch 06 source index](Batch06/README.md).
 - A pinned Lean and Mathlib environment. No `sorry`, user-defined axioms, or `native_decide` in the completed proofs.
 
 ## First 20 problems / 首批 20 题
@@ -64,6 +64,12 @@ See the [source, proof and lightweight review index](Batch03/README.md). All acc
 [Source, proof and lightweight review index](Batch05/README.md). The accepted modules have been individually checked in the pinned environment, screened against public Lean material (including unfinished exact declarations), and built in the combined project. Candidates discovered to overlap with previous public Lean work were replaced rather than counted. The journal group includes a precisely scoped correction to the published reverse direction of Zhang–Xi Theorem 3.8, with a checked counterexample.
 
 第五批继续20道竞赛题、20条期刊命题、20种专门公理体系，逐项轻量审核和严格复验，保守排除已出现的公开精确或近同形式化。
+
+## Sixth batch / 第六批 60 项
+
+[Source, proof and lightweight review index](Batch06/README.md). The 60 selected precise mathematical targets are independently sourced, publicly screened, strictly compiled and integrated. The separately checked errata notes and proof companions are not counted twice. Prior public declarations that overlap the candidate exact proposition were conservatively excluded or replaced.
+
+第六批继续20道公开竞赛题、20条有刊物来源的数学命题及20种专门公理体系。对论文中的确证错误另立勘误目录，明确原命题、反例、修正范围与真实验证。
 
 ## Independently checked errata / 独立论文勘误
 

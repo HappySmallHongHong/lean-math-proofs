@@ -1,5 +1,7 @@
 # Sources, statement correspondence and search notes
 
+**Batch 06:** [60 additional source and proof records](Batch06/README.md); [independently verified mathematical corrections](Errata/README.md) are separately indexed and not double counted.
+
 **Batch 05:** [60 additional source and proof records](Batch05/README.md). Includes precise scope, public prior-art exclusions and lightweight independent review.
 
 **Batch 04:** [60 additional source and proof records and one replacement](Batch04/README.md). [Later Batch 03 public prior-art correction](Batch04/PRIOR_ART_UPDATE.md).
