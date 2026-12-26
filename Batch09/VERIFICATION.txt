@@ -1,0 +1,380 @@
+Batch 09 verification — 2026-12-26 (Asia/Shanghai)
+Lean 4.19.0 compiler 6caaee842e94; Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b.
+60 independent strict source checks, 133 audited theorem/definition declarations. Each was run using lake env lean -DwarningAsError=true and the report contains only standard Lean axioms or none. The complete 502-module main project built with lake build EXIT=0.
+Light independent review: source correspondence, bounded public prior-art checks, actual strict compilation and dependency audit. No admitted proof, user global axiom or native_decide. Separate errata companions are audited in ../Errata/VERIFICATION.txt and not counted as main modules.
+
+=== LeanMathProofs/Batch09/BMO1999R1Q1.lean ===
+SHA256 f869ce2fa6d19f0abd9371e8f4f4d8bb66a5e4e57b22b98fc2d1a8d2ae224c9c
+'Lean60.Batch09.BMO1999R1Q1.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/BMO1999R1Q3.lean ===
+SHA256 4198660d152185b6e9d29cc39b906a169e463abc732718997217c2c85be2fc37
+'Lean60.Batch09.BMO1999R1Q3.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/BMO2000R1Q4.lean ===
+SHA256 7348ae3c34bc475cdaa7293ca07a185842856f276bf2289b66ba872e0ab4aced
+'Lean60.Batch09.BMO2000R1Q4.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/BMO2001DecR1Q1.lean ===
+SHA256 00be1775121285cbf37cf85894f3a26c7a78b964ab8813421749d6844eb10c37
+'Lean60.Batch09.BMO2001DecR1Q1.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/BMO2001JanR1Q1.lean ===
+SHA256 13c84e47a9a35f9a5ab4609ea28cde4f5990e53a2bea036d2bb22006e9618f28
+'Lean60.Batch09.BMO2001JanR1Q1.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/BMO2001JanR1Q4.lean ===
+SHA256 2773253124d714ce2883daee75f6ab48048c02619dbf9beaeb9201e5503ac250
+'Lean60.Batch09.BMO2001JanR1Q4.correspondence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lean60.Batch09.BMO2001JanR1Q4.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/BMO2003R1Q4.lean ===
+SHA256 716a1fc26518c8606a24874885fa38cc99b5b3157a9c4ea6fabf4657ab85b542
+'Lean60.Batch09.BMO2003R1Q4.mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lean60.Batch09.BMO2003R1Q4.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/BooleanLikeAlgebra.lean ===
+SHA256 d77274d637a41eb985c47cc1c0031c17c797872b54e453f1bff0ba5a15a7a8f4
+'Batch09.BooleanLikeAlgebra.separatedConstants' depends on axioms: [propext]
+'Batch09.BooleanLikeAlgebra.absorption' does not depend on any axioms
+'Batch09.BooleanLikeAlgebra.model' does not depend on any axioms
+EXIT=0
+
+=== LeanMathProofs/Batch09/BosnjakLipschitzAdditiveGap.lean ===
+SHA256 1b0e3e34417a2aa4d436e122f6b4e84eecff77ad05815eb140761c16fc1462d6
+'BosnjakLipschitzAdditiveGap.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/BosnjakPowerMeanReverse.lean ===
+SHA256 a16265bc587a3093cfa758171a13a9162e09e58354795f5b1042ce7bae86a400
+'BosnjakPowerMeanReverse.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/CIMC2021A6.lean ===
+SHA256 be9dcf39d0b53aef45c2205323c036bffde8b9138895ad78ad2206cd87f6f311
+'CIMC2021A6.sample_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CIMC2021A6.favorable_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CIMC2021A6.probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/CSMC2019B2c.lean ===
+SHA256 f014f7fab388d9ab71e1c63cb32bd8154eb390cb88f4133f229603dff7a0db87
+'Lean60.Batch09.CSMC2019B2c.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/CSMC2020A5.lean ===
+SHA256 90f421166d7adb371d437e2f18d06993e6559dc91b43e37e0356ea66d0ae0c8a
+'Lean60.Batch09.CSMC2020A5.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/CSMC2021B3.lean ===
+SHA256 575f29a0fa5a27da921fbf0831e0a0f4dc6d4fec9d2c44d27f4b27c6e2daba14
+'Lean60.Batch09.CSMC2021B3.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/CausalSite.lean ===
+SHA256 7d0a5f86c1142d63e43a3860d6a050d545c2f0f1694df1aae4ce7bbb91aff6f1
+'Batch09.CausalSite.cutFixed' does not depend on any axioms
+'Batch09.CausalSite.cutMono' does not depend on any axioms
+'Batch09.CausalSite.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.CausalSite.literalTrigger' depends on axioms: [propext, Quot.sound]
+'Batch09.CausalSite.noLiteralCompletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/ChermakPartialGroup.lean ===
+SHA256 804e3fd7352ac2ceb03545e83384469ba7ff7e5723bd856ba3ab221f237be4a7
+'Batch09.ChermakPartialGroup.insertUnit' depends on axioms: [propext]
+'Batch09.ChermakPartialGroup.leftInverse' depends on axioms: [propext]
+'Batch09.ChermakPartialGroup.invWordDomain' does not depend on any axioms
+'Batch09.ChermakPartialGroup.model' depends on axioms: [propext, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/CruxMA152.lean ===
+SHA256 a12b625c921ba541d8d10707eab26353513224f1d8d4cdb9d6096f44ab0809c8
+'CruxMA152.cryptarithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/CruxMA153.lean ===
+SHA256 3142a132b94dd3ba60d2d1cf9d7db9613fe1f8c4ee0012357b9a8ba3ec7b01f2
+'CruxMA153.rational_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/CruxMA154.lean ===
+SHA256 c6a359fd5196bd5dd926bf6817ede999e9a0e7e0814208b334946ba920bee76b
+'CruxMA154.remaining_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CruxMA154.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CruxMA154.probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/CruxMA156.lean ===
+SHA256 4c6b7aec59e019c5ecb1a521e8c6d9f9cb62138dcf6c684cf74bfa8695d26aba
+'CruxMA156.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/CruxMA159.lean ===
+SHA256 ac11f5a9c6ba546aa505375de56a5dbdd36c4821ef8a03f679e9f40f203972fb
+'CruxMA159.no_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/CruxMA168.lean ===
+SHA256 bbe727477ad13db5d2d4b0612574323fafe7c70c99c636146c8a5b036071bd83
+'CruxMA168.unique' depends on axioms: [propext, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/CruxMA178.lean ===
+SHA256 8654b147edeb7d27b9f56bed4c73047925dfb02c9dea55f9cfa34e46c18fc6dc
+'CruxMA178.no_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/CruxMA186.lean ===
+SHA256 ef5d5ace29a1ba6f4c381e0ae0f6b2fb807c3daccaf6df50e71428d146b3ade9
+'CruxMA186.recurrence' depends on axioms: [propext, Quot.sound]
+'CruxMA186.unique_sequence' depends on axioms: [propext, Quot.sound]
+'CruxMA186.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/CruxMA187.lean ===
+SHA256 d10cff9392934087386639b361955075bdb32721f9fe152e45bb7ca7a734bb6a
+'CruxMA187.membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CruxMA187.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CruxMA187.probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/CruxMA188.lean ===
+SHA256 b58405283592d3d98b39435d4e2219d8a1f2062618864341ce2bc78882a1e906
+'CruxMA188.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/DeficientTopologicalMeasure.lean ===
+SHA256 7addbe9f3b915e6316a62683c23102a892b5726ec51b5995dd697694a6476f71
+'Batch09.DeficientTopologicalMeasure.openMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.DeficientTopologicalMeasure.closedMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.DeficientTopologicalMeasure.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/Fermat2023Q18.lean ===
+SHA256 19279921ba825e75c70f125f529dbae5c8bede52f10386b073d7d64ea9838b01
+'Fermat2023Q18.step_x' depends on axioms: [propext, Quot.sound]
+'Fermat2023Q18.step_y' depends on axioms: [propext, Quot.sound]
+'Fermat2023Q18.start' does not depend on any axioms
+'Fermat2023Q18.position_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fermat2023Q18.digit_square_sum' depends on axioms: [propext]
+EXIT=0
+
+=== LeanMathProofs/Batch09/Fermat2023Q21.lean ===
+SHA256 02ed1b503b3fa6397dc37ce7695fa8bec774086facc488608914103b7071fde2
+'Fermat2023Q21.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fermat2023Q21.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/Fermat2023Q24.lean ===
+SHA256 412c144cee43968f6af23b09751d9224603ba8e464037b1970f686802df2dabf
+'Fermat2023Q24.requested_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fermat2023Q24.fixed_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fermat2023Q24.side_square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fermat2023Q24.attainable' depends on axioms: [propext]
+EXIT=0
+
+=== LeanMathProofs/Batch09/Fermat2024Q20.lean ===
+SHA256 322bbf9b90d51f5f0da60e7c3b7565f86e03832f51b98edb8245678c05c13312
+'Fermat2024Q20.depth_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/Fermat2024Q21.lean ===
+SHA256 6768e19890ace7e92d122a2c6d1b234ed10fdb8afbd7927f3f02993645dbadfe
+'Fermat2024Q21.initial' depends on axioms: [propext]
+'Fermat2024Q21.row_operation' depends on axioms: [propext, Quot.sound]
+'Fermat2024Q21.column_operation' depends on axioms: [propext, Quot.sound]
+'Fermat2024Q21.counts_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fermat2024Q21.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/Fermat2024Q22.lean ===
+SHA256 f6213c1142dbd568b9fe49bcc7cb284bb3eed345eae729cd8ca9881f4c8f5ca7
+'Fermat2024Q22.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fermat2024Q22.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/Fermat2024Q23.lean ===
+SHA256 4d235d5c2f1f5258153c527ba069550a97ef0b8757e05a588f7a1952e951188a
+'Fermat2024Q23.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fermat2024Q23.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/Fermat2025Q19.lean ===
+SHA256 6995a35a17950a84ad84ad009a7a3039ba54f1072c2696d6e517466a0024e1ea
+'Fermat2025Q19.slope_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/Fermat2025Q21.lean ===
+SHA256 7ed2d066e88b3548ef390f0cc3ff355789a0bda556ab6d7c9cf301a11cb7f4ca
+'Fermat2025Q21.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fermat2025Q21.sides_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/FiniteDifferenceStructure.lean ===
+SHA256 7d5a74d10b4b60735bff2f198ae91b25c9e124b3de98f659b8a9eb91d3dc0290
+'Batch09.FiniteDifferenceStructure.crossIff' does not depend on any axioms
+'Batch09.FiniteDifferenceStructure.diagonal' does not depend on any axioms
+'Batch09.FiniteDifferenceStructure.model' depends on axioms: [propext]
+EXIT=0
+
+=== LeanMathProofs/Batch09/FuruichiGradientMercer.lean ===
+SHA256 3a9ff8ac391ba53d06435218dc685f4073be2c2bc921018010f80e2a1e72c211
+'FuruichiGradientMercer.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FuruichiGradientMercer.reflected_midpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/FuzzyDivergence.lean ===
+SHA256 947425f66704b39a6748073d1b9138c20b565a9ffd75c2b3252be5d8824d7537
+'Batch09.FuzzyDivergence.clamp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.FuzzyDivergence.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/FuzzyScalarCardinality.lean ===
+SHA256 d13b1a0065739146a1a06f597bf3215abc97d3bc2fe4dfae78ee348cd6539594
+'Batch09.FuzzyScalarCardinality.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.FuzzyScalarCardinality.locationInvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.FuzzyScalarCardinality.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/FuzzySpecificity.lean ===
+SHA256 201b8ba2b206546986f46cffc14e63a829161f1821b717a79beb9b36f0883b6c
+'Batch09.FuzzySpecificity.inflationReduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.FuzzySpecificity.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/HanBoxedMeanSharpConstant.lean ===
+SHA256 986fdc9e74201eef65ab509a89cd44bfce82d5021a6d8ac63d72f5d6b328a7f4
+'HanBoxedMeanSharpConstant.geometric_eq_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HanBoxedMeanSharpConstant.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HanBoxedMeanSharpConstant.equality_at_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/HjelmslevPlane.lean ===
+SHA256 9f598fce7b8105cc7ea67432d676252454bd899a803a8a2410ddde2906ebe6be
+'Batch09.HjelmslevPlane.neighbourTrans' does not depend on any axioms
+'Batch09.HjelmslevPlane.uniqueNonneighbourJoin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.HjelmslevPlane.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/InterfaceAutomaton.lean ===
+SHA256 753acf409ffa0dc0ece4f7243e598240afd41a08a7f52ef7bd5ae8ea61924f5c
+'Batch09.InterfaceAutomaton.compose' does not depend on any axioms
+'Batch09.InterfaceAutomaton.model' depends on axioms: [propext]
+'Batch09.InterfaceAutomaton.exampleRefines' depends on axioms: [propext]
+EXIT=0
+
+=== LeanMathProofs/Batch09/IshikawaCosExponentialBound.lean ===
+SHA256 622a7b861aab8c315b063e06948961d5531c54c7748ddb6dccd8fae74ed4aac2
+'IshikawaCosExponentialBound.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/IshikawaTangentUpperBound.lean ===
+SHA256 71e5ddf9088b43bcabe16ef448733c03553f9133579e9593bbd1a4b88ae75f07
+'IshikawaTangentUpperBound.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/KronheimerPenroseCausalSpace.lean ===
+SHA256 bf45ea72af1a42ab5b184a9d696a802dfa2f816b7369a5924e225b9eed17bfff
+'Batch09.KronheimerPenroseCausalSpace.horismosInterval' does not depend on any axioms
+'Batch09.KronheimerPenroseCausalSpace.chronoAsymm' does not depend on any axioms
+'Batch09.KronheimerPenroseCausalSpace.model' depends on axioms: [propext, Quot.sound]
+'Batch09.KronheimerPenroseCausalSpace.horismosNotTransitive' depends on axioms: [propext, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/MaoEllipticCoefficientBound.lean ===
+SHA256 278d7225def409f0cc100393ac67b1c4a68761c487dc34ae3442ca73dd2e60c2
+'MaoEllipticCoefficientBound.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/MultiNormedSpace.lean ===
+SHA256 fd7da0b232e83602f4098a26a6c2c2f3ba9a9869a36022153abfdae57564786e
+'Batch09.MultiNormedSpace.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.MultiNormedSpace.suppress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.MultiNormedSpace.coordBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.MultiNormedSpace.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/PovertyMeasure.lean ===
+SHA256 0d42cd4469a3a58286cfc073c32662c345935235b7f63105a4c7f6b9ef6f4106
+'Batch09.PovertyMeasure.anonymity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.PovertyMeasure.strictSubgroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.PovertyMeasure.subgroupMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.PovertyMeasure.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/PriceIndexTests.lean ===
+SHA256 6cff0f89a10016ab1376276416266477439125e6d6b917450fb0605ef01c5919
+'Batch09.PriceIndexTests.referenceChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.PriceIndexTests.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/ReferentialSuccess.lean ===
+SHA256 bddbf9999d689b89238021dd37deaa333b1b597a924ee24868f4090a4542f030
+'Batch09.ReferentialSuccess.rankWithSym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.ReferentialSuccess.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.ReferentialSuccess.rankFails' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/SayyariHarmonicPairedMeans.lean ===
+SHA256 166e324aca9ad3152c94a91a150ed8427d0a501e9bb6982769e013854dd20324
+'SayyariHarmonicPairedMeans.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/SequentialConvergenceSpace.lean ===
+SHA256 c702e393b47f2587109595070f8ad3de3fe081d31a144964eac3331fc4e350ee
+'Batch09.SequentialConvergenceSpace.unionOpen' does not depend on any axioms
+'Batch09.SequentialConvergenceSpace.interOpen' depends on axioms: [propext]
+'Batch09.SequentialConvergenceSpace.model' depends on axioms: [propext, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/SpecializationSemilattice.lean ===
+SHA256 1e6d24b287a6df5699377907894436cc7ed177db62c36ebe08e8376cdd0112d6
+'Batch09.SpecializationSemilattice.supMono' does not depend on any axioms
+'Batch09.SpecializationSemilattice.congruence' does not depend on any axioms
+'Batch09.SpecializationSemilattice.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.SpecializationSemilattice.strictlyCoarser' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/StallingsPregroup.lean ===
+SHA256 37745bd804cfd6f3a6e4cd25976b20cc025aeebf71bbce1ff3fa2364ad516964
+'Batch09.StallingsPregroup.recover' does not depend on any axioms
+'Batch09.StallingsPregroup.leftCancel' does not depend on any axioms
+'Batch09.StallingsPregroup.model' depends on axioms: [propext]
+'Batch09.StallingsPregroup.notTotal' depends on axioms: [propext]
+EXIT=0
+
+=== LeanMathProofs/Batch09/StevicAdjacentLogRatio.lean ===
+SHA256 321e02a7bc2a6e15350e4ddd3d5d970fb654725695609c3af895329421bf3cd2
+'StevicAdjacentLogRatio.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/StevicReciprocalLogMonotone.lean ===
+SHA256 76c333019ff665c70abb4fc06d0f72930307482f81bc995341feb7e73890b0e6
+'StevicReciprocalLogMonotone.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/SuppesFiniteBisection.lean ===
+SHA256 1ba1eaca442f2459f00722e9036e9f54738b8a5d895c5d87caa38e605520955d
+'Batch09.SuppesFiniteBisection.twoStepMid' does not depend on any axioms
+'Batch09.SuppesFiniteBisection.strictEndpoints' does not depend on any axioms
+'Batch09.SuppesFiniteBisection.model' depends on axioms: [propext, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/SuppesFiniteConjoint.lean ===
+SHA256 8bf8ba9ea0bee894679d725a377fcbcffb56130ad0e2da7fcf279fb19f1e68f7
+'Batch09.SuppesFiniteConjoint.componentTotal' does not depend on any axioms
+'Batch09.SuppesFiniteConjoint.strictCompensation' does not depend on any axioms
+'Batch09.SuppesFiniteConjoint.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+Integrated project build: EXIT=0
+Build completed successfully.
