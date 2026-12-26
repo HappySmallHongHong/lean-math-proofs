@@ -1,0 +1,5 @@
+# Bounded public Lean prior review, 2026-12-26
+
+The reproducible screen.py searches source IDs and distinctive mathematical fingerprints across canonical Workbook/Plus 140214 NL/formal records, miniF2F 492 Lean sources, ProofNet 131 Lean source and 99884 dataset items, Compfiles 683, pinned Mathlib 6305, and existing repository 862 baseline modules. See raw output for actual record counts and matches.
+
+Online exact queries combined contest names/years/subparts and problem-specific names/constants (KPMQ median, intersecting chords, Dave/Yona/Tam, Double-Shanks, breakfast restaurant and 1855/1198, parallel chords 65/72/112, pizza price 7.20, parabola parametric intersection, G(6,3) and L(5,3) zigzag) with Lean/GitHub/ATLAS/Trough/Pith/CSLibFrontier/Workbook. Ordinary source or solutions only, no precise public Lean prior (even unfinished) found. Generic permutation libraries and alternate sorting algorithms, standard chord geometry, and quadratic maximization theorems do not assert the exact source-specific targets. This is bounded negative search evidence, not a claim of worldwide first formalization.
