@@ -8,10 +8,10 @@ This is a personal learning project initiated by an undergraduate student. The p
 
 ## What is included
 
-- **81 checked modules (80 qualifying candidates after the stricter public screening):** first batch 20 problems; [second batch 60 modules](Batch02/README.md) (20 competition/published-sheet problems, 20 journal mathematical propositions, and 20 specialized axiomatic-system studies), plus one replacement contest problem after the stricter Batch 01 recheck. Axioms are explicit assumptions, not newly asserted global axioms; the studies verify derived consequences and concrete models.
+- **141 checked modules (140 qualifying candidates after the stricter public screening):** first batch 20 problems; [second batch 60 modules](Batch02/README.md) (20 competition/published-sheet problems, 20 journal mathematical propositions, and 20 specialized axiomatic-system studies), plus one replacement contest problem after the stricter Batch 01 recheck; [third batch 60 modules](Batch03/README.md) (20 publicly sourced problems, 20 journal propositions, and 20 specialized axiomatic-system studies). Axioms are explicit assumptions, not newly asserted global axioms; the studies verify derived consequences and concrete models.
 - Source links, mathematical restatements, proof outlines, and the scope/limitations of prior-formalization searches in [SOURCES.md](SOURCES.md).
-- Verification records, theorem axiom reports and SHA-256 hashes: [Batch 01](VERIFICATION.txt), [Batch 02](Batch02/VERIFICATION.txt).
-- Individual source correspondence and public prior-formalization screening for the new modules: [Batch 02 source index](Batch02/README.md).
+- Verification records, theorem axiom reports and SHA-256 hashes: [Batch 01](VERIFICATION.txt), [Batch 02](Batch02/VERIFICATION.txt), [Batch 03](Batch03/VERIFICATION.txt).
+- Individual source correspondence and public prior-formalization screening for the new modules: [Batch 02 source index](Batch02/README.md), [Batch 03 source index](Batch03/README.md).
 - A pinned Lean and Mathlib environment. No `sorry`, user-defined axioms, or `native_decide` in the completed proofs.
 
 ## First 20 problems / 首批 20 题
@@ -46,6 +46,12 @@ This is a personal learning project initiated by an undergraduate student. The p
 See the [full source, proof and screening index](Batch02/README.md). The journal group includes a proved inequality conjecture stated by Christophe Chesneau in 2026; it is not claimed as a peer-reviewed or first-ever result. The axiom studies prove specific consequences only under their stated structural hypotheses.
 
 第二批新增 20 道公开竞赛/题单题、20 条期刊数学命题、20 个专门公理化体系专题。公开检索中定位到已有精确 Lean 证明的候选被排除。
+
+## Third batch / 第三批 60 项
+
+See the [source, proof and lightweight review index](Batch03/README.md). All accepted modules were checked against their source statement, screened against public Lean material, compiled with warnings treated as errors, and audited for proof dependencies.
+
+第三批延续原分类：新题20、期刊命题20、公理体系专题20。仅做必要的轻量审核，不把未经编译或公开已有精确形式化的候选计入。
 
 ## Reproduce
 

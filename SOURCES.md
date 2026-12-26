@@ -1,5 +1,7 @@
 # Sources, statement correspondence and search notes
 
+**Batch 03:** [60 additional source and proof records](Batch03/README.md).
+
 **Batch 02:** [60 new source and proof records](Batch02/README.md). The following material concerns the original Batch 01. **Correction from the stricter public corpus screen:** Austrian2023PreliminaryP1 has a prior unfinished exact public Lean statement in the Lean Workbook, so it does not count toward the screened novelty target. See [Batch 01 recheck](Batch02/Batch01NoveltyRecheck.md).
 
 
