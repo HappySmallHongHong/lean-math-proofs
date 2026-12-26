@@ -1,5 +1,7 @@
 # Sources, statement correspondence and search notes
 
+**Batch 09:** [60 additional source and proof records](Batch09/README.md). Public bounded screening, strict source checks and separate scoped corrections indexed in [Errata](Errata/README.md).
+
 **Batch 08:** [60 additional source and proof records](Batch08/README.md). Independent checked corrections to source claims and precise boundaries are separately indexed in [Errata](Errata/README.md).
 
 **Batch 07:** [60 additional source and proof records](Batch07/README.md). Includes source-specific mathematical correspondence and public prior-art exclusions; three separate checked corrections are indexed in [Errata](Errata/README.md).
