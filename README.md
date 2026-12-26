@@ -2,12 +2,57 @@
 
 **A student-led learning experiment in formal mathematics ｜ 一个学生的数学形式化学习尝试**
 
-This personal project is initiated by an undergraduate student. It explores formalizing publicly sourced mathematics problems in Lean 4 with Mathlib. The formalization and debugging are AI-assisted.
+This is a personal learning project initiated by an undergraduate student. The first batch explores independently encoded, publicly sourced mathematics problems using Lean 4 with Mathlib. The formalization and debugging are AI-assisted; the repository documents the actual machine checks and the sources of the mathematical problems.
 
-> **Disclaimer:** This is a learning and exploratory project, not a peer-reviewed mathematical publication. We do not claim a new mathematical discovery or worldwide first formalization. Public searches cannot establish priority. Machine checking verifies precise formal statements; their correspondence to the original problems still merits independent review. The original problems are credited to their respective sources.
+> **Disclaimer:** This is an exploratory learning project, not a peer-reviewed mathematical publication. We do not claim to have discovered new mathematics or to have produced the world's first formalizations. Public searches did not locate matching existing Lean proofs for the selected statements, but these searches are not complete and do not establish priority. Mechanical proof checking verifies the precise formal statements in the files, not automatically that every informal source was encoded without error. Please independently review the statement-to-source correspondence and report issues. The original problems and mathematical ideas remain credited to their respective sources; the formalizations are AI-assisted.
 
-## 中文声明
+## What is included
 
-这是一个大学本科生发起的数学形式化学习尝试，使用 AI 辅助编写与调试 Lean 4 证明。本仓库仅用于学习、探索和交流，不代表经过同行评审的学术成果，不宣称数学原创突破或全球首次形式化。公开检索无法穷尽既有证明；机器验证通过也不能完全排除原题与形式化表述的偏差。欢迎复核并指出问题。
+- Twenty separately sourced problems in five mathematical areas, each with a full checked Lean proof, not merely a theorem statement.
+- Source links, mathematical restatements, proof outlines, and the scope/limitations of prior-formalization searches in [SOURCES.md](SOURCES.md).
+- Verification record, theorem axiom reports and SHA-256 hashes in [VERIFICATION.txt](VERIFICATION.txt).
+- A pinned Lean and Mathlib environment. No `sorry`, user-defined axioms, or `native_decide` in the completed proofs.
 
-**First batch:** 20 source problems / 36 audited theorem declarations passed independent compilation and axiom checks. Full verified source files are currently being prepared for upload.
+## First 20 problems / 首批 20 题
+
+| Area | Lean file | Mathematical result |
+|---|---|---|
+| Number theory / 数论 | [CJMO2025J1](LeanMathProofs/CJMO2025J1.lean) | Infinitely many cubes in an integral progression |
+| Number theory / 数论 | [BMO2025Q1](LeanMathProofs/BMO2025Q1.lean) | Prime-power divisibility ramps |
+| Number theory / 数论 | [SwissMO2025N1](LeanMathProofs/SwissMO2025N1.lean) | Complete range of a gcd ratio |
+| Number theory / 数论 | [MR2026S728](LeanMathProofs/MR2026S728.lean) | Prime congruences and a cubic inequality |
+| Inequalities / 不等式 | [Austrian2023PreliminaryP1](LeanMathProofs/Austrian2023PreliminaryP1.lean) | Square-root product inequality and infinitely many equality cases |
+| Inequalities / 不等式 | [Austrian2024FinalP1](LeanMathProofs/Austrian2024FinalP1.lean) | Sharp quartic constant and equality |
+| Inequalities / 不等式 | [Austrian2025PreliminaryP1](LeanMathProofs/Austrian2025PreliminaryP1.lean) | Strict reciprocal-square inequality |
+| Inequalities / 不等式 | [Austrian2026RegionalP1](LeanMathProofs/Austrian2026RegionalP1.lean) | Minimum under a product constraint |
+| Inequalities / 不等式 | [Austrian2024JuniorRegionalP1](LeanMathProofs/Austrian2024JuniorRegionalP1.lean) | Sharp reciprocal sum inequality |
+| Sequences / 数列 | [COMC2000A2](LeanMathProofs/COMC2000A2.lean) | Alternating sum: unique index |
+| Sequences / 数列 | [COMC2018C1](LeanMathProofs/COMC2018C1.lean) | Pentagonal pyramid to triangular prism |
+| Sequences / 数列 | [NRICHRationalCycle](LeanMathProofs/NRICHRationalCycle.lean) | Three-periodic rational recurrence |
+| Sequences / 数列 | [CSMC2025B3](LeanMathProofs/CSMC2025B3.lean) | Complement convolution sequences |
+| Geometry / 几何 | [Euclid2024Q5b](LeanMathProofs/Euclid2024Q5b.lean) | Maximal parabola intercept distance |
+| Geometry / 几何 | [Euclid2026Q5b](LeanMathProofs/Euclid2026Q5b.lean) | Square inscribed between parabola and axis |
+| Geometry / 几何 | [Euclid2026Q8a](LeanMathProofs/Euclid2026Q8a.lean) | Triangle area from tangent-circle data |
+| Geometry / 几何 | [Euclid2026Q9b](LeanMathProofs/Euclid2026Q9b.lean) | At most two isosceles congruence classes |
+| Combinatorics / 组合 | [CJMO2026J1](LeanMathProofs/CJMO2026J1.lean) | Minimum distinct integer squares |
+| Combinatorics / 组合 | [CJMO2026J3](LeanMathProofs/CJMO2026J3.lean) | Weighted lattice-point cancellation |
+| Combinatorics / 组合 | [Euclid2026Q8B](LeanMathProofs/Euclid2026Q8B.lean) | Counting obtuse integral triangles |
+
+## Reproduce
+
+Install [Lean via elan](https://lean-lang.org/), then from the repository root:
+
+```sh
+lake update
+lake exe cache get
+lake build
+bash check.sh
+```
+
+Lean version: `leanprover/lean4:v4.19.0`. Mathlib is pinned at commit `c44e0c8ee63ca166450922a373c7409c5d26b00b`. The theorem audit checks every file individually and prints axiom dependencies. For all accepted proofs the only permitted dependencies are the standard logical axioms `propext`, `Classical.choice`, and `Quot.sound` (or a subset). Finite problems may use Lean's kernel-checked `decide`.
+
+## 中文说明
+
+这是一个由大学本科生发起的个人学习项目，尝试把公开竞赛题、数学问题改写成 Lean 4 的严格形式化证明。源码由 AI 辅助编写与调试，同时记录题源、自然语言说明和实际机器验证结果。
+
+**免责声明：** 本仓库仅用于学习和探索，不代表经过同行评审的学术成果，不宣称数学原创突破，也不宣称全球首次形式化。虽然筛选时未检索到完全匹配的既有 Lean 证明，但公开检索并不穷尽所有资料。Lean 检查通过表明形式化后的精确定理成立，不能自动保证原题与形式化表述不存在偏差。欢迎独立复核并提出错误或改进意见。题目及相关数学思想归原作者或发布机构，形式化过程使用 AI 辅助。
