@@ -65,6 +65,18 @@ See the [source, proof and lightweight review index](Batch03/README.md). All acc
 
 第五批继续20道竞赛题、20条期刊命题、20种专门公理体系，逐项轻量审核和严格复验，保守排除已出现的公开精确或近同形式化。
 
+## Independently checked errata / 独立论文勘误
+
+See [Errata](Errata/README.md) for source-specific corrections, checked counterexamples, precise corrected statements and Lean proofs. These notes are independent observations, not official author-issued errata. No correction is counted twice.
+
+## License and attribution / 开源许可与来源声明
+
+The original project contributions, to the extent the contributors own licensable rights in them, are made available under [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for dependency and third-party attribution. This license does **not** relicense the underlying mathematical literature, competition publications, or other third-party material, and we do not claim ownership of mathematical facts or of uncopyrightable AI-generated content.
+
+The Lean encodings, proofs and documentation are AI-generated or AI-assisted, reviewed through the documented checks. Each source is attributed using its official publication, problem number or DOI/page when available. Mathematical claims are restated in new formal notation or concise independent language rather than reproducing extended source prose, figures, or original documents. Lean 4 and Mathlib remain under their own licenses; see [Mathlib citation guidance](https://leanprover-community.github.io/cite.html). Please report source, license, or mathematical correspondence concerns via the repository issue tracker.
+
+本项目有权授权的原创形式化源码及文档使用 Apache-2.0（[许可证](LICENSE)、[来源声明](NOTICE)）。许可证不涵盖论文、试卷、插图及第三方材料的著作权，也不主张对数学事实或不受著作权保护的AI生成内容拥有独占权。项目使用 AI 辅助形式化与调试，并记录实际验证及出处。我们保留原作者归属、尽量采用独立数学表述；如发现来源、许可或题意问题，欢迎在仓库提出。
+
 ## Reproduce
 
 Install [Lean via elan](https://lean-lang.org/), then from the repository root:
