@@ -1,0 +1,28 @@
+2026-12-26 UTC — bounded prior Lean screen for all 10 source results.
+Baseline main 8f25f435af4351e97d102422d975d8840e90831d, 682 .lean source modules. Pinned Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b, compfiles, ProofNet, miniF2F fixed shared snapshots. Canonical full Lean Workbook and Lean Workbook Plus combined 140214 entries, SHA256 577430f83caf094f1d9b99c9a3d18d92130fa21e74939d1b528b39c1927a7b0c. Searches indexed declarations regardless of proof status, including sorry/wanted.
+Case-insensitive text/formula screen on all canonical natural_language_statement + formal_statement:
+Abdellaoui name/symmetrized convex/Mebarki — 0
+Reflection/reversal/paired weights with convexity or nonnegative weights — 0
+Bennett/grandfather condition/meaningful inequalities — 0
+Monotone increase ratio n(a(n+1)/a(n)−1) and successor power fingerprint — 0
+Schötz/quadruple inequalities — 0
+ConcaveOn/concave derivative + min/max or abs(x−y) bound — 0
+Tınaztepe/Ky Fan/logical entropy/probability negation — 0
+KL/entropy negation or n−1 with entropy sum — 0
+Gini mean/Grünwald/Páles — 0
+Gini broader substring/rpow comparison/χ p−q log screen — 3 unrelated matches: Workbook 19237, 55854, Plus 47083 (same two-variable polynomial x⁴+x²y⁴+1≥xy(x²+xy²+1)); no Gini source result.
+Jameson/co-meaningful/strictly meaningful — 0
+ConvexOn + monotone or antitone + normalized empirical sum + monotonicity — 0
+Lah–Ribarič/strong F-convex/Perić — 0
+ConcaveOn + ConvexOn + integral + chord/interval fingerprint — 0
+Pinned Mathlib/Benchmark .lean textual name screen with title/name and keywords: no matching source, except unrelated TopologicalEntropy hits from substring 'logical entropy'. Mathlib has standard log, Jensen, convexity, FTC and weighted AM–GM ingredients; none is exact source target. Project prior includes Batch12 BennettMeaningfulRatio and BennettLogConcaveGeometric (different source Proposition 6 and Proposition 3), not Proposition 4. New local dependency GrunwaldGiniSignCriterion temporarily placed in baseline checkout only for compiling the new theorem4; not counted as historical duplicate.
+Web queries:
+- "New results on symmetrized convex sequences" Lean formalization ATLAS Trough Mathlib
+- "Quadruple inequalities" "Schötz" Lean Lemma 2 difference bound formalization
+- "Meaningful inequalities" Bennett "Proposition 4" Lean formalization grandfather condition
+- "An application of Ky Fan inequality" Tınaztepe Lean formalization probability negation
+- "Comparison of Gini Means with Fixed Number of Variables" Lean formalization ATLAS Trough
+- "Meaningful and co-meaningful sequences" Jameson Lean formalization theorem
+- "Strong" "convexity and concavity and refinements of some classical inequalities" Perić Lean formalization
+- "Gini means" Lean theorem comparison "github.com" mathlib
+Primary mathematical sources, institutional/preprint mirrors, and related mathematical articles were returned, no exact prior Lean statement/proof identified. Independent reviewer also searched all 10 exact source targets and reported no matches. No claim of universal absence; code indexing and public coverage are incomplete.

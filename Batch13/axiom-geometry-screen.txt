@@ -1,0 +1,37 @@
+
+=== roads bankston|road[ _-]*system|additive[ _-]*road|separative[ _-]*road|betweenness.*disjunctiv|disjunctiv.*betweenness
+baseline files hit 0
+mathlib files hit 0
+Compfiles files hit 0
+miniF2F files hit 0
+ProofNet files hit 0
+Workbook:
+rows 140214 hits 0
+
+=== semimatroid semi[ _-]*matroid|ardila|kawahara|central[ _-]*set.*rank|rank.*central[ _-]*set
+baseline files hit 0
+mathlib files hit 0
+Compfiles files hit 0
+miniF2F files hit 0
+ProofNet files hit 0
+Workbook:
+rows 140214 hits 0
+
+=== partialQuadrangle partial[ _-]*quadrangle|PQ\(s,t|bamberg|de[ _-]*clerck|durante.*quadrangle|triangle[ _-]*free.*strongly[ _-]*regular
+baseline files hit 0
+mathlib files hit 0
+Compfiles files hit 0
+miniF2F files hit 0
+ProofNet files hit 0
+Workbook:
+rows 140214 hits 0
+
+=== separationConvexity chepoi|s3[ _-]*convex|semispace|copoint.*convex|convex.*copoint|separation[ _-]*axiom[ _-]*S.?3|halfspace.*semispace
+baseline Batch07/WeaklyModularGraph.lean Chepoi
+baseline files hit 1
+mathlib files hit 0
+Compfiles files hit 0
+miniF2F files hit 0
+ProofNet files hit 0
+Workbook:
+rows 140214 hits 0
