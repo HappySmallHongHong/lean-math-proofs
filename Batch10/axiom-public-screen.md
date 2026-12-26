@@ -1,0 +1,26 @@
+# Public screening 2026-12-26
+
+Each named framework and aliases queried with Lean theorem/formalization and targeted domains github.com, pith.science, lefttosolve.com, prove2.me, topologybyexample.com, leanprover-community.github.io, cslib.io. Public reviewer independently checked names and related frameworks. Related paper formalizations were checked for exact base axioms; Constellation precisely surfaced on Pith and was excluded. RoomSquare excluded conservatively. Local textual term screening separate LOCAL_SCREEN.md. No claim that these are first formalizations in any proof assistant or that all public repositories were indexed.
+
+| Module | Exact/alias phrases | Related prior and disposition |
+|---|---|---|
+| AbstractDialecticalFramework | abstract dialectical framework, Brewka Woltran, characteristic operator | Dung AF not new; acceptance functions with all completions and information order distinct; no exact Lean identified. |
+| AlgebraicTestSpace | algebraic test space, Foulis Randall perspective events | prior abstract effect algebra distinct from concrete tests and perspective; no exact test-space framework found. |
+| AsynchronousTransitionSystem | asynchronous transition system, independence square, Winskel Nielsen | basic transition systems and previous modal transition systems related; no exact two-diamond interface found. |
+| BankruptcyRuleConsistency | bankruptcy claims problem, composition down, self-dual proportion | legal bankruptcy Lean material unrelated, no exact Thomson rule found. |
+| BipolarArgumentationFramework | bipolar argumentation, supported attack, mediated attack | abstract Dung semantics prior excluded; support direction and derived deductive conflict are distinct, no exact Lean located. |
+| BuligaGammaIRQ | Buliga emergent algebra, Gamma idempotent right quasigroup, indexed dilation | single quandle known/excluded earlier; no exact indexed commutative-scale family located. |
+| DickmannMiragliaSpecialGroup | Dickmann Miraglia special group, binary isometry | quadratic forms standard in Mathlib; no exact abstract SG0–6 known, dual abstract order spaces not counted. |
+| DickmannPetrovichRealSemigroup | real semigroup Dickmann Petrovich, transversal representation | unlike special groups introduces zero and general cube-reducing semigroup, ternary relation, not just group isometry; no exact public Lean located. |
+| EquilibriumBifunction | equilibrium bifunction, Blum Oettli, Minty | convex and monotone operator results known; no exact four-axiom bifunction+Minty statement found. |
+| HasseSchmidtDerivation | Hasse-Schmidt derivation, higher derivation, Hasse derivative | existing Mathlib Algebra.Polynomial.HasseDeriv, LaurentSeries Hasse derivs concrete, used as model; general additive family plus D0 and convolution not found. Bhatt et al. valued-field polynomial map special case: https://www.math.ias.edu/~bhatt/resolutions/overview-2026-12-07.pdf#page=73 ; not arbitrary commutative ring structure. |
+| HutchensSegregationIndex | Hutchens segregation index, disequalizing movement, dissimilarity index | prior income inequality and poverty indexes not geographic/group segregation; no exact public Lean found. |
+| IntervalMarkovChain | interval Markov chain, interval stochastic matrix, refinement | usual probabilities/Markov chains related; no exact interval bound + implementation refinement structure located. |
+| LexicographicProbabilitySystem | lexicographic probability system, lex expected utility, Blume Brandenburger Dekel | ordinary probability/Popper conditional and lex order prior not finite sequence of probability distributions and mixture theorem; no exact public Lean found. |
+| NearVectorSpace | near-vector space André, quasi-kernel generation | ordinary vector spaces and near-ring related but arbitrary group-with-zero scalar action lacks addition, no exact framework found. |
+| PigouDaltonInequality | Pigou Dalton transfer, income inequality scale invariance | ABCVotingLean https://github.com/DominikPeters/ABCVotingLean Pigou-Dalton for voting future work only; unrelated AI fairness Pith2608.08240 has no external Lean source. |
+| PositiveExtensiveStructure | extensive measurement structure, Matsushita concatenation, positive extensive | comparative probability and Suppe finite pair-measurements prior distinct from abstract total concatenation; no exact framework found. |
+| RoughInclusionFunction | rough inclusion function, rough mereology, Gomolińska Wolski | Mizar rough inclusion formalization non-Lean; prior rough approximation and symmetric fuzzy similarity not asymmetric rif normalization+complement; no exact Lean found. |
+| SymbolicUltrametric | symbolic ultrametric, Böcker Dress, color tree maps | ordinary/generalized metric prior uses ordered distances, here symbolic colors and forbidden four pattern; no exact Lean located. |
+| ThinTransitiveSaturatedQuartet | quartet systems, Colonius Schultze, thin transitive saturated | tree metrics/phylogenetic variants related; no exact resolved quartet predicate found. |
+| ZuoSerflingDepth | statistical depth, Zuo Serfling four axioms, location scale | depthtestr R implementation unrelated to Lean. No exact four-axiom framework found. |

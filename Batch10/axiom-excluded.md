@@ -1,0 +1,7 @@
+# Excluded candidates (not counted)
+- Constellation: precise prior generic constellation axioms in Google DeepMind Formal Papers, 771 theorems across 9 files, https://pith.science/paper/2403.17282 (“D-inverse constellations”), explicit Const2 and base framework. Strict-passing independent draft retained outside count.
+- RoomSquare: conservative exclusion: strong starter Room-square conservation laws and formal reduction explicitly publicly reported in AIRR, https://airr.science/subjects/formal-verification-7a7068d8/ (“The Strong-Starter (k,1) Rainbow-Matching Reduction and Complete Parity-Cap Closure of Fermat Prime p = 257 for Erdos Problem #19”), named Lean module EFL19HWUniv.StrongStarterK1. Exact generic room-square definition not visible in abstract but strong coverage plausible; exclude. Strict-passing independent cyclic draft outside count.
+- InstitutionLogic: precise prior Lean institution framework `Institution.Core.sat_map_iff` `Institution.CatCore`: https://www.researchgate.net/publication/405835750_Truth_Invariant_Under_Change_of_Notation_A_Certified_Category_of_Logics and https://github.com/eigenius/theory .
+- Kuratowski measure of noncompactness: prior public Lean statement/implementation, https://lefttosolve.com/p/mo-255793 , generic normed-space finite-cover infimum. Conservatively excluded, not merely an absence claim about axiom class.
+- Abstract space of orderings is dual to reduced special groups (Miraglia–Ribeiro §1.9) and not counted separately.
+- OperatorSequenceSpace and other reserve topics not authored or counted.
