@@ -1,0 +1,7 @@
+WorkbookPlus records 140214 counts {'BruckNet': 0, 'PartialSherkPlane': 0, 'DebroeyThasSemipartialGeometry': 0, 'PrenowitzJoinHypergroup': 0}
+miniF2F records 492 counts {'BruckNet': 0, 'PartialSherkPlane': 0, 'DebroeyThasSemipartialGeometry': 0, 'PrenowitzJoinHypergroup': 0}
+ProofNet source records 131 counts {'BruckNet': 0, 'PartialSherkPlane': 0, 'DebroeyThasSemipartialGeometry': 0, 'PrenowitzJoinHypergroup': 0}
+ProofNet datasets records 99884 counts {'BruckNet': 0, 'PartialSherkPlane': 0, 'DebroeyThasSemipartialGeometry': 0, 'PrenowitzJoinHypergroup': 0}
+Compfiles records 683 counts {'BruckNet': 0, 'PartialSherkPlane': 0, 'DebroeyThasSemipartialGeometry': 0, 'PrenowitzJoinHypergroup': 0}
+Mathlib records 6305 counts {'BruckNet': 0, 'PartialSherkPlane': 0, 'DebroeyThasSemipartialGeometry': 0, 'PrenowitzJoinHypergroup': 0}
+742 baseline records 742 counts {'BruckNet': 0, 'PartialSherkPlane': 0, 'DebroeyThasSemipartialGeometry': 0, 'PrenowitzJoinHypergroup': 0}
