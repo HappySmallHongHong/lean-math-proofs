@@ -373,3 +373,50 @@ SHA256 91247119443628a4116e4d13890ac67124c96884fcfd0c50fcade9a3c69a4d1c
 'RenRatioGap.ratio_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RenRatioGap.ratio_decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
 EXIT=0
+
+Batch16: four standalone corrections plus one main module linked for wording, not double-counted.
+
+=== Errata/SababhehRadicalDerivative.lean ===
+SHA256 12b7358f054ad91e67a05b4a6b28e4cecc5d012a780214c4dfcab9c9fd278292
+'Errata.SababhehRadicalDerivative.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Errata.SababhehRadicalDerivative.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Errata.SababhehRadicalDerivative.signPreservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/MarinescuMatrixDefiniteness.lean ===
+SHA256 870234f2760ba5017f57a94ed29ff36e18ec56edb1dcf7dd14d556f75f43eacf
+'Errata.MarinescuMatrixDefiniteness.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Errata.MarinescuMatrixDefiniteness.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Errata.MarinescuMatrixDefiniteness.semidefinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Errata.MarinescuMatrixDefiniteness.definite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Errata.MarinescuMatrixDefiniteness.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/HeavenEarth2012Earthly3Faces.lean ===
+SHA256 9985ae5000f51add0900bcda7243cb3ae2901e1ef53798dc2f260154e6fe4950
+'HeavenEarth2012Earthly3Faces.original_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavenEarth2012Earthly3Faces.painted_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavenEarth2012Earthly3Faces.unpainted_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavenEarth2012Earthly3Faces.printed_false' does not depend on any axioms
+'HeavenEarth2012Earthly3Faces.count_correct' does not depend on any axioms
+'HeavenEarth2012Earthly3Faces.paint_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/CruxMA86DifferenceTypo.lean ===
+SHA256 cce7d5ff859cfaf36c5014ac0e375a5e10d80121b4dc18b2fa38744c52a96702
+'CruxMA86DifferenceTypo.difference_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CruxMA86DifferenceTypo.printed_sum_zero_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CruxMA86DifferenceTypo.printed_rec_false' depends on axioms: [propext, Quot.sound]
+'CruxMA86DifferenceTypo.period_six' depends on axioms: [propext, Quot.sound]
+'CruxMA86DifferenceTypo.shifted_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CruxMA86DifferenceTypo.source_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch16/COMC2016C1.lean ===
+SHA256 05751d1928bf667a97c51c3edf9ea3ad3765e02d1e3aa17f451e74519a57a063
+'Batch16.COMC2016C1.alreadyAP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch16.COMC2016C1.repairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch16.COMC2016C1.part_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch16.COMC2016C1.part_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch16.COMC2016C1.part_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

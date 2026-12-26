@@ -52,6 +52,11 @@ During formalization we sometimes encounter a precisely stated mathematical erro
 | [Echenique–Fryer (June 2006 author manuscript), Lemma 6(2)](EcheniqueFryer-2006-SpectralBound.md) | Irreducibility does not ensure strict modulus dominance / 不可约不保证模严格支配 | Irreducible ±1 eigenvalue counterexample, arbitrary finite weak modulus bound given positive eigenvector |
 | [Zhang–Xing–Wu (2012), Theorem 4.12](ZhangXingWu-2012-IFSSimilarity.md) | Complement-zero not implied by inclusion axioms / 包含度不足以推出补集相似度零 | Paper’s own two-object formula gives 1/2; corrected S2–S4 and exact extra condition, linked main proof |
 | [COMC2018 B3 official solution](COMC-2018-B3-Typo.md) | Local wrong starting value / 起始值笔误 | Exact doubling-sum calculations, correct final answer unchanged, linked main proof |
+| [Sababheh–Furuichi–Moradi (2023), Remark 2.1 p.353](Sababheh-2023-RadicalDerivative.md) | Wrong derivative denominator / 导数分母笔误 | Exact derivative and counterexample −1/4 vs −1; derivative sign unchanged |
+| [Marinescu et al. (2013), unnumbered lemma p.157](Marinescu-2013-MatrixDefiniteness.md) | Unqualified positive definiteness / 缺失非零条件 | Positive semidefinite always; positive definite iff all a_i≠0; matrix counterexample |
+| [Andy Liu (2012), Earthly 3 solution p.18](WFNM-2012-Earthly3-Faces.md) | Face label and arithmetic typo / 面数标签及算术笔误 | 108 uncoloured faces, not 158; correct final 12g unchanged |
+| [Crux MA86 (2021) solution p.124](Crux-2021-MA86-Difference.md) | Sum printed instead of difference / 和差符号笔误 | Initial-value contradiction, six-periodic difference and final equality under recurrences |
+| [COMC2016 C1(b)–(c)](COMC-2016-C1-RepairMagnitude.md) | Positive repair magnitude wording excludes already-AP case / 修正量可为零 | Exact zero witness in main checked module; nonnegative magnitude and same relation |
 
 [Verification logs and SHA-256](VERIFICATION.txt). Several notes link already-counted modules (including Batch09 CausalSite and ReferentialSuccess). The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
 
