@@ -1,0 +1,33 @@
+Screening hit identifiers and counts; underlying source text deliberately omitted.
+Workbook+Plus 140214
+Euclid2008Q6a 15935
+Euclid2008Q6a 17813
+Euclid2008Q6a 20621
+Euclid2008Q6a 35379
+Euclid2008Q6a 49985
+Euclid2008Q6a 53675
+Euclid2013Q7b 59768
+Euclid2008Q9b 67316
+Euclid2008Q6a 83045
+Euclid2008Q6a 83159
+Euclid2008Q6a 96072
+Euclid2013Q8a 96704
+Euclid2013Q7b 102172
+Euclid2008Q6a 104312
+Euclid2008Q6a 106116
+Euclid2008Q6a 106603
+Euclid2008Q6a 109793
+Euclid2008Q6a 113012
+Euclid2008Q6a 118202
+Euclid2008Q6a 132778
+{'Euclid2008Q6a': 16, 'Euclid2008Q6b': 0, 'Euclid2008Q9b': 1, 'Euclid2009Q6a': 0, 'Euclid2010Q5b': 0, 'Euclid2012Q8b': 0, 'Euclid2012Q9a': 0, 'Euclid2013Q7b': 2, 'Euclid2013Q8a': 1, 'Euclid2012Q6b': 0, 'Euclid2014Q6b': 0}
+minif2f
+{'Euclid2008Q6a': 0, 'Euclid2008Q6b': 0, 'Euclid2008Q9b': 0, 'Euclid2009Q6a': 0, 'Euclid2010Q5b': 0, 'Euclid2012Q8b': 0, 'Euclid2012Q9a': 0, 'Euclid2013Q7b': 0, 'Euclid2013Q8a': 0, 'Euclid2012Q6b': 0, 'Euclid2014Q6b': 0}
+proofnet
+{'Euclid2008Q6a': 0, 'Euclid2008Q6b': 0, 'Euclid2008Q9b': 0, 'Euclid2009Q6a': 0, 'Euclid2010Q5b': 0, 'Euclid2012Q8b': 0, 'Euclid2012Q9a': 0, 'Euclid2013Q7b': 0, 'Euclid2013Q8a': 0, 'Euclid2012Q6b': 0, 'Euclid2014Q6b': 0}
+compfiles
+{'Euclid2008Q6a': 0, 'Euclid2008Q6b': 0, 'Euclid2008Q9b': 0, 'Euclid2009Q6a': 0, 'Euclid2010Q5b': 0, 'Euclid2012Q8b': 0, 'Euclid2012Q9a': 0, 'Euclid2013Q7b': 0, 'Euclid2013Q8a': 0, 'Euclid2012Q6b': 0, 'Euclid2014Q6b': 0}
+LeanMathProofs
+{'Euclid2008Q6a': 0, 'Euclid2008Q6b': 0, 'Euclid2008Q9b': 0, 'Euclid2009Q6a': 0, 'Euclid2010Q5b': 0, 'Euclid2012Q8b': 0, 'Euclid2012Q9a': 0, 'Euclid2013Q7b': 0, 'Euclid2013Q8a': 0, 'Euclid2012Q6b': 0, 'Euclid2014Q6b': 0}
+Mathlib
+{'Euclid2008Q6a': 0, 'Euclid2008Q6b': 0, 'Euclid2008Q9b': 0, 'Euclid2009Q6a': 0, 'Euclid2010Q5b': 0, 'Euclid2012Q8b': 0, 'Euclid2012Q9a': 0, 'Euclid2013Q7b': 0, 'Euclid2013Q8a': 0, 'Euclid2012Q6b': 0, 'Euclid2014Q6b': 0}
