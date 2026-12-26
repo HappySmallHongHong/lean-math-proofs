@@ -1,0 +1,25 @@
+Independent errata verification, 2026-12-26. Lean 4.19.0 / Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b.
+Each file recompiled with lake env lean -DwarningAsError=true. All checks EXIT=0; only standard Lean axioms.
+
+=== LeanMathProofs/Batch04/XuShaferFinkLemma4.lean ===
+SHA256 24195ed3bba0237d21ab482937feaee6baa48653d29da70d8b7be774057b99e9
+'XuShaferFinkLemma4.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuShaferFinkLemma4.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch05/ZhangXiGeometricMeanPowerCriterion.lean ===
+SHA256 b8a0753bd60dd822d72d8898e7884dde63d0990006651e90f2faf5e3f63f19e1
+'ZhangXiGeometricMeanPowerCriterion.corrected_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZhangXiGeometricMeanPowerCriterion.counterexample_to_printed_extra_condition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZhangXiGeometricMeanPowerCriterion.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZhangXiGeometricMeanPowerCriterion.original_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/ChesneauUniformWeightsEquality.lean ===
+SHA256 0b43215ab7b5c9d99ec8b7fa56248293a770c7f9b3d64e9af31259926275b807
+'ChesneauUniformWeightsEquality.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChesneauUniformWeightsEquality.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChesneauUniformWeightsEquality.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

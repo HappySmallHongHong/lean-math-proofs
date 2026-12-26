@@ -1,3 +1,19 @@
 # Independently checked mathematical corrections / 独立数学勘误
 
-Independent source-specific mathematical corrections with verified proofs; not official author-issued errata. Full records and verification are being added.
+During formalization we sometimes encounter a precisely stated mathematical error in a publication. This directory records only corrections supported by a verified counterexample (or direct contradiction) and a rigorous proof of the stated corrected result. It is an educational, AI-assisted project, not a peer-reviewed errata service. Neither the original authors nor the publishers are implied to have endorsed our notes. We do not infer a whole paper is invalid from a local error, and we welcome corrections to our own findings.
+
+本目录只收录已核实的局部错误，每条列出文献、原命题的准确问题、反例、修正命题与经过 Lean 检查的证明，并明确修正适用范围。区分数学实质问题与轻微笔误；不代表原作者或期刊已经确认，也不由局部错误推断整篇论文无效。
+
+| Paper / 文献 | Precise issue / 具体问题 | Verified correction / 修正 |
+|---|---|---|
+| [Zhang–Xi (2026), Theorem 3.8](ZhangXi-2026-Theorem3.8.md) | Unnecessary and false extra necessary condition in reverse inequality / 反向不等式额外必要条件错误 | Two exact universal equivalences and universal counterexample |
+| [Xu–Sun–Chen (2026), Lemma 4](XuSunChen-2026-Lemma4.md) | Strict negative on a closed interval contradicts zero endpoint; minor endpoint typo / 区间端点笔误 | Strict negativity on [0,1), endpoint zero |
+| [Chesneau (2026), Theorem 4.1 and Cor. 4.2](Chesneau-2026-UniformWeights.md) | Equal-weight equality clause false / 等权并非等号充分条件 | Counterexample and exact corrected equality iff for the three-variable quadratic case |
+
+[Verification logs and SHA-256](VERIFICATION.txt). The first two notes link previously counted modules. The new standalone companion under this directory is verified separately and not added to the repository's batch-module totals. Reproduce it from the root with:
+
+```sh
+lake env lean -DwarningAsError=true Errata/ChesneauUniformWeightsEquality.lean
+```
+
+No authors or publishers were contacted; these are independent mathematical observations. Where a publisher later corrects the source, we will link and distinguish that version.
