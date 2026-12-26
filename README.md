@@ -8,10 +8,10 @@ This is a personal learning project initiated by an undergraduate student. The p
 
 ## What is included
 
-- **141 checked modules (140 qualifying candidates after the stricter public screening):** first batch 20 problems; [second batch 60 modules](Batch02/README.md) (20 competition/published-sheet problems, 20 journal mathematical propositions, and 20 specialized axiomatic-system studies), plus one replacement contest problem after the stricter Batch 01 recheck; [third batch 60 modules](Batch03/README.md) (20 publicly sourced problems, 20 journal propositions, and 20 specialized axiomatic-system studies). Axioms are explicit assumptions, not newly asserted global axioms; the studies verify derived consequences and concrete models.
+- **202 checked modules (200 qualifying candidates after the documented public screening):** first batch 20 problems; [second batch 60 modules](Batch02/README.md) (20 competition/published-sheet problems, 20 journal mathematical propositions, and 20 specialized axiomatic-system studies), plus one replacement contest problem after the stricter Batch 01 recheck; [third batch 60 modules](Batch03/README.md) (20 publicly sourced problems, 20 journal propositions, and 20 specialized axiomatic-system studies); [fourth batch 60 modules](Batch04/README.md) (20 publicly sourced problems, 20 journal propositions and 20 specialized axiomatic-system studies), plus one replacement journal proposition after the Batch 03 rescreen. Axioms are explicit assumptions, not newly asserted global axioms; the studies verify derived consequences and concrete models.
 - Source links, mathematical restatements, proof outlines, and the scope/limitations of prior-formalization searches in [SOURCES.md](SOURCES.md).
-- Verification records, theorem axiom reports and SHA-256 hashes: [Batch 01](VERIFICATION.txt), [Batch 02](Batch02/VERIFICATION.txt), [Batch 03](Batch03/VERIFICATION.txt).
-- Individual source correspondence and public prior-formalization screening for the new modules: [Batch 02 source index](Batch02/README.md), [Batch 03 source index](Batch03/README.md).
+- Verification records, theorem axiom reports and SHA-256 hashes: [Batch 01](VERIFICATION.txt), [Batch 02](Batch02/VERIFICATION.txt), [Batch 03](Batch03/VERIFICATION.txt), [Batch 04](Batch04/VERIFICATION.txt).
+- Individual source correspondence and public prior-formalization screening for the new modules: [Batch 02 source index](Batch02/README.md), [Batch 03 source index](Batch03/README.md), [Batch 04 source index](Batch04/README.md).
 - A pinned Lean and Mathlib environment. No `sorry`, user-defined axioms, or `native_decide` in the completed proofs.
 
 ## First 20 problems / 首批 20 题
@@ -52,6 +52,12 @@ See the [full source, proof and screening index](Batch02/README.md). The journal
 See the [source, proof and lightweight review index](Batch03/README.md). All accepted modules were checked against their source statement, screened against public Lean material, compiled with warnings treated as errors, and audited for proof dependencies.
 
 第三批延续原分类：新题20、期刊命题20、公理体系专题20。仅做必要的轻量审核，不把未经编译或公开已有精确形式化的候选计入。
+
+## Fourth batch / 第四批 60 项
+
+**Later screening update:** the public Lean Workbook Plus entry `lean_workbook_plus_58162` encodes the same power-monotonicity problem (on a closely overlapping domain) as Batch 03 `MarghidanuPowerMonotonicity`. The checked proof remains an honest historical learning record, but that topic is not counted in the stricter public-screening total. See [the correction and replacement](Batch04/PRIOR_ART_UPDATE.md).
+
+[Source, proof and lightweight review index](Batch04/README.md). Each included module receives source correspondence, bounded public novelty screening, strict Lean compilation, dependency auditing and integrated build verification.
 
 ## Reproduce
 
