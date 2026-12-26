@@ -1,0 +1,9 @@
+# Euclid2025Q7b — selected Batch08
+
+University of Waterloo CEMC [2025 Euclid Contest Q7(b)](https://cemc.uwaterloo.ca/sites/default/files/documents/2025/2025EuclidContest.html) and [official solution](https://cemc.uwaterloo.ca/sites/default/files/documents/2025/2025EuclidSolution.html). Exact mathematical encoding: over positive real x,y (decimal logarithms require positive arguments), solve x²−8xy+16y²=0 and (log₁₀x)²+2log₁₀x log₁₀y+(log₁₀y)²=4. The solution sets are (20,5) and (1/5,1/20). Lean defines the base-10 logarithm via natural log divided by log(10), verifies the equivalence of the logarithm equation to xy∈{100,1/100}, and solves the quadratic equation exactly, including both witnesses. No numeric approximation.
+
+Public search 2026-12-26: 2025 Euclid contest, log and 16y², system equations Q7b; “Euclid 2025” “log” “16y” Lean theorem; Euclid2025Q7b Lean; Lean x^2-8xy+16y^2 log; “Euclid 2025” “log” “16y” Lean formalization Github ATLAS Trough; “x^2 - 8xy + 16y^2” “log” Lean theorem; Euclid2025Q7b / euclid_2025_7b Lean4; site:huggingface.co/datasets 16y^2 log Lean 8xy. Results included unrelated GMAT quadratics, unrelated algebra and other Euclid problems; no exact prior statement located. Primary official page checked directly.
+
+Local full canonical Lean Workbook+Plus (lean_workbook.json, 140214 records, SHA256 577430f83caf094f1d9b99c9a3d18d92130fa21e74939d1b528b39c1927a7b0c) normalized expression x²−8xy+16y² and log, or 2025 Euclid and log, zero matches. Searched current Mathlib/Archive/Counterexamples, miniF2F, ProofNet, Compfiles and 322 baseline main Lean source files for expanded quadratic formula and exact problem identifier; no matching source. Bounded screening; no global novelty assertion.
+
+Strict independent lake env lean -DwarningAsError=true EXIT=0; dependency reports standard only.
