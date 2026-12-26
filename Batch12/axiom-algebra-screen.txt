@@ -1,0 +1,12 @@
+Workbook+Plus 140214
+{'HemiimplicativeSemilattice': 0, 'SubresiduatedLattice': 0, 'WeaklyNilCleanRing': 0, 'StarReversibleRing': 0}
+minif2f
+{'HemiimplicativeSemilattice': 0, 'SubresiduatedLattice': 0, 'WeaklyNilCleanRing': 0, 'StarReversibleRing': 0}
+proofnet
+{'HemiimplicativeSemilattice': 0, 'SubresiduatedLattice': 0, 'WeaklyNilCleanRing': 0, 'StarReversibleRing': 0}
+compfiles
+{'HemiimplicativeSemilattice': 0, 'SubresiduatedLattice': 0, 'WeaklyNilCleanRing': 0, 'StarReversibleRing': 0}
+lean-math-proofs-batch12
+{'HemiimplicativeSemilattice': 0, 'SubresiduatedLattice': 0, 'WeaklyNilCleanRing': 0, 'StarReversibleRing': 0}
+Mathlib
+{'HemiimplicativeSemilattice': 0, 'SubresiduatedLattice': 0, 'WeaklyNilCleanRing': 0, 'StarReversibleRing': 0}

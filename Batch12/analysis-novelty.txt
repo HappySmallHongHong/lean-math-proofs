@@ -1,0 +1,22 @@
+2026-12-26 UTC — bounded public-prior screen, 10 independent source results.
+Baseline: 622 prior project modules in lean-math-proofs-batch12; Mathlib pinned c44e0c8ee63ca166450922a373c7409c5d26b00b; compfiles, ProofNet, miniF2F-lean4 shared fixed snapshots in lean60_batch02_geometry_screen. Pattern searches include theorem declarations regardless of proof status, including wanted/sorry. Canonical Lean Workbook + Plus JSON count 140214, SHA256 577430f83caf094f1d9b99c9a3d18d92130fa21e74939d1b528b39c1927a7b0c.
+Local corpus search on lower-case formal_statement plus natural_language_statement, whitespace-stripped as useful:
+- seiffert or witkowski: 0; z+a*z^3 (incl superscript): 0.
+- wright AND convex/inner; named author names: 0; innerproduct+convex+norm: 0.
+- graded/Sriwongsa/Wiboonton AND triangle/norm: 0; normed+sum+rpow+finite-index type: 0.
+- Steffensen, Jaksetic, Jakšetić: 0; monotone/decreasing+integral+measure/Ioc: 0; log-convex+secant/mean/deriv: 0.
+- Bennett or meaningful inequality: 0; monotonic sequence+sqrt+product/geometric mean: 0; monotonic sequence+ratio a(n+1)/a(n)+partial sum: 0.
+- x+y+z absolute-power with x+y absolute-power (or a,b,c spelling): 0.
+- Broader sqrt/product or geometric-mean natural-language screen 203 hits, none matching narrowed monotone log-concave sequence/ratio signature. Broad monotone+index n+1+divide+sum screen 3 hits, Workbook 27362 (Hardy-type sum inequality), 46684 and Plus 50594 (median square bound), not Bennett.
+Pinned Mathlib and available benchmark .lean textual scan: names seiffert|Witkowski, Wright.?convex|Marinescu, Steffensen|Jaksetic, Bennett|Meaningful Inequalities, graded.{0,30}(triangle|norm)|Sriwongsa: no matching source statement. Mathlib's ConvexOn.secant_mono, slope comparison and InnerProductSpace.ofNorm are related ingredients, not exact target means/characterization; proof also derives diagonal continuity-compatible inequality and norm equivalence. General Minkowski supports the variable exponent lemma but does not directly state the graded gauge.
+Baseline source scan: WitkowskiSeiffertBijection Batch11 is prior formalization of another statement (Thm2.1), reused definitions only. Prior RenTwoWeightLogConvex and ChesneauSigmoidShiftRatio / PhungNestedConvexRatios concern different means/ratios, not source secant mean. No duplicate target in baseline.
+Web searches:
+- Lean formalization Witkowski "Seiffert" Schur cubic power mean site:github.com
+- "On Seiffert-like means" "Lean" theorem cubic Schur formalization ATLAS Trough
+- Lean "10.7153/jmi-2020-14-40" three variable power inequality Li
+- Lean Marinescu Monea Stroe Wright convex inner product "3.12" ATLAS Trough
+- "Characterization of inner product spaces" "Wright" Lean Marinescu Monea theorem
+- Lean Sriwongsa Wiboonton graded triangle inequality 10.7153/mia-2020-23-27
+- "Jakšetić" "Steffensen" Lean formalization log convex mean theorem
+- "Meaningful Inequalities" Bennett Lean formalization geometric mean monotone ratio
+Searches returned primary publications and related unformalized mathematical articles or unrelated Lean formalizations, no matching public Lean target identified. Search-engine visibility is incomplete, especially for code; no universal first-proof claim.
