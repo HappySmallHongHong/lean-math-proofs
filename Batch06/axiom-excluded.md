@@ -1,0 +1,1 @@
+Do not publish either excluded Lean module. PlayableEffectivity, prior ITP 2024 formalization: https://drops.dagstuhl.de/storage/00lipics/lipics-vol309-itp2024/LIPIcs.ITP.2024.28/LIPIcs.ITP.2024.28.pdf . InterlacedBilattice, prior Linglib https://linglib.io/docs/Linglib/Logic/Bilattice/Interlaced.html . Final replacements are ChajdaBasicAlgebra and PseudoBLAlgebra.
