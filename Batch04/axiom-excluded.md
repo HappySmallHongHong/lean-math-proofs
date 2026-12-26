@@ -1,0 +1,7 @@
+- Delta-matroid: public Lean paper https://hexagonmath.org/pdf/2612.04675v1#page=1 .
+- Quasi-copula: related public finite-dimensional copula formalization https://github.com/Corrram/copula .
+- MConvexSet/LConvexSet: public Prove2Me Lean tasks in discrete convex analysis https://prove2.me/collections/discrete-convex-analysis and https://prove2.me/missions/Discrete_Convex_Analysis_XX%3A_Integral_Convexity_of_L-Convex_Sets . Conservatively excluded despite carrier generality differences.
+- CoherentLowerPrevision: public Lean prevision and Choquet analysis project https://mathdiscoveries.org/results/coherent-prevision-choquet-gap .
+- ApproachSpace: public Lean framework in ultrafilter convergence representation https://topologybyexample.com/lean/OpenProblems/Solutions/TbeOp4642.html .
+- Uninorm: related recent public proof project https://arxiv.org/abs/2612.03715 ; not selected.
+- PrimeEventStructure: existing exact public LeanPool event structures and configurations https://trough.jackmccarthy.org/roadmap/lean-pool/part-02/68-computer-science/part-01/index.html ; vikraman/event-structures.
