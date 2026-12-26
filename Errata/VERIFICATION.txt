@@ -242,3 +242,41 @@ SHA256 f5f3c170133eef32a8152ad73ef42110655862c27c136eea638aff67feebf4ba
 'JakseticSteffensenInterval.full_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
 'JakseticSteffensenInterval.printed_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
 EXIT=0
+
+=== Errata/AbdellaouiConcavityDirections.lean ===
+SHA256 1a7e79fc00bf491e80dff7e5f719a6e41757079a5e51223aa0d3babf44027ffc
+'AbdellaouiConcavityDirections.paired_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbdellaouiConcavityDirections.corrected_pair_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbdellaouiConcavityDirections.corrected7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbdellaouiConcavityDirections.corrected8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbdellaouiConcavityDirections.printed7_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbdellaouiConcavityDirections.printed8_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/MahajneVolijChoiceCorrections.lean ===
+SHA256 8c912a8339e28e7cf1931ea8a6f1cdfbb003506ace090659ee9c01826b4e4414
+'MahajneVolijChoiceCorrections.printed_tail_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MahajneVolijChoiceCorrections.corrected_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MahajneVolijChoiceCorrections.corrected_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MahajneVolijChoiceCorrections.printed_example_not_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MahajneVolijChoiceCorrections.repaired_example_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MahajneVolijChoiceCorrections.exact_median_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/PSRUExampleDivision.lean ===
+SHA256 4034afe33b8980a17e7f031fb7c5e8b8ceb8e0ae15ea2d29f42d5832dd3e1ec5
+'PSRUExampleDivision.op_eq_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSRUExampleDivision.printed_one_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSRUExampleDivision.repaired_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSRUExampleDivision.zero_is_only_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSRUExampleDivision.repaired_not_BE' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/PSRUFuzzyFilterVariable.lean ===
+SHA256 29c3a146c4ddf85ebcfc06e5e15fa979bb661615821bc0bf95b418cec1eb6bf1
+'PSRUFuzzyFilterVariable.repaired_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSRUFuzzyFilterVariable.boolean_left_model' does not depend on any axioms
+'PSRUFuzzyFilterVariable.boolean_fuzzy_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSRUFuzzyFilterVariable.printed_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSRUFuzzyFilterVariable.exact_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

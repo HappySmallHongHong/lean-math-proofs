@@ -37,6 +37,12 @@ During formalization we sometimes encounter a precisely stated mathematical erro
 | [Witkowski (2015), Theorem 10.2 Eq. (23)](Witkowski-2015-SineMeanSign.md) | Inconsistent sign in sine mean / 分子绝对值与正弦参数符号不一致 | Exact sign counterexample and repaired symmetric two-sided bound |
 | [Crux MA96(b) (2020 problem, 2021 solution)](Crux-2020-MA96-Radius.md) | Radius missing absolute value for negative ordinates / 负纵坐标时半径缺绝对值 | Correct radius, exact characterization and existence; coincident points clarified |
 | [Jakšetić–Pečarić (2015), Theorem 5 Eq. (9)](JakseticPecaric-2015-Theorem5.md) | Reversed endpoints make mass interval empty / 测度区间端点反写 | Exact Dirac counterexample and corrected finite-measure inequality |
+| [Abdellaoui et al. (2024), Theorem 7 Eq. (7)–(8)](Abdellaoui-2024-Thms7-8.md) | Concave-case premise also needs reversal / 凹情形比较前提亦须反向 | Two-term counterexample and general finite-sum repair |
+| [Abdellaoui et al. (2024), Theorem 8 Eq. (9)–(10)](Abdellaoui-2024-Thms7-8.md) | Concave-case premise also needs reversal / 凹情形比较前提亦须反向 | Separate two-term counterexample and general finite-sum repair |
+| [Mahajne–Volij (2020) working paper, Example 1](MahajneVolij-2020-Example1-Claim1.md) | Displayed menus do not witness WARP failure / 原菜单组合未构成WARP违规 | Exact original check and corrected three-alternative example |
+| [Mahajne–Volij (2020) working paper, Claim 1 Eq. (1)](MahajneVolij-2020-Example1-Claim1.md) | Even-cardinality tail index off by one / 偶数规模尾部索引差一 | Exact corrected median cardinality and proper induction subset |
+| [Yiarayong–Wachirawongsakorn (2018), Example 2](Yiarayong-2018-PSRU-Example2.md) | Wrong distinguished constant in division model / 除法模型指定常元应为零 | Exact counterexample, unique valid constant, and non-BE model |
+| [Yiarayong–Wachirawongsakorn (2018), Theorem 12 Eq. (29)](Yiarayong-2018-PSRU-Theorem12.md) | Membership variable is wrong / 隶属度变量错误 | Boolean counterexample and exact corrected equivalence for fuzzy filters |
 
 [Verification logs and SHA-256](VERIFICATION.txt). Several notes link already-counted modules (including Batch09 CausalSite and ReferentialSuccess). The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
 
