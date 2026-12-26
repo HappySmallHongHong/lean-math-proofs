@@ -2,18 +2,21 @@
 
 **A student-led learning experiment in formal mathematics ｜ 一个学生的数学形式化学习尝试**
 
-This is a personal learning project initiated by an undergraduate student. The first batch explores independently encoded, publicly sourced mathematics problems using Lean 4 with Mathlib. The formalization and debugging are AI-assisted; the repository documents the actual machine checks and the sources of the mathematical problems.
+This is a personal learning project initiated by an undergraduate student. The project explores independently encoded, publicly sourced mathematics problems, journal propositions and specialized axiomatic systems using Lean 4 with Mathlib. The formalization and debugging are AI-assisted; the repository documents the actual machine checks and the sources of the mathematical problems.
 
 > **Disclaimer:** This is an exploratory learning project, not a peer-reviewed mathematical publication. We do not claim to have discovered new mathematics or to have produced the world's first formalizations. Public searches did not locate matching existing Lean proofs for the selected statements, but these searches are not complete and do not establish priority. Mechanical proof checking verifies the precise formal statements in the files, not automatically that every informal source was encoded without error. Please independently review the statement-to-source correspondence and report issues. The original problems and mathematical ideas remain credited to their respective sources; the formalizations are AI-assisted.
 
 ## What is included
 
-- Twenty separately sourced problems in five mathematical areas, each with a full checked Lean proof, not merely a theorem statement.
+- **81 checked modules (80 qualifying candidates after the stricter public screening):** first batch 20 problems; [second batch 60 modules](Batch02/README.md) (20 competition/published-sheet problems, 20 journal mathematical propositions, and 20 specialized axiomatic-system studies), plus one replacement contest problem after the stricter Batch 01 recheck. Axioms are explicit assumptions, not newly asserted global axioms; the studies verify derived consequences and concrete models.
 - Source links, mathematical restatements, proof outlines, and the scope/limitations of prior-formalization searches in [SOURCES.md](SOURCES.md).
-- Verification record, theorem axiom reports and SHA-256 hashes in [VERIFICATION.txt](VERIFICATION.txt).
+- Verification records, theorem axiom reports and SHA-256 hashes: [Batch 01](VERIFICATION.txt), [Batch 02](Batch02/VERIFICATION.txt).
+- Individual source correspondence and public prior-formalization screening for the new modules: [Batch 02 source index](Batch02/README.md).
 - A pinned Lean and Mathlib environment. No `sorry`, user-defined axioms, or `native_decide` in the completed proofs.
 
 ## First 20 problems / 首批 20 题
+
+**Screening correction (2026-12-26):** a later exact corpus search found a pre-existing unfinished Lean statement of the main inequality in Austrian2023PreliminaryP1. Our completed proof remains as a learning record but this entry is excluded from the stricter novelty count. The replacement [COMC2026C4b](LeanMathProofs/Batch02/COMC2026C4b.lean) was independently checked and screened. [Batch 01 recheck](Batch02/Batch01NoveltyRecheck.md).
 
 | Area | Lean file | Mathematical result |
 |---|---|---|
@@ -21,7 +24,7 @@ This is a personal learning project initiated by an undergraduate student. The f
 | Number theory / 数论 | [BMO2025Q1](LeanMathProofs/BMO2025Q1.lean) | Prime-power divisibility ramps |
 | Number theory / 数论 | [SwissMO2025N1](LeanMathProofs/SwissMO2025N1.lean) | Complete range of a gcd ratio |
 | Number theory / 数论 | [MR2026S728](LeanMathProofs/MR2026S728.lean) | Prime congruences and a cubic inequality |
-| Inequalities / 不等式 | [Austrian2023PreliminaryP1](LeanMathProofs/Austrian2023PreliminaryP1.lean) | Square-root product inequality and infinitely many equality cases |
+| Inequalities / 不等式 | [Austrian2023PreliminaryP1](LeanMathProofs/Austrian2023PreliminaryP1.lean) | Square-root product inequality and infinitely many equality cases (prior public Lean statement found; not in screened count) |
 | Inequalities / 不等式 | [Austrian2024FinalP1](LeanMathProofs/Austrian2024FinalP1.lean) | Sharp quartic constant and equality |
 | Inequalities / 不等式 | [Austrian2025PreliminaryP1](LeanMathProofs/Austrian2025PreliminaryP1.lean) | Strict reciprocal-square inequality |
 | Inequalities / 不等式 | [Austrian2026RegionalP1](LeanMathProofs/Austrian2026RegionalP1.lean) | Minimum under a product constraint |
@@ -37,6 +40,12 @@ This is a personal learning project initiated by an undergraduate student. The f
 | Combinatorics / 组合 | [CJMO2026J1](LeanMathProofs/CJMO2026J1.lean) | Minimum distinct integer squares |
 | Combinatorics / 组合 | [CJMO2026J3](LeanMathProofs/CJMO2026J3.lean) | Weighted lattice-point cancellation |
 | Combinatorics / 组合 | [Euclid2026Q8B](LeanMathProofs/Euclid2026Q8B.lean) | Counting obtuse integral triangles |
+
+## Second batch / 第二批 60 项
+
+See the [full source, proof and screening index](Batch02/README.md). The journal group includes a proved inequality conjecture stated by Christophe Chesneau in 2026; it is not claimed as a peer-reviewed or first-ever result. The axiom studies prove specific consequences only under their stated structural hypotheses.
+
+第二批新增 20 道公开竞赛/题单题、20 条期刊数学命题、20 个专门公理化体系专题。公开检索中定位到已有精确 Lean 证明的候选被排除。
 
 ## Reproduce
 
