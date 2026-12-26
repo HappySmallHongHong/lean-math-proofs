@@ -1,0 +1,2 @@
+ApartnessSpace: exact public Lean proof of equivalence of non-apartness in dbccpage/19L57G1, lean4/Derivation/Apartness.lean, indist_equivalence; https://github-wiki-see.page/m/dbccpage/19L57G1/wiki/textbook_u56_sameness_earned_from_difference .
+ArgumentationStable: public Lean-based ArgBench includes Dung argumentation frameworks and extension semantics; conservatively excluded (https://ptal.github.io/papers/jilin-wang-winter2026.pdf#page=5).
