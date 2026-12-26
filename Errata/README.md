@@ -30,6 +30,10 @@ During formalization we sometimes encounter a precisely stated mathematical erro
 | [Harding–Wilce, author-hosted draft Definition 4](HardingWilce-TestSpaceDefinition4.md) | Complementary union is incorrectly stated as an event / 互补事件并集应为完整测试 | Literal all-perspective consequence, two-outcome counterexample and corrected finite test-space laws |
 | [Jekl–Rebenda (2026), Corollary 3](JeklRebenda-2026-Corollary3.md) | Claimed lower bound on exponent permits false inequality / 指数约束方向不足 | Exact rational counterexample; sufficient corrected exponent range 0<s≤min(α/β,1) |
 | [Lahwate et al. (2026), Theorem 2.8](Lahwate-2026-Theorem2.8.md) | Geometric h-convex upper ratio fails under printed hypotheses / 几何 h 凸上界反例 | Exact constant-function counterexample; corrected arithmetic-coordinate pair, stronger reciprocal axiom recovers upper bound |
+| [Jekl–Rebenda (2026), Corollary 4](JeklRebenda-2026-Corollary4.md) | Radical bound fails for printed exponent domain s≥1 / 根式界的指数范围错误 | Exact rational counterexample via quadratic equivalence; corrected sufficient 0<s≤1 |
+| [Abi-Khuzam (2000), Proposition 2](AbiKhuzam-2000-Equality.md) | Nonnegative equality clause omits zero cases / 非负情形遗漏零边界等号 | Exact counterexample and corrected iff all strictly positive entries are equal |
+| [Symmetry (2021), affine singquandle Example 1](AffineBondle-2021-Examples1-2.md) | Missing coefficient condition / 缺失参数条件 | Mod5 counterexample and exact field product condition; prior mathematical correction credited |
+| [Symmetry (2021), affine bondle Example 2](AffineBondle-2021-Examples1-2.md) | Restriction fails for permitted trivial quandle / 平凡拟群反例 | Mod5 counterexample and exact field condition including α=1 |
 
 [Verification logs and SHA-256](VERIFICATION.txt). Several notes link already-counted modules (including Batch09 CausalSite and ReferentialSuccess). The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
 

@@ -181,3 +181,41 @@ SHA256 bb266715ae809a185d0c8eeba78f1c162a7f2c066fae160fe07524a81ceef906
 'LahwateHConvexRatio.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LahwateHConvexRatio.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
 EXIT=0
+
+=== Errata/ParaHyperbolicCorollary4.lean ===
+SHA256 3ba5f01212cf7b114196d46d6b6d968d21dd276b8f98eea2658f858574723d3b
+'ParaHyperbolicCorollary4.root_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParaHyperbolicCorollary4.root_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParaHyperbolicCorollary4.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParaHyperbolicCorollary4.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/AbiKhuzamEquality.lean ===
+SHA256 373e5db207a1b53ea88bbe2ced0e5fcab3ccf83ac300f6a919736eee497127e1
+'AbiKhuzamEquality.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbiKhuzamEquality.inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbiKhuzamEquality.corrected_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbiKhuzamEquality.positive_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbiKhuzamEquality.printed_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/BondleAffineConditions.lean ===
+SHA256 0dc4cd68ec9a53564d5fa22c3a56b04f7a389ce993a58727dd09c08ef2fd86a1
+'BondleAffineConditions.sing_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondleAffineConditions.bond_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondleAffineConditions.bond_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondleAffineConditions.sing_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondleAffineConditions.bond_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch11/OrientedBondle.lean ===
+SHA256 3e8f444b80719cc32098a119f7096e865a31b662c337e6eec89561c1b30eab5d
+'OrientedBondle.equivariant' does not depend on any axioms
+'OrientedBondle.example1Fails' depends on axioms: [propext, Quot.sound]
+'OrientedBondle.repaired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientedBondle.trivialWithBond' does not depend on any axioms
+'OrientedBondle.example2Model' depends on axioms: [propext, Quot.sound]
+'OrientedBondle.example2Fails' depends on axioms: [propext, Quot.sound]
+'OrientedBondle.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientedBondle.actualNontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
