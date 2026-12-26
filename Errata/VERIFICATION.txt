@@ -335,3 +335,41 @@ SHA256 feff81ae9e9c7497fcdfa7917153bf8ce1dfdb51d05221ea717f9163d45a74df
 'ExternalContextualGrammar.balancedLanguage' depends on axioms: [propext, Quot.sound]
 'ExternalContextualGrammar.printedCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
 EXIT=0
+
+=== Errata/RenLogConvexRange.lean ===
+SHA256 4d572865231b1926b9fa8f54fadcaca39cc02175a211bb6e9671a014545a1856
+'RenLogConvexRange.gap_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenLogConvexRange.left_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenLogConvexRange.gap_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenLogConvexRange.corrected_log_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenLogConvexRange.corrected_corollary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenLogConvexRange.witness_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenLogConvexRange.witness_log_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenLogConvexRange.witness_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenLogConvexRange.exact_lower_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/EcheniqueFryerSpectralBound.lean ===
+SHA256 e1bbff6921c9a58fe33167a960e25f9f9de8474c0d463a988731f8a6dfb3fb8d
+'EcheniqueFryerSpectralBound.weak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EcheniqueFryerSpectralBound.swap_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EcheniqueFryerSpectralBound.swap_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EcheniqueFryerSpectralBound.swap_perron' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EcheniqueFryerSpectralBound.swap_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EcheniqueFryerSpectralBound.exact_equal_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/RenRatioGap.lean ===
+SHA256 91247119443628a4116e4d13890ac67124c96884fcfd0c50fcade9a3c69a4d1c
+'RenRatioGap.decreasing_totalized_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenRatioGap.affine_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenRatioGap.affine_example_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenRatioGap.affine_example_decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenRatioGap.raw_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenRatioGap.secants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenRatioGap.scaled_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenRatioGap.corrected_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenRatioGap.corrected_decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenRatioGap.ratio_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenRatioGap.ratio_decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

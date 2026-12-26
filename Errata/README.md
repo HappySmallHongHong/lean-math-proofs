@@ -47,6 +47,11 @@ During formalization we sometimes encounter a precisely stated mathematical erro
 | [Montalvo–Reynal-Querol (2008), Property 1b & Theorem 2](MontalvoReynalQuerol-2008-SplitBoundary.md) | Strict split fails at allowed boundary / 分割边界严格不等式错误 | Exact equality counterexample and corrected weak iff α≥1 for arbitrary finite splits |
 | [Pasupuleti (2026), Theorem 2.3 & Remark 2.4, inspected publisher HTML](Pasupuleti-2026-HarmonicBalance.md) | Harmonic mean incorrectly below minimum / 调和平均数界方向错误 | Exact counterexample, corrected strict interval and exact weight comparison |
 | [Marcus (1969), Proposition 3 proof](Marcus-1969-CurrySeed.md) | Seed word yields extra word a / 种子串笔误 | Exact generated-language equivalences and corrected seed in standalone companion |
+| [Ren (2026), Corollary 2.4](Ren-2026-LogConvexRange.md) | Missing nonnegative-log hypothesis / 缺失对数非负条件 | Exact positive log-convex counterexample and full corrected chain for f≥1 |
+| [Ren (2026), Theorem 2.6](Ren-2026-RatioDomain.md) | Undefined zero gap ratios / 零分母 | Two affine examples, corrected denominator-free inequalities and positive-denominator equivalences |
+| [Echenique–Fryer (June 2006 author manuscript), Lemma 6(2)](EcheniqueFryer-2006-SpectralBound.md) | Irreducibility does not ensure strict modulus dominance / 不可约不保证模严格支配 | Irreducible ±1 eigenvalue counterexample, arbitrary finite weak modulus bound given positive eigenvector |
+| [Zhang–Xing–Wu (2012), Theorem 4.12](ZhangXingWu-2012-IFSSimilarity.md) | Complement-zero not implied by inclusion axioms / 包含度不足以推出补集相似度零 | Paper’s own two-object formula gives 1/2; corrected S2–S4 and exact extra condition, linked main proof |
+| [COMC2018 B3 official solution](COMC-2018-B3-Typo.md) | Local wrong starting value / 起始值笔误 | Exact doubling-sum calculations, correct final answer unchanged, linked main proof |
 
 [Verification logs and SHA-256](VERIFICATION.txt). Several notes link already-counted modules (including Batch09 CausalSite and ReferentialSuccess). The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
 
