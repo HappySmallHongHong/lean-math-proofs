@@ -8,12 +8,17 @@ During formalization we sometimes encounter a precisely stated mathematical erro
 |---|---|---|
 | [Zhang–Xi (2026), Theorem 3.8](ZhangXi-2026-Theorem3.8.md) | Unnecessary and false extra necessary condition in reverse inequality / 反向不等式额外必要条件错误 | Two exact universal equivalences and universal counterexample |
 | [Xu–Sun–Chen (2026), Lemma 4](XuSunChen-2026-Lemma4.md) | Strict negative on a closed interval contradicts zero endpoint; minor endpoint typo / 区间端点笔误 | Strict negativity on [0,1), endpoint zero |
+| [Meštrović (2024), eight-means chain](Mestrovic-2024-EightMeans.md) | Seventh link has a concrete strict reversal / 第七项严格反例 | Corrected upper bound by arithmetic mean, precise equality |
+| [Crux MA263 (2024)](Crux-2024-MA263-MA288.md) | Intermediate length expression typo / 中间长度公式笔误 | Correct expression; final identity unchanged |
+| [Crux MA288 (2024)](Crux-2024-MA263-MA288.md) | French boundary translation contradicts itself / 法语边界条件矛盾 | English condition and corrected count 99 |
 | [Chesneau (2026), Theorem 4.1 and Cor. 4.2](Chesneau-2026-UniformWeights.md) | Equal-weight equality clause false / 等权并非等号充分条件 | Counterexample and exact corrected equality iff for the three-variable quadratic case |
 
-[Verification logs and SHA-256](VERIFICATION.txt). The first two notes link previously counted modules. The new standalone companion under this directory is verified separately and not added to the repository's batch-module totals. Reproduce it from the root with:
+[Verification logs and SHA-256](VERIFICATION.txt). The first two notes link previously counted modules. The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
 
 ```sh
-lake env lean -DwarningAsError=true Errata/ChesneauUniformWeightsEquality.lean
+for f in Errata/*.lean; do
+  lake env lean -DwarningAsError=true "$f"
+done
 ```
 
 No authors or publishers were contacted; these are independent mathematical observations. Where a publisher later corrects the source, we will link and distinguish that version.

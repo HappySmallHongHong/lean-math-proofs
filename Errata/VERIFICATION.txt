@@ -23,3 +23,26 @@ SHA256 0b43215ab7b5c9d99ec8b7fa56248293a770c7f9b3d64e9af31259926275b807
 'ChesneauUniformWeightsEquality.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChesneauUniformWeightsEquality.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
 EXIT=0
+
+=== Errata/CruxMA263Typo.lean ===
+SHA256 66dd233ea49f66bc9c86741adca4591f3d73ec3316fb6ae52a279ba4d1b1d05b
+'CruxMA263Typo.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CruxMA263Typo.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch06/CruxMA288.lean ===
+SHA256 91f22492fbc2d9c3928b4aaecb2ac2fb6ce5db47eb44ff7ce4ecab48d8a18d8c
+'CruxMA288.unique' depends on axioms: [propext, Quot.sound]
+'CruxMA288.count_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CruxMA288.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CruxMA288.model_valid' depends on axioms: [propext, Quot.sound]
+'CruxMA288.french_conflict' does not depend on any axioms
+'CruxMA288.goldParity_iff' does not depend on any axioms
+EXIT=0
+
+=== Errata/MestrovicEightMeansBrokenLink.lean ===
+SHA256 3cae18566fd43705f7ba32dbd588c13e13c99f0ac5a8fdbf9fc93f1f1fe5b64d
+'MestrovicEightMeansBrokenLink.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MestrovicEightMeansBrokenLink.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MestrovicEightMeansBrokenLink.corrected_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

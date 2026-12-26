@@ -13,3 +13,5 @@ More generally for uniform positive weights and p=0, a strictly convex f gives e
 Formal companion: [ChesneauUniformWeightsEquality.lean](ChesneauUniformWeightsEquality.lean); declarations `counterexample`, `gap`, and `corrected` passed the independent strict Lean check. This is separate errata evidence, not counted among the main proof modules. See [VERIFICATION](VERIFICATION.txt).
 
 This is an independent correction note, not an author-approved or publisher-issued erratum. Scope is restricted to the formal result stated above.
+
+As of 26 December 2026, bounded searches for the DOI and paper title with correction/erratum terms did not locate a separately published correction. This is not exhaustive.
