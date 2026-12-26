@@ -1,0 +1,17 @@
+Screening identifiers and counts; source snippets omitted.
+Canonical entries 140214
+88699 COMC2018C2
+96319 COMC2018C2
+118840 COMC2019B2
+137086 COMC2018B3
+SCAN lean60_batch02_geometry_screen/minif2f
+HITS 0
+SCAN lean60_batch02_geometry_screen/proofnet
+HITS 0
+SCAN lean60_batch02_geometry_screen/compfiles
+HITS 0
+SCAN lean-math-proofs-batch15/LeanMathProofs
+HITS 0
+SCAN lean-math-proofs-batch15/.lake/packages/mathlib/Mathlib
+COMC2015B1 NumberTheory/FactorisationProperties.lean
+HITS 1
