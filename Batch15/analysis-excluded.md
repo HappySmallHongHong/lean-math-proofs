@@ -1,0 +1,5 @@
+- Han20-67 Thm2.2+Cor2.3 already exact Batch09 HanBoxedMeanSharpConstant. Excluded.
+- Dragomir JIA2012 Thm6 logarithmic corollary of Thm5 not counted separately.
+- Ren Cor2.4 (missing f≥1) and Thm2.6 zero denominator separate errata by root, not counted.
+- Generic ordinary Jensen, Young, AMGM, Newton or univariate divergence results not counted alone. CSLibFrontier Lorentzian/bivariate Newton ULC and Gurvits mixed discriminant adjacent inequalities concern special polynomial classes; not arbitrary-order arbitrary ULC two-index claim. Mathlib quasilinear_on means quasiconvex and quasiconcave, unrelated positive additive normalization. Coordinate divergence uses arbitrary separately convex function.
+- Source scope clarified where inverse at zero or positive additive normalization matters. No worldwide-first claim.
