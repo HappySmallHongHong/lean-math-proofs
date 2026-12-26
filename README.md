@@ -8,10 +8,10 @@ This is a personal learning project initiated by an undergraduate student. The p
 
 ## What is included
 
-- **322 checked modules (320 qualifying candidates after the documented public screening):** first batch 20 problems; [second batch 60 modules](Batch02/README.md) (20 competition/published-sheet problems, 20 journal mathematical propositions, and 20 specialized axiomatic-system studies), plus one replacement contest problem after the stricter Batch 01 recheck; [third batch 60 modules](Batch03/README.md) (20 publicly sourced problems, 20 journal propositions, and 20 specialized axiomatic-system studies); [fourth batch 60 modules](Batch04/README.md) (20 publicly sourced problems, 20 journal propositions and 20 specialized axiomatic-system studies), plus one replacement journal proposition after the Batch 03 rescreen; [fifth batch 60 modules](Batch05/README.md) (20 publicly sourced problems, 20 journal propositions and 20 specialized axiomatic-system studies); [sixth batch 60 modules](Batch06/README.md) (same categories). Axioms are explicit assumptions, not newly asserted global axioms; the studies verify derived consequences and concrete models.
+- **382 checked modules (380 qualifying candidates after the documented public screening):** first batch 20 problems; [second batch 60 modules](Batch02/README.md) (20 competition/published-sheet problems, 20 journal mathematical propositions, and 20 specialized axiomatic-system studies), plus one replacement contest problem after the stricter Batch 01 recheck; [third batch 60 modules](Batch03/README.md) (20 publicly sourced problems, 20 journal propositions, and 20 specialized axiomatic-system studies); [fourth batch 60 modules](Batch04/README.md) (20 publicly sourced problems, 20 journal propositions and 20 specialized axiomatic-system studies), plus one replacement journal proposition after the Batch 03 rescreen; [fifth batch 60 modules](Batch05/README.md) (20 publicly sourced problems, 20 journal propositions and 20 specialized axiomatic-system studies); [sixth batch 60 modules](Batch06/README.md) and [seventh batch 60 modules](Batch07/README.md) (same categories). Axioms are explicit assumptions, not newly asserted global axioms; the studies verify derived consequences and concrete models.
 - Source links, mathematical restatements, proof outlines, and the scope/limitations of prior-formalization searches in [SOURCES.md](SOURCES.md).
-- Verification records, theorem axiom reports and SHA-256 hashes: [Batch 01](VERIFICATION.txt), [Batch 02](Batch02/VERIFICATION.txt), [Batch 03](Batch03/VERIFICATION.txt), [Batch 04](Batch04/VERIFICATION.txt), [Batch 05](Batch05/VERIFICATION.txt), [Batch 06](Batch06/VERIFICATION.txt).
-- Individual source correspondence and public prior-formalization screening for the new modules: [Batch 02 source index](Batch02/README.md), [Batch 03 source index](Batch03/README.md), [Batch 04 source index](Batch04/README.md), [Batch 05 source index](Batch05/README.md), [Batch 06 source index](Batch06/README.md).
+- Verification records, theorem axiom reports and SHA-256 hashes: [Batch 01](VERIFICATION.txt), [Batch 02](Batch02/VERIFICATION.txt), [Batch 03](Batch03/VERIFICATION.txt), [Batch 04](Batch04/VERIFICATION.txt), [Batch 05](Batch05/VERIFICATION.txt), [Batch 06](Batch06/VERIFICATION.txt), [Batch 07](Batch07/VERIFICATION.txt).
+- Individual source correspondence and public prior-formalization screening for the new modules: [Batch 02 source index](Batch02/README.md), [Batch 03 source index](Batch03/README.md), [Batch 04 source index](Batch04/README.md), [Batch 05 source index](Batch05/README.md), [Batch 06 source index](Batch06/README.md), [Batch 07 source index](Batch07/README.md).
 - A pinned Lean and Mathlib environment. No `sorry`, user-defined axioms, or `native_decide` in the completed proofs.
 
 ## First 20 problems / 首批 20 题
@@ -71,6 +71,12 @@ See the [source, proof and lightweight review index](Batch03/README.md). All acc
 
 第六批继续20道公开竞赛题、20条有刊物来源的数学命题及20种专门公理体系。对论文中的确证错误另立勘误目录，明确原命题、反例、修正范围与真实验证。
 
+## Seventh batch / 第七批 60 项
+
+[Source, proof and lightweight review index](Batch07/README.md). This batch adds 20 competition problems, 20 journal-sourced propositions (including published educational-journal problems), and 20 specialized axiomatic-system studies. Exact prior declarations and closely subsumed candidates were excluded, and one uncompleted finite computation was replaced by a fully checked proof. Three separate mathematical corrections are documented; the all-real generalized sigmoid subadditivity claim is disproved by a smooth counterexample and corrected on the same-sign half-lines in a non-strict form.
+
+第七批60项已严格检查，公开查重后保守排除重合候选；独立勘误增加三条，不计入主模块。采用独立表述、精确出处与真实形式化验证依据，不宣称全球首次。
+
 ## Independently checked errata / 独立论文勘误
 
 See [Errata](Errata/README.md) for source-specific corrections, checked counterexamples, precise corrected statements and Lean proofs. These notes are independent observations, not official author-issued errata. No correction is counted twice.
@@ -95,6 +101,8 @@ bash check.sh
 ```
 
 Lean version: `leanprover/lean4:v4.19.0`. Mathlib is pinned at commit `c44e0c8ee63ca166450922a373c7409c5d26b00b`. The theorem audit checks every file individually and prints axiom dependencies. For all accepted proofs the only permitted dependencies are the standard logical axioms `propext`, `Classical.choice`, and `Quot.sound` (or a subset). Finite problems may use Lean's kernel-checked `decide`.
+
+GitHub Actions provides a separate [hosted verification workflow](https://github.com/HappySmallHongHong/lean-math-proofs/actions/workflows/lean.yml) whenever the aggregate library is updated. It builds the pinned project and strictly checks standalone errata; the full per-module audit is also available via manual dispatch. The run history, not the presence of the workflow, establishes whether a hosted run succeeded. Local audit records remain the primary batch verification evidence. The workflow uses standard public-repository runners and does not require secrets or write permissions.
 
 ## 中文说明
 
