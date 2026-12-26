@@ -140,3 +140,44 @@ SHA256 20d1ec7d2ba74df5f1152cea5e7a07ff2bcc937c1b34c45757c09a7561a9ae14
 'BosnjakCorollaryInterval.eq12_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BosnjakCorollaryInterval.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
 EXIT=0
+
+=== Errata/SayyariMidpointDirection.lean ===
+SHA256 344098f7eaa9ecafdb59c37e37d4c7a98063161fedd5bdf3f06069be8eb8cf85
+'SayyariMidpointDirection.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SayyariMidpointDirection.reciprocal_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SayyariMidpointDirection.printed_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/ParaHyperbolicInverseDomain.lean ===
+SHA256 b732684807303aff27f92f81e2ca0657f6dd6836e6eb5e8d4dfe59de9cce3c56
+'ParaHyperbolicInverseDomain.q_le_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParaHyperbolicInverseDomain.range_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParaHyperbolicInverseDomain.p_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParaHyperbolicInverseDomain.q_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParaHyperbolicInverseDomain.q_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParaHyperbolicInverseDomain.p_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParaHyperbolicInverseDomain.forward_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParaHyperbolicInverseDomain.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch10/AlgebraicTestSpace.lean ===
+SHA256 e82704a739af29e0b04383d054d9f067dee304c7beef90ec6e25b20b6d002915
+'Batch10.AlgebraicTestSpace.perspectiveRefl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch10.AlgebraicTestSpace.perspectiveTrans' depends on axioms: [propext, Quot.sound]
+'Batch10.AlgebraicTestSpace.model' depends on axioms: [propext, Quot.sound]
+'Batch10.AlgebraicTestSpace.literalPerspectiveAll' depends on axioms: [propext, Quot.sound]
+'Batch10.AlgebraicTestSpace.correctedNotAll' depends on axioms: [propext, Quot.sound]
+EXIT=0
+
+=== Errata/ParaHyperbolicCorollary3.lean ===
+SHA256 10377a6c523788546fff2d3046dd4efafa8aab4e04048f9be724731a20af2700
+'ParaHyperbolicCorollary3.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParaHyperbolicCorollary3.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/LahwateHConvexRatio.lean ===
+SHA256 bb266715ae809a185d0c8eeba78f1c162a7f2c066fae160fe07524a81ceef906
+'LahwateHConvexRatio.corrected_original_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LahwateHConvexRatio.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LahwateHConvexRatio.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
