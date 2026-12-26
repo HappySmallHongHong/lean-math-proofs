@@ -280,3 +280,58 @@ SHA256 29c3a146c4ddf85ebcfc06e5e15fa979bb661615821bc0bf95b418cec1eb6bf1
 'PSRUFuzzyFilterVariable.printed_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PSRUFuzzyFilterVariable.exact_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
 EXIT=0
+
+=== Errata/GoswamiPalesAbsoluteSlope.lean ===
+SHA256 fb8e383551ccad4886aaaf19b6dd01e9d9e0c01f60ef94a7f152aac73e5c6710
+'GoswamiPalesAbsoluteSlope.error_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoswamiPalesAbsoluteSlope.error_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoswamiPalesAbsoluteSlope.zero_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoswamiPalesAbsoluteSlope.one_sided_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoswamiPalesAbsoluteSlope.exact_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoswamiPalesAbsoluteSlope.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/PasupuletiHarmonicBalance.lean ===
+SHA256 63e516e7ec0e3847955d0d21d5e62696cc4ca90d12943304422a03643a9af91a
+'PasupuletiHarmonicBalance.exact_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PasupuletiHarmonicBalance.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PasupuletiHarmonicBalance.diff_from_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PasupuletiHarmonicBalance.weight_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PasupuletiHarmonicBalance.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PasupuletiHarmonicBalance.strict_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PasupuletiHarmonicBalance.min_is_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PasupuletiHarmonicBalance.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/MontalvoReynalQuerolSplit.lean ===
+SHA256 b066f0669e503b3f0fca687583dea36954220b7ac60c67ea55eee3e526c89631
+'MontalvoReynalQuerolSplit.positive_scale_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MontalvoReynalQuerolSplit.below_one_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MontalvoReynalQuerolSplit.corrected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MontalvoReynalQuerolSplit.term_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MontalvoReynalQuerolSplit.exact_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MontalvoReynalQuerolSplit.item_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MontalvoReynalQuerolSplit.sum_split_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MontalvoReynalQuerolSplit.member_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MontalvoReynalQuerolSplit.weak_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/ExternalContextualGrammar.lean ===
+SHA256 feff81ae9e9c7497fcdfa7917153bf8ce1dfdb51d05221ea717f9163d45a74df
+'ExternalContextualGrammar.least' depends on axioms: [propext, Quot.sound]
+'ExternalContextualGrammar.grows' depends on axioms: [propext, Quot.sound]
+'ExternalContextualGrammar.printedLanguage' depends on axioms: [propext, Quot.sound]
+'ExternalContextualGrammar.correctedLanguage' depends on axioms: [propext, Quot.sound]
+'ExternalContextualGrammar.balancedLanguage' depends on axioms: [propext, Quot.sound]
+'ExternalContextualGrammar.printedCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/ExternalContextualGrammar.lean ===
+SHA256 feff81ae9e9c7497fcdfa7917153bf8ce1dfdb51d05221ea717f9163d45a74df
+'ExternalContextualGrammar.least' depends on axioms: [propext, Quot.sound]
+'ExternalContextualGrammar.grows' depends on axioms: [propext, Quot.sound]
+'ExternalContextualGrammar.printedLanguage' depends on axioms: [propext, Quot.sound]
+'ExternalContextualGrammar.correctedLanguage' depends on axioms: [propext, Quot.sound]
+'ExternalContextualGrammar.balancedLanguage' depends on axioms: [propext, Quot.sound]
+'ExternalContextualGrammar.printedCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

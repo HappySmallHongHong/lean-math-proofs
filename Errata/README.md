@@ -43,6 +43,10 @@ During formalization we sometimes encounter a precisely stated mathematical erro
 | [Mahajne–Volij (2020) working paper, Claim 1 Eq. (1)](MahajneVolij-2020-Example1-Claim1.md) | Even-cardinality tail index off by one / 偶数规模尾部索引差一 | Exact corrected median cardinality and proper induction subset |
 | [Yiarayong–Wachirawongsakorn (2018), Example 2](Yiarayong-2018-PSRU-Example2.md) | Wrong distinguished constant in division model / 除法模型指定常元应为零 | Exact counterexample, unique valid constant, and non-BE model |
 | [Yiarayong–Wachirawongsakorn (2018), Theorem 12 Eq. (29)](Yiarayong-2018-PSRU-Theorem12.md) | Membership variable is wrong / 隶属度变量错误 | Boolean counterexample and exact corrected equivalence for fuzzy filters |
+| [Goswami–Páles (2023), Proposition 3.4](GoswamiPales-2023-AbsoluteSlope.md) | One-sided slope insufficient / 单侧斜率条件不足 | Exact open-interval counterexample and general corrected absolute-slope theorem |
+| [Montalvo–Reynal-Querol (2008), Property 1b & Theorem 2](MontalvoReynalQuerol-2008-SplitBoundary.md) | Strict split fails at allowed boundary / 分割边界严格不等式错误 | Exact equality counterexample and corrected weak iff α≥1 for arbitrary finite splits |
+| [Pasupuleti (2026), Theorem 2.3 & Remark 2.4, inspected publisher HTML](Pasupuleti-2026-HarmonicBalance.md) | Harmonic mean incorrectly below minimum / 调和平均数界方向错误 | Exact counterexample, corrected strict interval and exact weight comparison |
+| [Marcus (1969), Proposition 3 proof](Marcus-1969-CurrySeed.md) | Seed word yields extra word a / 种子串笔误 | Exact generated-language equivalences and corrected seed in standalone companion |
 
 [Verification logs and SHA-256](VERIFICATION.txt). Several notes link already-counted modules (including Batch09 CausalSite and ReferentialSuccess). The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
 
