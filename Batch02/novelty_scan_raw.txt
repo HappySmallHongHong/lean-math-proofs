@@ -1,0 +1,54 @@
+miniF2F f0a20e14c1eeccd859d51bb4c2b3ee487889c303
+
+miniF2F (507 statement records scanned)
+SwissMO2027N0: 0 candidate matches
+SwissMO2027N1: 0 candidate matches
+SwissMO2026N1: 0 candidate matches
+SwissMO2026N2: 0 candidate matches
+SwissMO2025N2: 0 candidate matches
+SwissMO2024N1: 0 candidate matches
+SwissMO2024N2: 0 candidate matches
+MR2026J729: 0 candidate matches
+MR2026S721: 0 candidate matches
+MR2026J733: 0 candidate matches
+ProofNet 509ad79710ed4f46ff5c282ed5640c1aa9ac3f30
+
+ProofNet (2799 statement records scanned)
+SwissMO2027N0: 0 candidate matches
+SwissMO2027N1: 0 candidate matches
+SwissMO2026N1: 0 candidate matches
+SwissMO2026N2: 0 candidate matches
+SwissMO2025N2: 0 candidate matches
+SwissMO2024N1: 0 candidate matches
+SwissMO2024N2: 0 candidate matches
+MR2026J729: 0 candidate matches
+MR2026S721: 0 candidate matches
+MR2026J733: 0 candidate matches
+
+mathlib4 v4.19.0 (158102 statement records scanned)
+SwissMO2027N0: 0 candidate matches
+SwissMO2027N1: 0 candidate matches
+SwissMO2026N1: 0 candidate matches
+SwissMO2026N2: 0 candidate matches
+SwissMO2025N2: 0 candidate matches
+SwissMO2024N1: 0 candidate matches
+SwissMO2024N2: 0 candidate matches
+MR2026J729: 0 candidate matches
+MR2026S721: 0 candidate matches
+MR2026J733: 0 candidate matches
+
+Lean Workbook + Plus canonical JSON (140214 statement records scanned)
+SwissMO2027N0: 0 candidate matches
+SwissMO2027N1: 0 candidate matches
+SwissMO2026N1: 0 candidate matches
+SwissMO2026N2: 1 candidate matches
+  133944 lean_workbook_plus 'Find the invariant of the sequence defined as: $a_n = (a_{n-1} + a_{n-2} + a_{n-3} + a_{n-4} + a_{n-5} + a_{n-6}) \\mod 10$, where $a_1 = 1, a_2 = 0, a_3 = 1, a_4 = 0, a_5 = 1, a_6 = 0$.\ntheorem lean_workbook_plus_76623 (a : ℕ → ℕ) (a1 : a 0 = 1) (a2 : a 1 = 0) (a3 : a 2 = 1) (a4 : a 3 = 0) (a5 : a 4 = 1) (a6 : a 5 = 0) (hn: a (n + 6) = (a n + a (n + 1) + a (n + 2) + a (n + 3) + a (n + 4) + a (n + 5)) % 10) : ∃ n, a (n + 6) = a n ∧ a (n + 7) = a (n + 1) ∧ a (n + 8) = a (n + 2) ∧ a (n + 9) = a (n + 3) ∧ a (n + 10) = a (n + 4) ∧ a (n + 11) = a (n + 5)   :=  by sorry'
+SwissMO2025N2: 0 candidate matches
+SwissMO2024N1: 2 candidate matches
+  112333 lean_workbook_plus 'Prove that $a\\mid (a+1)(b+1)(c+1) - (b+c)(a+1)$.\ntheorem lean_workbook_plus_55012 : ∀ a b c : ℤ, a ∣ (a + 1) * (b + 1) * (c + 1) - (b + c) * (a + 1)   :=  by sorry'
+  119007 lean_workbook_plus "If $24|ab+1$ , it means that $ab+1 \\equiv 0 \\pmod 8$ and $ab+1 \\equiv 0 \\pmod 3$ . Checking all the cases, you see that we should have either $a \\equiv -1$ or $b \\equiv -1 \\pmod 8$ . It's the same for $3$ , it means we have either $a \\equiv -1$ or $b \\equiv -1 \\pmod 3$ . So $24|(a+1)(b+1)$ . The rest is easy.\ntheorem lean_workbook_plus_61686  (a b : ℤ)\n  (h₀ : 24 ∣ (a * b + 1)) :\n  24 ∣ (a + 1) * (b + 1)   :=  by sorry"
+SwissMO2024N2: 0 candidate matches
+MR2026J729: 0 candidate matches
+MR2026S721: 1 candidate matches
+  130353 lean_workbook_plus 'prove that equation : $\\sum_{m=1}^{n} \\frac{(2m-1)!!}{(2m)!!} \\cdot \\frac{(2n-2m-1)!!}{(2n-2m)!!}=1 ,(-1)!!=(0!!)=1$ .\ntheorem lean_workbook_plus_73032 (n : ℕ) : ∑ m in Finset.Icc 1 n, ((2 * m - 1).factorial / (2 * m).factorial) * ((2 * n - 2 * m - 1).factorial / (2 * n - 2 * m).factorial) = 1   :=  by sorry'
+MR2026J733: 0 candidate matches
