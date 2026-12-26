@@ -46,3 +46,24 @@ SHA256 3cae18566fd43705f7ba32dbd588c13e13c99f0ac5a8fdbf9fc93f1f1fe5b64d
 'MestrovicEightMeansBrokenLink.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MestrovicEightMeansBrokenLink.corrected_link' depends on axioms: [propext, Classical.choice, Quot.sound]
 EXIT=0
+
+=== Errata/RadulescuPsiCodomain.lean ===
+SHA256 745275048a70a0e71c77b342223a68508f463799211b825f6395ad23c27b6bf1
+'RadulescuPsiCodomain.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadulescuPsiCodomain.not_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadulescuPsiCodomain.real_defined' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/ChesneauSigmoidSubadditivity.lean ===
+SHA256 ddad8e64d7c27e5a8ccfd763e96ac17047fdcf374c96d1f3eb40df7ab06fa276
+'ChesneauSigmoidSubadditivity.counterexample_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChesneauSigmoidSubadditivity.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChesneauSigmoidSubadditivity.corrected_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChesneauSigmoidSubadditivity.corrected_nonpositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/CruxMA294Typo.lean ===
+SHA256 018e9eee7fb6464c0d628825d5698a4e89588aeac0ed2621fa601add0299eaab
+'CruxMA294Typo.corrected_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CruxMA294Typo.counterexample' depends on axioms: [propext]
+EXIT=0

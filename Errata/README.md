@@ -12,6 +12,9 @@ During formalization we sometimes encounter a precisely stated mathematical erro
 | [Crux MA263 (2024)](Crux-2024-MA263-MA288.md) | Intermediate length expression typo / 中间长度公式笔误 | Correct expression; final identity unchanged |
 | [Crux MA288 (2024)](Crux-2024-MA263-MA288.md) | French boundary translation contradicts itself / 法语边界条件矛盾 | English condition and corrected count 99 |
 | [Chesneau (2026), Theorem 4.1 and Cor. 4.2](Chesneau-2026-UniformWeights.md) | Equal-weight equality clause false / 等权并非等号充分条件 | Counterexample and exact corrected equality iff for the three-variable quadratic case |
+| [Rădulescu et al. (2012), Theorem 3.5](Radulescu-2012-PsiCodomain.md) | Natural-number codomain contradicts the logarithmic formula / 陪域笔误 | Exact bracket 5 < ψ(1) < 6; positive real codomain |
+| [Chesneau (2025), Theorem 3.1](Chesneau-2025-SigmoidSubadditivity.md) | Global subadditivity fails for opposite signs / 全实域次可加性错误 | Smooth counterexample; corrected non-strict same-sign statements |
+| [Crux MA294 (2025)](Crux-2025-MA294.md) | Rejected solution branch arithmetic typo / 中间算术笔误 | x=14, x+3=17; final answer unchanged |
 
 [Verification logs and SHA-256](VERIFICATION.txt). The first two notes link previously counted modules. The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
 
