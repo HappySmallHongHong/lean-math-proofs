@@ -1,0 +1,9 @@
+WorkbookPlus records 140214 counts {'Fermat2020Q11': 0, 'Fermat2020Q17': 0, 'Fermat2020Q18': 0, 'Fermat2020Q20': 0, 'Fermat2020Q21': 0, 'Fermat2020Q25': 0, 'Fermat2021Q17': 0, 'Fermat2021Q18': 0, 'Fermat2021Q22': 0, 'Fermat2021Q23': 0}
+miniF2F records 1468 counts {'Fermat2020Q11': 0, 'Fermat2020Q17': 0, 'Fermat2020Q18': 0, 'Fermat2020Q20': 0, 'Fermat2020Q21': 0, 'Fermat2020Q25': 0, 'Fermat2021Q17': 0, 'Fermat2021Q18': 0, 'Fermat2021Q22': 0, 'Fermat2021Q23': 0}
+ProofNet source records 4993 counts {'Fermat2020Q11': 0, 'Fermat2020Q17': 0, 'Fermat2020Q18': 0, 'Fermat2020Q20': 0, 'Fermat2020Q21': 0, 'Fermat2020Q25': 0, 'Fermat2021Q17': 0, 'Fermat2021Q18': 0, 'Fermat2021Q22': 0, 'Fermat2021Q23': 0}
+ProofNet datasets records 99884 counts {'Fermat2020Q11': 0, 'Fermat2020Q17': 0, 'Fermat2020Q18': 0, 'Fermat2020Q20': 0, 'Fermat2020Q21': 0, 'Fermat2020Q25': 0, 'Fermat2021Q17': 0, 'Fermat2021Q18': 0, 'Fermat2021Q22': 0, 'Fermat2021Q23': 0}
+Compfiles records 10803 counts {'Fermat2020Q11': 0, 'Fermat2020Q17': 0, 'Fermat2020Q18': 0, 'Fermat2020Q20': 0, 'Fermat2020Q21': 0, 'Fermat2020Q25': 0, 'Fermat2021Q17': 0, 'Fermat2021Q18': 0, 'Fermat2021Q22': 0, 'Fermat2021Q23': 0}
+Mathlib records 233697 counts {'Fermat2020Q11': 0, 'Fermat2020Q17': 0, 'Fermat2020Q18': 0, 'Fermat2020Q20': 0, 'Fermat2020Q21': 0, 'Fermat2020Q25': 0, 'Fermat2021Q17': 0, 'Fermat2021Q18': 0, 'Fermat2021Q22': 0, 'Fermat2021Q23': 0}
+562 baseline records 562 counts {'Fermat2020Q11': 0, 'Fermat2020Q17': 0, 'Fermat2020Q18': 0, 'Fermat2020Q20': 0, 'Fermat2020Q21': 0, 'Fermat2020Q25': 0, 'Fermat2021Q17': 0, 'Fermat2021Q18': 0, 'Fermat2021Q22': 0, 'Fermat2021Q23': 0}
+HIT historical project docs
+historical project docs records 143 counts {'Fermat2020Q11': 0, 'Fermat2020Q17': 0, 'Fermat2020Q18': 0, 'Fermat2020Q20': 0, 'Fermat2020Q21': 1, 'Fermat2020Q25': 0, 'Fermat2021Q17': 0, 'Fermat2021Q18': 0, 'Fermat2021Q22': 0, 'Fermat2021Q23': 0}
