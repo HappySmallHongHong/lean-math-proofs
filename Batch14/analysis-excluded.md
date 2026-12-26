@@ -1,0 +1,7 @@
+# Exclusions, overlap and scope
+- Ordinary convex and Jensen inequalities, including simple specializations of existing Mathlib theorems, not counted. The approximate-Φ class and Γ properties have specific error terms not equivalent to ordinary convexity. Closure and composition are independent of characterization and Γ; finite Γ telescoping applies to arbitrary Γ functions, not merely powers. Geometric Jensen without continuity uses actual doubling/padding; secant/support equivalence concerns full geometric convexity, not a duplicate finite midpoint theorem.
+- Dragomir upper and lower direction are separate published theorems; Pečarić–Rajić finite normalized family bounds are not a reworded two-vector p-angular bound. Elementary triangle inequality itself not counted.
+- Chesneau integral monotone-function candidate omitted (full measurable scope not checked).
+- Shihab rational weighted Jensen Corollary-like extension omitted as too close to selected finite midpoint result.
+- Springer early-access K-R apparent harmonic-order issue not accepted because independent source access insufficient. Do not publish erratum solely from indexing. Goswami Prop.3.4 is separate checked erratum handled by root, not included in these ten.
+- Bounded search does not establish global novelty or rule out an obscure formalization or an abstract equivalent theorem. All relevant classical ingredients are credited; no source novelty claim for the mathematics itself.
