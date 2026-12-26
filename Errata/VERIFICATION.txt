@@ -67,3 +67,36 @@ SHA256 018e9eee7fb6464c0d628825d5698a4e89588aeac0ed2621fa601add0299eaab
 'CruxMA294Typo.corrected_x' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CruxMA294Typo.counterexample' depends on axioms: [propext]
 EXIT=0
+
+=== Errata/RenJensenMercerCorrections.lean ===
+SHA256 6ab88c149f4feddb08ade09bfcc4f6077ce16a8f3d6393432cda93d98bd08ace
+'RenJensenMercerCorrections.corrected_eq13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenJensenMercerCorrections.corrected_eq13_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenJensenMercerCorrections.corrected_eq20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenJensenMercerCorrections.eq13_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenJensenMercerCorrections.eq20_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/CruxMA239Typo.lean ===
+SHA256 6fffc53593441587a74725cdcc59e831bb34a223bae4bb094812403063d291b3
+'CruxMA239Typo.corrected_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CruxMA239Typo.source_counterexample' depends on axioms: [propext]
+'CruxMA239Typo.six_not_power_three' depends on axioms: [propext]
+EXIT=0
+
+=== Errata/ZuoRenSignedPowerGap.lean ===
+SHA256 2daa616aaa61813d83d4297d86fb255f11c737767afbeaf4ee041f49bfbfa279
+'ZuoRenSignedPowerGap.bad_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZuoRenSignedPowerGap.bad_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZuoRenSignedPowerGap.thm21_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZuoRenSignedPowerGap.log_gap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZuoRenSignedPowerGap.thm23_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZuoRenSignedPowerGap.affine_denominator_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/ZuoRenDecreasingPowerRatio.lean ===
+SHA256 18819f0c284a82cf8746e091490cb34cebf57dbf0e19e4188e300dbe3ef21491
+'ZuoRenDecreasingPowerRatio.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZuoRenDecreasingPowerRatio.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZuoRenDecreasingPowerRatio.affine_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -15,6 +15,11 @@ During formalization we sometimes encounter a precisely stated mathematical erro
 | [Rădulescu et al. (2012), Theorem 3.5](Radulescu-2012-PsiCodomain.md) | Natural-number codomain contradicts the logarithmic formula / 陪域笔误 | Exact bracket 5 < ψ(1) < 6; positive real codomain |
 | [Chesneau (2025), Theorem 3.1](Chesneau-2025-SigmoidSubadditivity.md) | Global subadditivity fails for opposite signs / 全实域次可加性错误 | Smooth counterexample; corrected non-strict same-sign statements |
 | [Crux MA294 (2025)](Crux-2025-MA294.md) | Rejected solution branch arithmetic typo / 中间算术笔误 | x=14, x+3=17; final answer unchanged |
+| [Ren–Ighachane–Sababheh (2025), Theorem 5 Eq. (13)](Ren-2025-JensenMercer.md) | Plus sign in reverse bound gives false claim / 反向估计符号错误 | Exact quadratic counterexample; corrected finite weighted bound and concave reversal |
+| [Ren–Ighachane–Sababheh (2025), Theorem 8 Eq. (20)](Ren-2025-JensenMercer.md) | Extra midpoint coefficient makes false claim / 多余系数 | Exact constant-function counterexample; corrected finite weighted reflected bound |
+| [Crux MA239 (2024), Case 4](Crux-2024-MA239.md) | A quadratic root is misprinted / 方程整数根笔误 | Correct roots −1 and 2; subsequent case rejection unchanged |
+| [Zuo–Ren (2026), Theorems 2.1–2.3](ZuoRen-2026-SignedPowerGap.md) | Signed-value ratio fails, and zero denominator needs a domain condition / 有符号取值与分母范围 | Two exact counterexamples; nonnegative transformed function and positive gap for ratio, universal cross-multiplied correction |
+| [Zuo–Ren (2026), Theorem 2.5(i)](ZuoRen-2026-DecreasingPowerRatio.md) | Incorrect stronger coefficient for decreasing case / 递减情形下界系数错误 | Exact affine counterexample; corrected sharp α/β lower bound |
 
 [Verification logs and SHA-256](VERIFICATION.txt). The first two notes link previously counted modules. The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
 
