@@ -6,6 +6,8 @@ This is an undergraduate student’s AI-assisted learning experiment. The source
 
 中文：这是学生发起的 AI 辅助学习实验。第三批60项均进行了轻量核对，包括来源与数学语义、公开精确 Lean 陈述查重、真实严格编译和公理依赖。发现已公开 Lean 陈述或不合格候选即排除。期刊命题包含期刊发表、转载和独立解出的题目，不声称研究原创。
 
+**Later screening correction:** [MarghidanuPowerMonotonicity](../LeanMathProofs/Batch03/MarghidanuPowerMonotonicity.lean) overlaps a prior public Lean Workbook statement and is now retained only as a historical checked learning record, not included in the screened-new-target count. [Update and replacement](../Batch04/PRIOR_ART_UPDATE.md).
+
 ## Index / 索引
 
 ### Number theory and algebra problems / 数论代数题 (10)
