@@ -100,3 +100,43 @@ SHA256 18819f0c284a82cf8746e091490cb34cebf57dbf0e19e4188e300dbe3ef21491
 'ZuoRenDecreasingPowerRatio.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ZuoRenDecreasingPowerRatio.affine_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
 EXIT=0
+
+=== Errata/StevicLogRatioPositivity.lean ===
+SHA256 f16e6e642bf72dd7925fe0dc359ca71e962da3c03250ec5a3e5b54c87df32794
+'StevicLogRatioPositivity.denom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StevicLogRatioPositivity.positive_of_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StevicLogRatioPositivity.negative_near_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StevicLogRatioPositivity.all_positive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StevicLogRatioPositivity.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/CausalSite.lean ===
+SHA256 7d0a5f86c1142d63e43a3860d6a050d545c2f0f1694df1aae4ce7bbb91aff6f1
+'Batch09.CausalSite.cutFixed' does not depend on any axioms
+'Batch09.CausalSite.cutMono' does not depend on any axioms
+'Batch09.CausalSite.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.CausalSite.literalTrigger' depends on axioms: [propext, Quot.sound]
+'Batch09.CausalSite.noLiteralCompletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeanMathProofs/Batch09/ReferentialSuccess.lean ===
+SHA256 bddbf9999d689b89238021dd37deaa333b1b597a924ee24868f4090a4542f030
+'Batch09.ReferentialSuccess.rankWithSym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.ReferentialSuccess.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.ReferentialSuccess.rankFails' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/SuppesMidpointSign.lean ===
+SHA256 fe9cd4096d64f011bbcfe6aef3bf5c7eb528b31d99e655c955ea449e520bc0ca
+'Batch09.Errata.SuppesMidpointSign.printedFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.Errata.SuppesMidpointSign.correctRecurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch09.Errata.SuppesMidpointSign.printedRecurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/BosnjakCorollaryInterval.lean ===
+SHA256 20d1ec7d2ba74df5f1152cea5e7a07ff2bcc937c1b34c45757c09a7561a9ae14
+'BosnjakCorollaryInterval.hypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BosnjakCorollaryInterval.eq11_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BosnjakCorollaryInterval.eq12_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BosnjakCorollaryInterval.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

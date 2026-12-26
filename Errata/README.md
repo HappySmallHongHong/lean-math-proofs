@@ -20,8 +20,13 @@ During formalization we sometimes encounter a precisely stated mathematical erro
 | [Crux MA239 (2024), Case 4](Crux-2024-MA239.md) | A quadratic root is misprinted / 方程整数根笔误 | Correct roots −1 and 2; subsequent case rejection unchanged |
 | [Zuo–Ren (2026), Theorems 2.1–2.3](ZuoRen-2026-SignedPowerGap.md) | Signed-value ratio fails, and zero denominator needs a domain condition / 有符号取值与分母范围 | Two exact counterexamples; nonnegative transformed function and positive gap for ratio, universal cross-multiplied correction |
 | [Zuo–Ren (2026), Theorem 2.5(i)](ZuoRen-2026-DecreasingPowerRatio.md) | Incorrect stronger coefficient for decreasing case / 递减情形下界系数错误 | Exact affine counterexample; corrected sharp α/β lower bound |
+| [Stević (2026), Lemma 3 Eq. (18), positivity clause](Stevic-2026-LogRatioPositivity.md) | Negative allowed β gives negative ratio / 负β反例 | Exact counterexample; β≥0 iff uniform positivity for fixed k≥2 |
+| [Christensen–Crane (2005), arXiv v2 Axiom 9](ChristensenCrane-2005-CausalSiteAxiom9.md) | Intermediate region need not be nonempty as printed / 中间区域缺失非空条件 | Two-point counterexample; corrected powerset model for any poset |
+| [Marín et al. (2018), accepted manuscript Proposition 3.1](MarinEtAl-2018-ReferentialSuccess.md) | Three stated properties do not imply cross-target rank comparison / 缺失目标交换对称性 | Exact two-target counterexample and corrected rank order under swap equivariance |
+| [Suppes (1972), proof of Theorem 3](Suppes-1972-MidpointSign.md) | Intermediate midpoint subtraction sign / 中间等式符号笔误 | Corrected midpoint sum recurrence; theorem not refuted |
+| [Bošnjak et al. (2024), Cor. 1 Eqs. (11)–(12)](Bosnjak-2024-Corollary1.md) | Derivative supremum on an insufficient interval / 导数界区间不足 | Exact sixth-power counterexample; both bounds repaired by controlling derivative on [0,a+b] |
 
-[Verification logs and SHA-256](VERIFICATION.txt). The first two notes link previously counted modules. The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
+[Verification logs and SHA-256](VERIFICATION.txt). Several notes link already-counted modules (including Batch09 CausalSite and ReferentialSuccess). The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
 
 ```sh
 for f in Errata/*.lean; do
