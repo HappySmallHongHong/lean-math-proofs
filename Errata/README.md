@@ -63,6 +63,9 @@ During formalization we sometimes encounter a precisely stated mathematical erro
 | [Andy Liu (2012), Heavenly 6 p.25](WFNM-2012-Heavenly6-Wrap.md) | Repeated wrap label and insufficient period argument / 环形编号及周期 | Correct 1002→2, exact period 200; final 800 unchanged |
 | [Quesada (2011), author manuscript Props.3.7–3.8](Quesada-2011-Egghe-AxiomConflict.md) | Four printed laws inconsistent; previous criticism credited / 公理不相容 | Exact finite contradiction and two smaller concrete counterexamples |
 
+| [AlAhmadi (2026), Prop.2.7(2)](AlAhmadi-2026-Prop2.7-Commutation.md) | Commutation with conjugation insufficient / 与共轭可交换并不足 | Exact complex 2×2 counterexample; sufficient corrected single-operator condition, all m |
+| [Andy Liu (2012), Heavenly17, solution p.30](WFNM-2012-Heavenly17-Ranks.md) | Wrong existence witness and extrema / 构造与极值选择错误 | Exact rank reversal, proof correction; final 110 unchanged |
+
 [Verification logs and SHA-256](VERIFICATION.txt). Several notes link already-counted modules (including Batch09 CausalSite and ReferentialSuccess). The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
 
 ```sh

@@ -452,3 +452,19 @@ SHA256 380b38de5e02a28e2bb6c97350268f5cb4f1df107acd3ab338ef597bda3d787f
 'QuesadaEggheAxiomConflict.gViolatesSubadditivity' depends on axioms: [propext, Quot.sound]
 'QuesadaEggheAxiomConflict.topCitationClaimFalse' depends on axioms: [propext]
 EXIT=0
+
+=== Errata/AlAhmadiToralCommutationCounterexample.lean ===
+SHA256 7046c269d0e586a1953b3447f4223fcff80447cff447c4cd400de916be33e2a7
+'AlAhmadiToralCommutationCounterexample.commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlAhmadiToralCommutationCounterexample.toral_one_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlAhmadiToralCommutationCounterexample.not_toral_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlAhmadiToralCommutationCounterexample.corrected_general_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0
+
+=== Errata/HeavenEarth2012Heavenly17Erratum.lean ===
+SHA256 0a4bf6cb8795340ade2106650aa7d8dbd2483f27527a0d43ff40b0f371d224c5
+'HeavenEarth2012Heavenly17Erratum.same_order_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavenEarth2012Heavenly17Erratum.repaired' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
