@@ -1,0 +1,2 @@
+1 independently checked source-local correction, not included in main 60:
+Raţiu–Minculete (2020), Theorem 7 Eq.27 — Errata/Aczel2020VarianceEndpointCorrection.md
