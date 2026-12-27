@@ -1,0 +1,23 @@
+HowellFullDesign	howell.{0,15}design|howelldesign
+CostasPermutationSymmetry	costas.{0,15}(array|permut)|costasarray
+OpticalDifferencePacking	optical.orthogonal.code|opticalorthogonal|difference.packing
+MontgomeryDynamicColoring	dynamic.{0,12}colou?r|dynamicchromatic|montgomery.{0,14}colou?r
+SopenaOrientedColoring	oriented.{0,12}(colou?r|chromatic)|sopena
+ToneSlackBasedScore	slacks?.based.{0,15}(measure|efficiency)|tone.{0,12}slack
+FisherIdealFactorReversal	fisher.{0,15}(ideal|price.index)|factor.reversal|laspeyres|paasche
+SamuelsonMultiplierAccelerator	samuelson.{0,15}(multiplier|accelerator)|multiplier.accelerator
+EzekielCobwebPrice	cobweb.{0,15}(model|theorem|price|equation)|ezekiel
+GilbertEquitableThreat	equitable.threat|gilbert.{0,15}(skill|score)
+FerroStephensonSEDI	extremal.dependence.index|ferro.{0,15}stephenson|\bsedi\b
+PettittCrossChangeScore	\bpettitt\b|pettitt.{0,15}change
+GearyContiguityPathThree	geary.{0,15}(contiguity|autocorrelation)|gearys?[_ -]?[cC]\b
+GetisOrdGeneralGPath	getis.{0,15}ord|getisord
+McDonaldOmegaCongeneric	mcdonald.{0,15}(omega|reliability)|coefficient.omega|congeneric
+SamejimaGradedResponse	samejima|graded.response.model
+MastersPartialCredit	masters.{0,15}partial.credit|partial.credit.model
+WarnerRandomizedResponse	warner.{0,15}(random|response)|randomized.response
+BeckerDeGrootMarschakSelling	becker.{0,20}degroot|degroot.{0,12}marschak|\bbdm.mechanism
+SchnabelPooledAbundance	schnabel.{0,15}(estimator|model|abundance|population)|schnabel
+DixonExtremeGapRatio	dixon.{0,15}(extreme|ratio|outlier|q.test)|dixonq
+ChaoRichnessCorrection	\bchao.?1\b|chao.{0,15}(richness|occupancy)
+ZengaThreeIncomeCurve	zenga.{0,15}(inequality|curve|index)|\bzenga\b
