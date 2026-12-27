@@ -1,0 +1,4 @@
+3 independently checked standalone local source corrections, not part of main 60:
+Khashan–Handam (2018), Proposition 3 — Errata/KhashanHandam-2018-Proposition3.md
+Guerrini–Madhusudanan–Kumar (2026), Theorem 5.3 — Errata/Guerrini-2026-Theorem53.md
+Shevlyakov et al. (2008), p.2908 — Errata/Shevlyakov-2008-Hampel-interval.md
