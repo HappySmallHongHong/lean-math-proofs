@@ -1,5 +1,5 @@
 Batch 22 — final root independent individual verification, Lean 4.19.0 commit 6caaee842e94, Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b.
-60/60 exact main strict EXIT=0; 123 declarations (119 standard-only, 4 empty). One separate corrected bound companion strict EXIT=0 with 3 standard-only declarations. Integrated whole build PENDING (staged not final release).
+60/60 exact main strict EXIT=0; 123 declarations (119 standard-only, 4 empty). One separate corrected bound companion strict EXIT=0 with 3 standard-only declarations. Integrated whole build passed on the exact hosted source tree (4164 jobs); strict standalone errata passed. Hosted workflow_dispatch run 52090975005, job 161069461796, commit 646aa2eca2002fb325c91790a7a5829f6dce15ca.
 
 3faa18edbb285c6144072ed1e6c697769f7709411b76562b3e8016f916b024de  LeanMathProofs/Batch22/BassDiffusionPeak.lean
 'BassDiffusionPeak.completed_square' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -303,3 +303,6 @@ EXIT=0
 dc6fc6ce1a583f09c031099df7f400a2ae6a6ee118924b19996689106f716246  LeanMathProofs/Batch22/ZhangLiuSongVariableEulerSombor.lean
 'ZhangLiuSongVariableEulerSombor.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 EXIT=0
+
+Hosted independent integrated verification (2026-12-27): https://github.com/HappySmallHongHong/lean-math-proofs/actions/runs/52090975005
+Exact checked-out commit 646aa2eca2002fb325c91790a7a5829f6dce15ca; downloaded branch archive matched all 1794 staged files byte-for-byte before dispatch. Checkout, catalogue coverage/recorded SHA, pinned Lean toolchain, Mathlib cache, aggregate build, strict standalone errata, and job completion all had conclusion success. Actual build log: 2026-12-27T10:23:04.7332168Z ✔ [4163/4164] Built LeanMathProofs; 2026-12-27T10:23:04.7362307Z Build completed successfully. The Aczel correction logged its three standard axiom dependencies at 10:23:14Z. Full separate item-by-item hosted audit was intentionally skipped (full_audit=false); the 60 individual strict local audits and separate erratum above were already performed. The cloud cumulative build lost its transport during cold restart; integrated evidence is the successful hosted build, not an asserted local whole build. Only these final evidence documents changed afterwards; all Lean source bytes are unchanged.
