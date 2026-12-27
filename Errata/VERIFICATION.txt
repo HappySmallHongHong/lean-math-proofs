@@ -420,3 +420,35 @@ SHA256 05751d1928bf667a97c51c3edf9ea3ad3765e02d1e3aa17f451e74519a57a063
 'Batch16.COMC2016C1.part_b' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Batch16.COMC2016C1.part_c' depends on axioms: [propext, Classical.choice, Quot.sound]
 EXIT=0
+
+=== Errata/HeavenEarth2012KnightPeriod.lean ===
+SHA256 cd0160643c1979354911486c676afc7d3a2d151bd5a6037ddc06bf37e772d4a0
+'HeavenEarth2012KnightPeriod.local_period' does not depend on any axioms
+'HeavenEarth2012KnightPeriod.period_three' does not depend on any axioms
+'HeavenEarth2012KnightPeriod.six_local' depends on axioms: [propext]
+'HeavenEarth2012KnightPeriod.six_non_alternating' depends on axioms: [propext]
+EXIT=0
+
+=== Errata/HeavenEarth2012ReciprocalMax.lean ===
+SHA256 6f9974ceab0609601899d16de8d2694e359671515fecc4bd157190a0b227e8a9
+'HeavenEarth2012ReciprocalMax.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavenEarth2012ReciprocalMax.antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavenEarth2012ReciprocalMax.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavenEarth2012ReciprocalMax.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavenEarth2012ReciprocalMax.not_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/HeavenEarth2012CircleWrap.lean ===
+SHA256 3836c420859d9f3354073b61d136a7398e7c798bf4883759ae065650c23c1600
+'HeavenEarth2012CircleWrap.wrap_correction' does not depend on any axioms
+'HeavenEarth2012CircleWrap.exact_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavenEarth2012CircleWrap.no_repetitions' depends on axioms: [propext, Quot.sound]
+'HeavenEarth2012CircleWrap.congruence_alone_not_injective' does not depend on any axioms
+EXIT=0
+
+=== Errata/QuesadaEggheAxiomConflict.lean ===
+SHA256 380b38de5e02a28e2bb6c97350268f5cb4f1df107acd3ab338ef597bda3d787f
+'QuesadaEggheAxiomConflict.inconsistent' depends on axioms: [propext, Quot.sound]
+'QuesadaEggheAxiomConflict.gViolatesSubadditivity' depends on axioms: [propext, Quot.sound]
+'QuesadaEggheAxiomConflict.topCitationClaimFalse' depends on axioms: [propext]
+EXIT=0

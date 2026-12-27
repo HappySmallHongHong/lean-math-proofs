@@ -1,0 +1,5 @@
+# Independent local correction: Andy Liu (2012)
+
+**Earthly 9, solution printed p20 / PDF p24**, [page](https://www.wfnmc.org/Journal%202012%202.pdf#page=24). Printed inference says that if any Knight occurs, Knights and Knaves alternate. This does not follow from the local truth/lie relation: the valid nonconstant cyclic pattern is two Knights followed by a Knave repeated. For six seats the instance T,T,F,T,T,F meets every local claim yet is not alternating. On any infinite periodic extension of a circular seating, the Boolean rule b(n+1)=XOR(b(n),b(n+2)) forces b(n+3)=b(n). For seven seats the simultaneous period 7 implies constancy, and only all-false is valid. Main exact seven-seat result independent of flawed inference. Companion `HeavenEarth2012KnightPeriod.lean` verifies the local algebra for all Boolean inputs, universal period 3, and six-seat counterexample. The six-seat counterexample refutes the general inference from local conditions, **not** the literal seven-seat conclusion (which is correct).
+
+[Lean companion](HeavenEarth2012KnightPeriod.lean). Independently verified, not an official corrigendum nor a new counted main module.

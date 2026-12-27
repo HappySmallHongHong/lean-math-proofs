@@ -58,6 +58,11 @@ During formalization we sometimes encounter a precisely stated mathematical erro
 | [Crux MA86 (2021) solution p.124](Crux-2021-MA86-Difference.md) | Sum printed instead of difference / 和差符号笔误 | Initial-value contradiction, six-periodic difference and final equality under recurrences |
 | [COMC2016 C1(b)–(c)](COMC-2016-C1-RepairMagnitude.md) | Positive repair magnitude wording excludes already-AP case / 修正量可为零 | Exact zero witness in main checked module; nonnegative magnitude and same relation |
 
+| [Andy Liu (2012), Earthly 9 p.20](WFNM-2012-Earthly9-KnightPeriod.md) | Alternation inference invalid / 交替推论错误 | Period 3; exact six-seat counterexample, seven-seat answer unchanged |
+| [Andy Liu (2012), Earthly 25 p.24](WFNM-2012-Earthly25-Maxima.md) | Minimum/maximum word swap / 最大最小笔误 | Sharp 23/12 maximum; strictly smaller example |
+| [Andy Liu (2012), Heavenly 6 p.25](WFNM-2012-Heavenly6-Wrap.md) | Repeated wrap label and insufficient period argument / 环形编号及周期 | Correct 1002→2, exact period 200; final 800 unchanged |
+| [Quesada (2011), author manuscript Props.3.7–3.8](Quesada-2011-Egghe-AxiomConflict.md) | Four printed laws inconsistent; previous criticism credited / 公理不相容 | Exact finite contradiction and two smaller concrete counterexamples |
+
 [Verification logs and SHA-256](VERIFICATION.txt). Several notes link already-counted modules (including Batch09 CausalSite and ReferentialSuccess). The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
 
 ```sh
