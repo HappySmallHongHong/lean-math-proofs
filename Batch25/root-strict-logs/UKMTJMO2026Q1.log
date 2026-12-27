@@ -1,0 +1,4 @@
+89ba9e5680f869b247a427043c69e035cc3a04652876b6289ead72582745b7fb  LeanMathProofs/Batch25/UKMTJMO2026Q1.lean
+'UKMTJMO2026Q1.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2026Q1.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

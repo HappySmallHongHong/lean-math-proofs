@@ -1,0 +1,4 @@
+03d01822e47c04578ef72513ec83abb7a82747d0e96d2b585fc3b1aca58cb752  LeanMathProofs/Batch25/UKMTJMO2024B3.lean
+'UKMTJMO2024B3.min_bound' depends on axioms: [propext, Quot.sound]
+'UKMTJMO2024B3.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,5 @@
+547f4ce3b302b572bc2ae667645666d78b77dd62b4fcd64fdca244e7e2246db0  LeanMathProofs/Batch25/UKMTJMO2024B4.lean
+'UKMTJMO2024B4.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2024B4.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2024B4.attained' does not depend on any axioms
+EXIT=0

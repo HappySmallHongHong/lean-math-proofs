@@ -1,0 +1,8 @@
+71dc492e5ecf6abe36ac28f79f36c38bbe341f1a59e7417c0fd83ecbf89460e4  LeanMathProofs/Batch25/UKMTJMO2026Q6.lean
+'UKMTJMO2026Q6.pattern_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2026Q6.two_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2026Q6.first_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2026Q6.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2026Q6.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2026Q6.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
