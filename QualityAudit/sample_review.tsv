@@ -1,0 +1,30 @@
+Euclid2021Q3c	Witness and scope	Exact quadratic vertex 18, c=16, roots -2 and 4, area48; config_exists. Original CEMC question directly checked. 
+RectangularMetric	Nonvacuity	Four points, distance3 for pair0,2 and all other off-diagonals1; rectangle law nonvacuous, ordinary triangle fails; exact Python test.
+Euclid2015Q8a	Existence/domain	Horizontal roots with k>0; finite possible-parameter iff existence k=1,2,5,8,9, auxiliary impossibility argument intentional.
+ChesneauPowerConditional42	Signs and equality	Positive bases, all p,q; p(p+q) sign conditions and zero-product/equal-base equality. Natural witness a=b=1,p=1,q=-1.
+CruxMA288	Intentional contradiction and witness	20x21 grid, explicit valid model and 99 count; French source boundary conflict separately identified; independent grid test.
+PopperConditionalProbability	Exceptional domain	Finite events, point mass model; complement normal condition, nonzero ratio denominator and empty all-one exceptional case separate.
+CruxMA217	Intentional impossibility	Alphametic contradiction even without distinctness; digit bounds and leading conditions explicit; stronger valid impossibility conclusion.
+CausalSite	Existing source correction	Original Axiom9 literal empty intermediary issue; restricted nonempty intermediary model disclosed; two Bool endpoints show conflict. Source directly checked.
+CruxMA159	Intentional impossibility	5x5 missing corner, eight trominoes; cover multiplicity and mod3 weight make contradiction intended.
+SymbolicUltrametric	Model and forbidden pattern	Fin4 Bool symbolic model with no induced P4; negative pattern test independently run; not numeric ultrametric.
+Fermat2020Q25	Model scope	Cross-section width and volume 7/12; source directly checked; full probability-space construction not claimed.
+SynapticAlgebra	Restricted source scope	All commutative real-algebra model with idempotents; actual SA1–8 source directly checked; no noncommutative completeness claim.
+CourcelleQuasiTree	Model and impossibility	Three-leaf star model and unique median, ordered-mediants impossibility helper intentional.
+BarycentricPreassociative	Witness and quantifiers	Same-length replacement context; rational-average example [1] vs [1,1] with context [0,...] distinguishes preassociativity.
+BayesianInfluenceCentrality	Restricted source scope	Two-vertex activation probability model, interpolation/corners; not entire network theorem.
+AumannSerranoCARARiskiness	Domain and strictness	Symmetric binary gamble ±t, p between .5 and1, positive r; risk threshold strict; explicit risk1/log2.
+SpecialAlmostCleanRing	Restricted algebra	Commutative specialization of abelian source; Rickart iff special almost-clean; integers not clean explicit.
+COMC2016C1	Existing source correction	Positive second difference in source excludes already-AP case; disclosed zero convention and alreadyAP witness.
+Hypatia2014Q4b	Intentional impossibility	Integer-area constraint and Heron polynomial contradiction intended.
+WeakSymmetricRing	Nontrivial model	Nilpotence not zero product; ZMod4 nonzero nilpotent witness.
+BadawiWeaklySemiprimeIdeal	Existing source correction	Characteristic2/2-regular conditions; bottom ideal rational counterexample and nonzero ZMod16 ideal8 model.
+Hypatia2003Q3	Degenerate endpoint	Closed heights2,10, open physical interval height2 only; collapsed endpoint explicit; independent numeric test.
+COMC2009B3c	NEW SOURCE VACUITY	Exact source and code; no possible pair of total functions by iteration/Archimedean contradiction; source theorem true, faithful and vacuous. Natural proof only.
+Hypatia2007Q4c	Normalized geometry	Metric tangencies and feasible r golden ratio, x>1; no full diagram construction claim; live source re-open unavailable this pass.
+LewontinDPrime	Denominators and model	Interior margins and valid cells; denominators positive; both endpoints attained, second Valid checked independently, 19 table tests and negative-branch mutation.
+HassellPopulationEquilibrium	Domain/existence	Exponent2 fixed; positive fixed equilibrium iff x=(s−1)/a, s>1; explicit a2,s3,x1 witness.
+AlbalahiComplementaryDiminished	Boundary and scope	Sorted finite edge table; nonempty positivity; empty Δ=0 totalized but vacuous sum0, source connected positive graph only, equality omitted explicitly.
+GeneratingFunctionIntegerOrbit	Divisibility and domain	Conditional local lemma, nonzero denominator and coprime condition; independent rational witness -4,0 and omitted congruence mutation.
+ValuationOneLiftUnique	Regularity and witness	Finite prime-local lift count, p² divisibility, nonsingular premise; independent regular vs singular finite tests; related public wanted statement credited.
+EvenPowerPermutationSwap	Scope	Local convex exchange inequality generalized to arbitrary convex cost; strict-even-power source versus local weak formal target disclosed.
