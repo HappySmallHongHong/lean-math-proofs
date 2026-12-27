@@ -1,0 +1,5 @@
+'Batch25.NadarayaWatsonLOOCV.exact_loo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.NadarayaWatsonLOOCV.strict_training_shrinkage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.NadarayaWatsonLOOCV.summed_loo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.NadarayaWatsonLOOCV.three_point_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.NadarayaWatsonLOOCV.zero_rest_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]

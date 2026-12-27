@@ -1,0 +1,3 @@
+'Batch25.IntervalEdgeCycle.parity_alternates' depends on axioms: [propext, Quot.sound]
+'Batch25.IntervalEdgeCycle.even_period' depends on axioms: [propext, Quot.sound]
+'Batch25.IntervalEdgeCycle.two_color_model' depends on axioms: [propext, Quot.sound]

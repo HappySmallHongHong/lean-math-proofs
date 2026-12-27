@@ -1,0 +1,3 @@
+'Batch25.DunnClusterSeparation.wellSeparated_preferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.DunnClusterSeparation.separated_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.DunnClusterSeparation.weak_separation_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
