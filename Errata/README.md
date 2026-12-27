@@ -65,6 +65,13 @@ During formalization we sometimes encounter a precisely stated mathematical erro
 
 | [AlAhmadi (2026), Prop.2.7(2)](AlAhmadi-2026-Prop2.7-Commutation.md) | Commutation with conjugation insufficient / 与共轭可交换并不足 | Exact complex 2×2 counterexample; sufficient corrected single-operator condition, all m |
 | [Andy Liu (2012), Heavenly17, solution p.30](WFNM-2012-Heavenly17-Ranks.md) | Wrong existence witness and extrema / 构造与极值选择错误 | Exact rank reversal, proof correction; final 110 unchanged |
+| [WFNM Tournament of the Towns Spring 2017 P3](WFNM-2017-Town-PowerSums-Sign.md) | Difference labels and rational witness / 差分符号与例子类型 | Sign label reversed, corrected arithmetic, answer unchanged |
+| [Badawi (2016), Section 2 opening sentence](Badawi-2016-WeakPrime-Section2.md) | Missing weakly qualifier / 缺少弱限定 | Z/4Z counterexample, general weakly prime implies weakly semiprime |
+| [Scientific Reports (2022), Table 3 FGM row](ScientificReports-2022-FGM-Table3.md) | Missing product factor / 缺少乘积因子 | Grounding counterexample and corrected standard copula conditions; public prior credited |
+| [Tang–Ji–Wang (2024), Theorem 1 proof p.351](Tang-2024-Theorem1-Endpoint.md) | Strict monotonicity false at endpoint / 端点单调性 | At p=1 the function is constant; theorem conclusion unchanged |
+| [Furuichi–Minculete–Moradi (2023), Corollary 2.18](Furuichi-2023-Corollary218.md) | Uniform midpoint-gap constants / 中点差常数 | Explicit counterexample(s) and corrected bounded inequality, exact ideal assumptions |
+| [Bin-Saad–Aown, Eq.10 and Theorem3 Eq.26](BinSaad-Aown-Hypergeometric-Truncation.md) | Truncation mismatch / 截断误差 | Finite sum correction and concrete ordinary hypergeometric counterexample |
+| [Badawi (2016), Theorem 2.6](Badawi-2016-Theorem26.md) | Reverse direction lacks non-semiprime witness / 反向条件缺失 | Proper zero ideal of ℚ counterexample, corrected equivalence; linked to existing main proof |
 
 [Verification logs and SHA-256](VERIFICATION.txt). Several notes link already-counted modules (including Batch09 CausalSite and ReferentialSuccess). The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
 

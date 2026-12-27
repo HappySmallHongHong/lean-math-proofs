@@ -468,3 +468,65 @@ SHA256 0a4bf6cb8795340ade2106650aa7d8dbd2483f27527a0d43ff40b0f371d224c5
 'HeavenEarth2012Heavenly17Erratum.same_order_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
 'HeavenEarth2012Heavenly17Erratum.repaired' depends on axioms: [propext, Classical.choice, Quot.sound]
 EXIT=0
+
+=== Errata/WFNMTown2017PowerSumsErratum.lean ===
+SHA256 520ee742102a8b14fdeb2f548bc055ee5b549c10d952aa4947e5814dc5503ebb
+'WFNMTown2017PowerSumsErratum.sign_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WFNMTown2017PowerSumsErratum.printed_equality_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WFNMTown2017PowerSumsErratum.second_inequality_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+
+=== Errata/BadawiWeakPrimeSemiprimeTypo.lean ===
+SHA256 ba04a95f1574111314e1daaca3f88f8dbb07106871bd2d3b96755d008ab401ff
+'BadawiWeakPrimeSemiprimeTypo.corrected' does not depend on any axioms
+'BadawiWeakPrimeSemiprimeTypo.counterexample' depends on axioms: [propext, Quot.sound]
+EXIT=0
+
+
+=== Errata/FGMTable3Correction.lean ===
+SHA256 3e01d9264d3c02a908fadba793f774ffbebac56f05397cca62e7fb6810ace706
+'FGMTable3Correction.printed_not_grounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FGMTable3Correction.rectangleFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FGMTable3Correction.rectanglePositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FGMTable3Correction.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FGMTable3Correction.dependenceModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+
+=== Errata/TangTheorem1EndpointMonotonicity.lean ===
+SHA256 fab0f1ff0ff20c3f6e60e6709f5a5d4448c630d737df20050b822c773b34243f
+'TangTheorem1EndpointMonotonicity.endpoint_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TangTheorem1EndpointMonotonicity.corrected_endpoint_monotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TangTheorem1EndpointMonotonicity.printed_strict_increase_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TangTheorem1EndpointMonotonicity.every_point_maximizes_at_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0
+
+
+=== Errata/FuruichiCorollary218Erratum.lean ===
+SHA256 c48edcd2c8fb1a0b2b6c870839e5cd1077e39d094ad8eef96d79ecb7e0f00187
+Try this: ring_nf
+'FuruichiCorollary218Erratum.positive_interval_lower_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FuruichiCorollary218Erratum.positive_interval_upper_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FuruichiCorollary218Erratum.corrected_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FuruichiCorollary218Erratum.lower_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FuruichiCorollary218Erratum.upper_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+
+=== Errata/BinSaadTruncatedHypergeomErratum.lean ===
+SHA256 956bc68bbca269f8a88c7e518363971de662b816231c6bceaf46190042d73f04
+'BinSaadTruncatedHypergeomErratum.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinSaadTruncatedHypergeomErratum.published_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
