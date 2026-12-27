@@ -1,0 +1,2 @@
+'B25JournalPawelskiLemma34.insert_linked' depends on axioms: [propext, Quot.sound]
+'B25JournalPawelskiLemma34.maximal_linked_characterization' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'B25JournalSchwabCor4.lucas_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B25JournalSchwabCor4.discriminant_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
