@@ -1,0 +1,52 @@
+# Bounded prior-art record — exact B24 baseline; checked 2026-12-27 UTC
+Prior archive SHA a10592729da0428c10cc58c841dfe6b81b4bf89da14c3dc3d6ffa9906b219831. 1402 previous catalog rows, Lean source and prior Errata inspected with source identifiers and distinctive anchors.
+Lean 4.19.0/mathlib pinned commit c44e0c8ee63ca166450922a373c7409c5d26b00b. Mathlib Lean theorem/lemma/example chunk scan, not complete semantic theorem search.
+Workbook canonical JSON 140214 records SHA577430f83caf094f1d9b99c9a3d18d92130fa21e74939d1b528b39c1927a7b0c.
+miniF2F 5746b7d6c47855ce1294bed87329618ff7f1bc31, 497 files, sorted-path NUL raw SHA256 tree 057af09373490d530e0f91d328b92bc44117baebf5b443d334bede6356200500.
+ProofNet 509ad79710ed4f46ff5c282ed5640c1aa9ac3f30, 316 files, tree f3b8070ab4cb6d6e0f8420a4c0b11e56e92d70b811ab40a7b6b00ffe98d530c0.
+Compfiles 3bea83daec5469bae39cb4db5e2b2143347548c2, 702 files, tree 5d5f4c023d07dc336f14c63bcb5098577c6cdb9710a61c13a5463c1196637b15.
+ACTUAL 415842 indexed records (individual Lean chunks, workbook records, selected JSONL lines and previous catalog rows; not 415842 proved theorems). Exact text/hybrid numeric fingerprints; complete semantic equivalence and unindexed repositories not guaranteed.
+Targeted public web queries: "Lean4 GitHub UKMT JMO junior mathematical olympiad 2019 B1 2019 B2 8000 2019 B5 clock Lean proof"; "Lean4 UKMT JMO junior mathematical olympiad 2021 198 981 819 400 sequence 2022 quadrilateral digit grid"; "Lean4 UKMT JMO junior mathematical olympiad 2023 31234567896 colouring 36 2024 coins 19998"; "Lean4 UKMT junior mathematical olympiad 2025 4329 2048 2026 1842 pirates cube vertices proof"; and site:github.com searches for UKMT/JMO with distinctive answers and labels. Official natural-language solutions, IMO datasets (formal-imo, CombiBench, IMO2026), unrelated contest files found, no indexed directly completed Lean target proof found. No claim exhaustive online search.
+
+UKMTJMO2019B1 : 0 hits 
+  No exact fingerprint candidates under bounded searches.
+UKMTJMO2019B2 : 2 hits Workbook#77355, Workbook#82132
+  Workbook #77355 sequence sum 8000 and #82132 unrelated polynomial coefficient, not same proposition.
+UKMTJMO2019B5 : 0 hits 
+  No exact fingerprint candidates under bounded searches.
+UKMTJMO2021B1 : 0 hits 
+  No exact fingerprint candidates under bounded searches.
+UKMTJMO2021B4 : 0 hits 
+  No exact fingerprint candidates under bounded searches.
+UKMTJMO2021B5 : 0 hits 
+  No exact fingerprint candidates under bounded searches.
+UKMTJMO2022B2 : 0 hits 
+  No exact fingerprint candidates under bounded searches.
+UKMTJMO2023B5 : 0 hits 
+  No exact fingerprint candidates under bounded searches.
+UKMTJMO2023B6 : 0 hits 
+  No exact fingerprint candidates under bounded searches.
+UKMTJMO2024B3 : 0 hits 
+  No exact fingerprint candidates under bounded searches.
+UKMTJMO2024B4 : 5 hits Workbook#19998, Workbook#77319, compfiles/Compfiles/Imo1998P2.lean#0, Prior/Batch09/MaoEllipticCoefficientBound.lean#1, PriorCatalog/WDistance
+  Workbook record identifiers #19998/#77319; IMO1998P2 unrelated combinatorics; prior Mao elliptic estimate and WDistance metric background. No same exchange equation.
+UKMTJMO2024B6 : 4 hits compfiles/Compfiles/Usa1977P1.lean#0, compfiles/Compfiles/Imo2005P6.lean#1, compfiles/Compfiles/Imo2005P6.lean#7, PriorCatalog/CruxMA154
+  USA1977P1 algebra; IMO2005P6 paircounts for six-element subset system; prior CruxMA154 counts 81 outcomes and modulo4 remaining sums, not pair partition.
+UKMTJMO2025Q1 : 1 hits PriorCatalog/NikolovaTwoFunctionalGruss
+  Prior Grüss bound article page numbers 127–143 incidental.
+UKMTJMO2025Q2 : 0 hits 
+  No exact fingerprint candidates under bounded searches.
+UKMTJMO2025Q4 : 0 hits 
+  No exact fingerprint candidates under bounded searches.
+UKMTJMO2025Q6 : 0 hits 
+  No exact fingerprint candidates under bounded searches.
+UKMTJMO2026Q1 : 1 hits Mathlib/Data/Real/Pi/Bounds.lean#16
+  Mathlib numerical pi bound incidental 1842/184/2026 digit substrings.
+UKMTJMO2026Q3 : 0 hits 
+  No exact fingerprint candidates under bounded searches.
+UKMTJMO2026Q4 : 0 hits 
+  No exact fingerprint candidates under bounded searches.
+UKMTJMO2026Q6 : 0 hits 
+  No exact fingerprint candidates under bounded searches.
+
+Conservative exclusions: UKMTJMO2026Q2 related Workbook #49699 and #68111 (statements with sorry, related consecutive-product divisibility), and ProofNet odd-square statement (different). UKMTJMO2019B4, 2021B2, 2023B3 compiled reserves not selected; UKMTJMO2022B4 not finalized, excluded. No source erratum claimed; 2023B3 visually verified x≥2 in both original and solution.
