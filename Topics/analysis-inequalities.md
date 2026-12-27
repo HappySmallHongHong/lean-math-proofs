@@ -1,6 +1,6 @@
 # 数学分析与不等式 / Analysis & inequalities
 
-[← All topics](README.md) · 208 modules
+[← All topics](README.md) · 212 modules
 
 <a id='competition-problem'></a>
 
@@ -20,7 +20,7 @@
 
 <a id='journal-proposition'></a>
 
-## 期刊与论文命题 / Journal propositions (191)
+## 期刊与论文命题 / Journal propositions (193)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -215,10 +215,12 @@
 | [ResponseCurveConstantEnvelope](../LeanMathProofs/Batch22/ResponseCurveConstantEnvelope.lean) | Batch22 | 期刊与论文命题 | Analysis: constant profile exists for arbitrary finitely many sampled residuals with positive coefficients. | [Source](https://doi.org/10.3390/math14122209) | ✓ |
 | [ResponseCurveEmpiricalEnvelope](../LeanMathProofs/Batch22/ResponseCurveEmpiricalEnvelope.lean) | Batch22 | 期刊与论文命题 | Analysis: row-max square-root profile guarantees all normalized finite symmetric residual constraints. | [Source](https://doi.org/10.3390/math14122209) | ✓ |
 | [ResponseCurveResidualStability](../LeanMathProofs/Batch22/ResponseCurveResidualStability.lean) | Batch22 | 期刊与论文命题 | Analysis: positive-part supremum violation changes by at most twice the pointwise uniform difference; bounded nonempty residual ranges model the continuous compact-domain case. | [Source](https://doi.org/10.3390/math14122209) | ✓ |
+| [OnphaengHalfShiftFloor](../LeanMathProofs/Batch23/OnphaengHalfShiftFloor.lean) | Batch23 | 期刊与论文命题 | Divide q+floor(m/2) and −q−ceil(m/2) by m with nonnegative remainders; derive both half-shift intervals, then apply floor/ceiling characterization. | [Source](https://math.colgate.edu/~integers/z45/z45.pdf#page=13) | ✓ |
+| [ZhaoSecondDifference](../LeanMathProofs/Batch23/ZhaoSecondDifference.lean) | Batch23 | 期刊与论文命题 | Move the first two shifted terms of the source recurrence to the left; divide by the strictly positive n+2. This proves the difference formula, not the later log-balanced theorem. | [Source](https://math.colgate.edu/~integers/z100/z100.pdf#page=3) | ✓ |
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (8)
+## 专门公理体系专题 / Axiomatic framework studies (10)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -230,4 +232,6 @@
 | [ChepoiS3Convexity](../LeanMathProofs/Batch13/ChepoiS3Convexity.lean) | Batch13 | 专门公理体系专题 | L27: theorem exists_semispace {C : Finset (Finset α)} {A : Finset α} {x : α} (ha : A ∈ C) (hx : x ∉ A) : ∃ S, Semispace C x S ∧ A ⊆ S ; L40: theorem s3_iff_semispaces (C : Finset (… | [Source](https://arxiv.org/pdf/2405.07512) | ✓ |
 | [SimulationFunction](../LeanMathProofs/Batch13/SimulationFunction.lean) | Batch13 | 专门公理体系专题 | Nonnegative simulation score implies decrease for positive inputs; common positive distance limit impossible, unique fixed point under Z-contraction; model z(t,s)=s/2−t. | [Source](https://www.pmf.ni.ac.rs/filomat-content/2015/29%20-%206/29-6-04%20-%20498.pdf) | ✓ |
 | [HollingResponseComparison](../LeanMathProofs/Batch22/HollingResponseComparison.lean) | Batch22 | 专门公理体系专题 | Exact rational type II and III response curves on nonnegative availability, comparison for positive availability, scale and half-saturation; overrepresentation for positive availab… | [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC8422736/) | ✓ |
+| [HassellPopulationEquilibrium](../LeanMathProofs/Batch23/HassellPopulationEquilibrium.lean) | Batch23 | 专门公理体系专题 | Exponent 2, growth s²; characterization of any positive fixed point (existence requires s>1), increase threshold, numerical witness. No stability or empirical claim. | [Source](https://sites.ifi.unicamp.br/aguiar/files/2014/10/Hassell-1975.pdf#page=7) | ✓ |
+| [RickerPositiveEquilibrium](../LeanMathProofs/Batch23/RickerPositiveEquilibrium.lean) | Batch23 | 专门公理体系专题 | Positive growth and carrying parameters for x exp(r(1−x/k)); exact positive fixed point x=k and growth iff x<k, zero fixed point. No long-term stability or empirical claim. | [Source](https://doi.org/10.1139/f54-039) | ✓ |
 
