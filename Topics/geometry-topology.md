@@ -1,10 +1,10 @@
 # 几何、度量与拓扑 / Geometry, metric spaces & topology
 
-[← All topics](README.md) · 187 modules
+[← All topics](README.md) · 193 modules
 
 <a id='competition-problem'></a>
 
-## 竞赛与公开题单 / Competition problems (115)
+## 竞赛与公开题单 / Competition problems (121)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -123,6 +123,12 @@
 | [Hypatia2010Q3cd](../LeanMathProofs/Batch18/Hypatia2010Q3cd.lean) | Batch18 | 竞赛与公开题单 | Normalize square A=(0,4), B=(4,4), C=(4,0), D=(0,0). E=(u,v) below AB, distances to A and B both4; P=(X,Y) lies on AC and parameterized segment BE. Horizontal distance to BC x=4-X.… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2010/2010HypatiaContest.pdf) | ✓ |
 | [Hypatia2012Q1c](../LeanMathProofs/Batch18/Hypatia2012Q1c.lean) | Batch18 | 竞赛与公开题单 | Positive half-diagonal and edge lengths. Cross at T orthogonally with PT32, QT24, QR51; diagonal ratio QS:PR=12:11, four exact Pythagorean equations. Unique perimeter234. | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2012/2012HypatiaContest.pdf) | ✓ |
 | [Hypatia2012Q3c](../LeanMathProofs/Batch18/Hypatia2012Q3c.lean) | Batch18 | 竞赛与公开题单 | Integer abscissas p,q,r of distinct vertices on y=x². The right angle at Q is zero dot product of QP,QR; factor yields (p+q)(r+q)=-1; integer unit classification gives 2q+p+r=0. | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2012/2012HypatiaContest.pdf) | ✓ |
+| [Fryer2006Q3c](../LeanMathProofs/Batch19/Fryer2006Q3c.lean) | Batch19 | 竞赛与公开题单 | Outer trapezoid bases12 and24 with three isosceles triangles of sides10,10,12. Midpoint segment18 and two half-heights; standard trapezoid area formula gives upper/lower ratio5:7, … | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2006/2006FryerContest.pdf) | ✓ |
+| [Fryer2007Q4c](../LeanMathProofs/Batch19/Fryer2007Q4c.lean) | Batch19 | 竞赛与公开题单 | Tethered hot-air-balloon geometry; coordinates H=(0,0,z), C=(0,−c,0), D=(d,0,0). Squared lengths HC150, HD130, CD140. P ranges over full segment by t∈⟦0,1⟧. HP²=14400+19600(t−9/14)… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2007/2007FryerContest.pdf) | ✓ |
+| [Fryer2009Q3d](../LeanMathProofs/Batch19/Fryer2009Q3d.lean) | Batch19 | 竞赛与公开题单 | Largest semicircle radius68; inner semicircle radii50 and18. Centres distance68; tangent S,E separation satisfies Pythagorean identity SE²+(50−18)²=68², SE≥0. SE=60, trapezoid KSEM… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2009/2009FryerContest.pdf) | ✓ |
+| [Galois2006Q3c](../LeanMathProofs/Batch19/Galois2006Q3c.lean) | Batch19 | 竞赛与公开题单 | A=(0,16), B=(8,0); first quadrant P=(x,y), line y=16−2x and rectangle area xy=30. Exact two possibilities (3,10),(5,6), both feasible. | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2006/2006GaloisContest.pdf) | ✓ |
+| [Hypatia2006Q3c](../LeanMathProofs/Batch19/Hypatia2006Q3c.lean) | Batch19 | 竞赛与公开题单 | Q on line through (7,−1),(−1,7), so x+y=6, perpendicular QO and QA for O=(0,0), A=(10,−10) expressed by exact dot-product zero. Exact two points (4,2),(12,−6); both not O/A because… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2006/2006HypatiaContest.pdf) | ✓ |
+| [Hypatia2009Q3c](../LeanMathProofs/Batch19/Hypatia2009Q3c.lean) | Batch19 | 竞赛与公开题单 | A=(0,8), B=(2,0), C=(8,0), horizontal y crossing T=(t,y) and U=(u,y). Domain0≤y≤8, line equations y=8−4t, y=8−u, exact area (u−t)(8−y)/2=13.5. Feasibility iff y=2,t=1.5,u=6. | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2009/2009HypatiaContest.pdf) | ✓ |
 
 <a id='journal-proposition'></a>
 

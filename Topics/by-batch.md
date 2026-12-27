@@ -22,3 +22,4 @@
 | Batch16 | 60 | 60 | [Index](../Batch16/README.md) | [Verification](../Batch16/VERIFICATION.txt) |
 | Batch17 | 60 | 60 | [Index](../Batch17/README.md) | [Verification](../Batch17/VERIFICATION.txt) |
 | Batch18 | 60 | 60 | [Index](../Batch18/README.md) | [Verification](../Batch18/VERIFICATION.txt) |
+| Batch19 | 60 | 60 | [Index](../Batch19/README.md) | [Verification](../Batch19/VERIFICATION.txt) |

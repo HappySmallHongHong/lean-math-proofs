@@ -1,10 +1,10 @@
 # 离散数学、组合与图论 / Discrete mathematics, combinatorics & graph theory
 
-[← All topics](README.md) · 181 modules
+[← All topics](README.md) · 190 modules
 
 <a id='competition-problem'></a>
 
-## 竞赛与公开题单 / Competition problems (47)
+## 竞赛与公开题单 / Competition problems (52)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -55,10 +55,15 @@
 | [COMC2025A2](../LeanMathProofs/Batch18/COMC2025A2.lean) | Batch18 | 竞赛与公开题单 | Among integers 10..500 inclusive count strictly decreasing decimal digits, 55; 45 two-digit and 10 three-digit. Predicate by decimal quotient/remainder and finite exact counting. | [Source](https://cms.math.ca/wp-content/uploads/2026/03/COMC2025-official-solutions-final.pdf#page=3) | ✓ |
 | [Fryer2010Q4d](../LeanMathProofs/Batch18/Fryer2010Q4d.lean) | Batch18 | 竞赛与公开题单 | Every six-digit decimal palindrome has uniquely determined leading digits a,b,c (a=1..9, b,c=0..9); mirrored integer 100001a+10010b+1100c; injectivity proof and exact count of 91-m… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2010/2010FryerContest.pdf) | ✓ |
 | [Hypatia2011Q2d](../LeanMathProofs/Batch18/Hypatia2011Q2d.lean) | Batch18 | 竞赛与公开题单 | Exact natural-number set of two-digit values whose tens/units digits are 1..8 and which are not multiples of11; membership equivalence and finite exact sum 2772. | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2011/2011HypatiaContest.pdf) | ✓ |
+| [COMC2011B4](../LeanMathProofs/Batch19/COMC2011B4.lean) | Batch19 | 竞赛与公开题单 | Each student solves 11 of 12 problems, partitioned 8 short / 4 full. Actual table entry counts those solving both, table sum256. Double count finite sums as products of per-student… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc2011-official-solutions-en.pdf#page=2) | ✓ |
+| [COMC2011C2](../LeanMathProofs/Batch19/COMC2011C2.lean) | Batch19 | 竞赛与公开题单 | All parts a–c. 100 binary answers, each 5 consecutive sums3, first/last false. Adjacent windows imply period5; exact repeating pattern F,T,T,T,F, total60 true, sixth false. Prove f… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc2011-official-solutions-en.pdf#page=3) | ✓ |
+| [COMC2011C3](../LeanMathProofs/Batch19/COMC2011C3.lean) | Batch19 | 竞赛与公开题单 | Exact travel times A=n/8+n%8; B=n/7+n%7; verified recurrences for the stated greedy jump rules, example n40. Part a witness231>200 with B<A; part b largest n with B≤A is343, univer… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc2011-official-solutions-en.pdf#page=3) | ✓ |
+| [Fryer2008Q4c](../LeanMathProofs/Batch19/Fryer2008Q4c.lean) | Batch19 | 竞赛与公开题单 | Exact decimal concatenation 1..50 and sum330 verified, digit removals r0..r9 bounded by original multiplicities, required removal weight120, palindrome parity (at most one remainin… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2008/2008FryerContest.pdf) | ✓ |
+| [Hypatia2007Q2b](../LeanMathProofs/Batch19/Hypatia2007Q2b.lean) | Batch19 | 竞赛与公开题单 | Four pails start31,27,27,7; every move adds3 to one pail and subtracts1 from each other, with donor positivity for legal moves. Total invariant92, equal state23 each, first pail fa… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2007/2007HypatiaContest.pdf) | ✓ |
 
 <a id='journal-proposition'></a>
 
-## 期刊与论文命题 / Journal propositions (91)
+## 期刊与论文命题 / Journal propositions (93)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -153,10 +158,12 @@
 | [HeavenEarth2012Heavenly17](../LeanMathProofs/Batch18/HeavenEarth2012Heavenly17.lean) | Batch18 | 期刊与论文命题 | Nonempty population with distinct hours and income ranks, every inhabitant's two claims (fewer than 10 work more, at least 100 earn more) have equal truth values. Exactly 110 peopl… | [Source](https://www.wfnmc.org/Journal%202012%202.pdf#page=18) | ✓ |
 | [WFNMKangarooTrain2019](../LeanMathProofs/Batch18/WFNMKangarooTrain2019.lean) | Batch18 | 期刊与论文命题 | 18 railway carriages total 700 passengers, every 5 adjacent sum to 199; middle pair total 96. Adjacent differences imply period five, finite sum and witness. Alternate UKMT Grey Ka… | [Source](https://www.wfnmc.org/Journal%202020%202.pdf#page=66) | ✓ |
 | [WFNMNaboj2015P44](../LeanMathProofs/Batch18/WFNMNaboj2015P44.lean) | Batch18 | 期刊与论文命题 | Four constant-velocity road users have specified meeting times at noon, 2,4,5,6 p.m. In the car-relative frame the other trajectories are v*t,b*(t−2),m*(t−4), with m=5v,2m=4b and v… | [Source](https://www.wfnmc.org/Journal%202021%201.pdf#page=59) | ✓ |
+| [WFNMTown2017Tokens](../LeanMathProofs/Batch19/WFNMTown2017Tokens.lean) | Batch19 | 期刊与论文命题 | Minimum number of real positive noninteger tokens whose subset sums represent every integer1..40 is7. Injection of target integers into powerset of all but one token proves lower b… | [Source](https://www.wfnmc.org/Journal%202017%201.pdf#page=65) | ✓ |
+| [WFNMTown2020Grid](../LeanMathProofs/Batch19/WFNMTown2020Grid.lean) | Batch19 | 期刊与论文命题 | All square grids side n≥2 admit a real labeling with side-adjacent pair sums exactly integers1..2n(n−1), each once. Independent affine real labels, horizontal/vertical edge types a… | [Source](https://www.wfnmc.org/Journal%202021%201.pdf#page=109) | ✓ |
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (41)
+## 专门公理体系专题 / Axiomatic framework studies (43)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -201,6 +208,8 @@
 | [MeilaPartitionAlignment](../LeanMathProofs/Batch18/MeilaPartitionAlignment.lean) | Batch18 | 专门公理体系专题 | Endpoint bound, diameter bound, order-chain difference; Boolean two-partition concrete model. Distinct from prior clustering quality measure. | [Source](https://www.cs.columbia.edu/~verma/classes/uml/ref/clustering_comparing_axiomatic_view_meila.pdf) | ✓ |
 | [SignedTotalDomination](../LeanMathProofs/Batch18/SignedTotalDomination.lean) | Batch18 | 专门公理体系专题 | Finite symmetric loopless Boolean adjacency, ±1 vertex labels, open-neighborhood sum at least one. Regular graph weighted sum lower bound by double counting; exact complete-graph c… | [Source](https://doi.org/10.1016/j.disc.2003.06.002) | ✓ |
 | [StrongExternalDifferenceFamily](../LeanMathProofs/Batch18/StrongExternalDifferenceFamily.lean) | Batch18 | 专门公理体系专题 | Additive abelian specialization, positive block size, at least two disjoint equal-sized blocks, multiplicity counted by ordered pairs rather than distinct differences. Exact necess… | [Source](https://doi.org/10.1007/s12095-021-00473-3) | ✓ |
+| [DifferenceCoveringArray](../LeanMathProofs/Batch19/DifferenceCoveringArray.lean) | Batch19 | 专门公理体系专题 | Additive finite abelian group; for distinct row pair all differences appear among columns. Lower column cardinal and equal-card bijectivity; binary three-row case cannot fit two co… | [Source](https://doi.org/10.1016/j.jcta.2003.09.005) | ✓ |
+| [DivisibleDifferenceSet](../LeanMathProofs/Batch19/DivisibleDifferenceSet.lean) | Batch19 | 专门公理体系专题 | Finite abelian group, subgroup encoded by subtraction-closed finite subset containing zero, distinct ordered pairs. Counts uniform within nonzero subgroup and outside with possibly… | [Source](https://doi.org/10.1016/S0378-3758(00) | ✓ |
 
 <a id='replacement'></a>
 

@@ -1,10 +1,10 @@
 # 数论与初等代数 / Number theory & elementary algebra
 
-[← All topics](README.md) · 232 modules
+[← All topics](README.md) · 245 modules
 
 <a id='competition-problem'></a>
 
-## 竞赛与公开题单 / Competition problems (173)
+## 竞赛与公开题单 / Competition problems (181)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -181,10 +181,18 @@
 | [COMC2025C3ab](../LeanMathProofs/Batch18/COMC2025C3ab.lean) | Batch18 | 竞赛与公开题单 | Parts a,b only. Positive integer digit rotation dN with d>1, prefix/suffix of exact lengths. Bound d<10, use mod9 to prove 3∣N; repeated concatenation produces a larger shifty mult… | [Source](https://cms.math.ca/wp-content/uploads/2026/03/COMC2025-official-solutions-final.pdf#page=17) | ✓ |
 | [Fryer2011Q3c](../LeanMathProofs/Batch18/Fryer2011Q3c.lean) | Batch18 | 竞赛与公开题单 | The stipulated digit-product map fixes a one-digit number, agrees with the process for a two-digit number, and reaches a single digit in at most four steps on every input 10..99. T… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2011/2011FryerContest.pdf) | ✓ |
 | [Fryer2012Q3d](../LeanMathProofs/Batch18/Fryer2012Q3d.lean) | Batch18 | 竞赛与公开题单 | Alternating row orientation changes only order, six consecutive integers per row r=1,2,...; row sum in strict open interval (10000,20000) iff 279≤r≤555, count277. | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2012/2012FryerContest.pdf) | ✓ |
+| [COMC2010A8](../LeanMathProofs/Batch19/COMC2010A8.lean) | Batch19 | 竞赛与公开题单 | Entire real solution set of (x²+3x+2)(x²−2x−1)(x²−7x+12)+24=0: 0,2,1±√6,1±2√2. Explicit factorization and both directions. | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc2010-official-solutions-en.pdf#page=7) | ✓ |
+| [COMC2010B4ab](../LeanMathProofs/Batch19/COMC2010B4ab.lean) | Batch19 | 竞赛与公开题单 | Actual Int.fract(x+1/x), positive x. (a) fixed points exactly 1/n with integer n≥2; (b) x=a/(a+1) integer a>1 gives f(x)=1/(a²+a), x≠f(x), f(f(x))=f(x). Part (c) not claimed. | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc2010-official-solutions-en.pdf#page=14) | ✓ |
+| [COMC2012B1](../LeanMathProofs/Batch19/COMC2012B1.lean) | Batch19 | 竞赛与公开题单 | Alice lap period t>0; Bob60; opposite starts. Define actual meeting by signed relative lap distance half-integer, measure time in Alice laps. First meet iff meeting at L=30 and no … | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc2012-official-solutions-en.pdf#page=8) | ✓ |
+| [COMC2012B2](../LeanMathProofs/Batch19/COMC2012B2.lean) | Batch19 | 竞赛与公开题单 | Positive n with #(divisors(2n))=6, minimize #(divisors(6n)). Actual Mathlib Nat.divisors finsets; 3n and6n new distinct divisors, lower bound8, equality achieved n=9. | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc2012-official-solutions-en.pdf#page=9) | ✓ |
+| [COMC2012C1](../LeanMathProofs/Batch19/COMC2012C1.lean) | Batch19 | 竞赛与公开题单 | All parts: actual functions f(x)=x²,g(x)=3x−8,h_r(x)=3x−r. f(2)=g(f(2))=4; f(g(x))=g(f(x)) iff x=2 or6; f(h_r(2))=h_r(f(2)) iff r=3 or8. | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc2012-official-solutions-en.pdf#page=17) | ✓ |
+| [COMC2012C4ab](../LeanMathProofs/Batch19/COMC2012C4ab.lean) | Batch19 | 竞赛与公开题单 | Parts a,b only. Positive strictly decreasing tuples with each prefix square sum a square (first always square). (32,t,9) super-squared iff t=24, exact via difference of squares 81;… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc2012-official-solutions-en.pdf#page=28) | ✓ |
+| [COMC2013B2](../LeanMathProofs/Batch19/COMC2013B2.lean) | Batch19 | 竞赛与公开题单 | For positive integers a≤b≤c, 25/84=1/a+1/(ab)+1/(abc) iff (a,b,c)=(4,6,7), implied answer17. Actual rational arithmetic, bound a and b via positive denominator reciprocals, solve c… | [Source](https://w7.cms.math.ca/Competitions/COMC/examarchive/comc2013-official-solutions-en.pdf#page=6) | ✓ |
+| [Galois2009Q4d](../LeanMathProofs/Batch19/Galois2009Q4d.lean) | Batch19 | 竞赛与公开题单 | Factorial-radix digits a∈0..1,b∈0..2,c=0,d∈0..4,e∈0..5; their exact value a+2b+24d+120e. Finset image counts each distinct representable integer once (including zero, harmless to s… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2009/2009GaloisContest.pdf) | ✓ |
 
 <a id='journal-proposition'></a>
 
-## 期刊与论文命题 / Journal propositions (59)
+## 期刊与论文命题 / Journal propositions (64)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -247,4 +255,9 @@
 | [HeavenEarth2012Heavenly2](../LeanMathProofs/Batch18/HeavenEarth2012Heavenly2.lean) | Batch18 | 期刊与论文命题 | Least n such that two positive natural numbers have gcd 999 and lcm n! is 37. Prime-factorial divisibility and concrete witness. | [Source](https://www.wfnmc.org/Journal%202012%202.pdf#page=17) | ✓ |
 | [HeavenEarth2012Heavenly22](../LeanMathProofs/Batch18/HeavenEarth2012Heavenly22.lean) | Batch18 | 期刊与论文命题 | Positive multiples of 777 have digit sum at least 3, and the least one of digit sum 3 is 10101. Decimal digit divisibility by 3, positivity and finite checked small multiples. | [Source](https://www.wfnmc.org/Journal%202012%202.pdf#page=19) | ✓ |
 | [WFNMTutajRecurrence](../LeanMathProofs/Batch18/WFNMTutajRecurrence.lean) | Batch18 | 期刊与论文命题 | Edward Tutaj's recurrence x1=x2=x3=1, x(n+3)=x(n)+x(n+1)x(n+2) contains a multiple of each positive p. Zero-based indexing; an injective modular-state transition on a finite space … | [Source](https://www.wfnmc.org/Journal%202021%201.pdf#page=13) | ✓ |
+| [WFNMChHDigitSumProduct](../LeanMathProofs/Batch19/WFNMChHDigitSumProduct.lean) | Batch19 | 期刊与论文命题 | Exactly ten decimal integers have digit sum7 and product8, full classification 124,142,214,241,412,421,1222,2122,2212,2221. Divisibility of each digit, count identities and permuta… | [Source](https://www.wfnmc.org/Journal%202017%201.pdf#page=25) | ✓ |
+| [WFNMFractionConcatenation](../LeanMathProofs/Batch19/WFNMFractionConcatenation.lean) | Batch19 | 期刊与论文命题 | For positive equal fractions a/b=c/d, concatenate decimal suffixes c,d with lengths k,l. Equality of resulting ratio and original holds iff k=l (stronger than source's sufficient c… | [Source](https://www.wfnmc.org/Journal%202017%201.pdf#page=47) | ✓ |
+| [WFNMTown2017Quadratic](../LeanMathProofs/Batch19/WFNMTown2017Quadratic.lean) | Batch19 | 期刊与论文命题 | For arbitrary repeated-root monic quadratic graph y=(x−r)², classify all intersections (p,q) such that x²+px+q has repeated root. Precisely (2r,r²) or (2r/3,r²/9). Existence and cl… | [Source](https://www.wfnmc.org/Journal%202017%201.pdf#page=65) | ✓ |
+| [WFNMTown2020Dragon](../LeanMathProofs/Batch19/WFNMTown2020Dragon.lean) | Batch19 | 期刊与论文命题 | Reachability of 0 from 41! under three integer arithmetic transition rules (half-plus-one, third-plus-two, quarter-plus-three reductions). Stronger every even natural initial state… | [Source](https://www.wfnmc.org/Journal%202021%201.pdf#page=107) | ✓ |
+| [WFNMTown2020Pandigital](../LeanMathProofs/Batch19/WFNMTown2020Pandigital.lean) | Batch19 | 期刊与论文命题 | Positive multiple of2020 with each of ten decimal digits equally repeated exists; stronger result for every positive common multiplicity. Repeated pandigital word, ofDigits divisib… | [Source](https://www.wfnmc.org/Journal%202021%201.pdf#page=107) | ✓ |
 

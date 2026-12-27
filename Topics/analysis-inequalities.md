@@ -1,10 +1,10 @@
 # 数学分析与不等式 / Analysis & inequalities
 
-[← All topics](README.md) · 173 modules
+[← All topics](README.md) · 186 modules
 
 <a id='competition-problem'></a>
 
-## 竞赛与公开题单 / Competition problems (6)
+## 竞赛与公开题单 / Competition problems (7)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -14,10 +14,11 @@
 | [Austrian2025PreliminaryP1](../LeanMathProofs/Austrian2025PreliminaryP1.lean) | Batch01 | 竞赛与公开题单 | Strict reciprocal-square inequality | [Source](https://oemo.at/OeMO/solutions/ZWF/2025) | ✓ |
 | [Austrian2026RegionalP1](../LeanMathProofs/Austrian2026RegionalP1.lean) | Batch01 | 竞赛与公开题单 | Minimum under a product constraint | [Source](https://www.oemo.at/OeMO/Downloads/datei/1457/download) | ✓ |
 | [MR2026J730](../LeanMathProofs/Batch03/MR2026J730.lean) | Batch03 | 竞赛与公开题单 | Nonnegative x,y,z, 4x+3y+z=1: minimum of x+√(x²+y²+z²) is 4/13 at (3/52,3/13,1/13), maximum 1 at (0,0,1). Prove bounds by squared Cauchy and triangle inequality, verify attaining t… | [Source](https://www.awesomemath.org/wp-pdf-files/math-reflections/mr-2026-02/mr_2_2026_problems.pdf) | ✓ |
+| [Hypatia2008Q4c](../LeanMathProofs/Batch19/Hypatia2008Q4c.lean) | Batch19 | 竞赛与公开题单 | For 100 terms each2 or −1, let k be number of 2s. Pair classes give P=2k(k−1)+(100−k)(99−k)/2−2k(100−k). Factor 2P+198=9(k−33)(k−34), nonnegative for integer k; minimum −99 attaine… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2008/2008HypatiaContest.pdf) | ✓ |
 
 <a id='journal-proposition'></a>
 
-## 期刊与论文命题 / Journal propositions (160)
+## 期刊与论文命题 / Journal propositions (172)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -181,6 +182,18 @@
 | [XiangDualFrameBound7](../LeanMathProofs/Batch18/XiangDualFrameBound7.lean) | Batch18 | 期刊与论文命题 | For W+V=I and t∈⟦0,1⟧, source lower and upper coefficients 1−2(1−t)‖V‖ and (1−t)‖W‖²+t(1+‖V‖²) bound ‖Wx‖²+2t Re⟨Vx,x⟩ after multiplication by ‖x‖². Arbitrary complementary bounded… | [Source](https://files.ele-math.com/articles/jmi-20-06.pdf#page=7) | ✓ |
 | [XiangProjectedFrameBound8](../LeanMathProofs/Batch18/XiangProjectedFrameBound8.lean) | Batch18 | 期刊与论文命题 | Unnormalized projection reformulation of Eq(18), using selfadjoint idempotents P,Q, Qy=y, with QP and Q(I−P) in the central expression. For all real t, ‖(I−P)y‖²−2‖Py‖²≤‖Q(I−P)y‖²−… | [Source](https://files.ele-math.com/articles/jmi-20-06.pdf#page=8) | ✓ |
 | [ZuoHanSquaredYoungGrid](../LeanMathProofs/Batch18/ZuoHanSquaredYoungGrid.lean) | Batch18 | 期刊与论文命题 | Both pieces of the arbitrary equal-grid squared Young refinement, a,b≥0, 0≤v≤1, m positive, with v between adjacent 1/(2m) grid points. G(u,w,s)=u^(1−s)w^s and A(u,w,s)=(1−s)u+sw. … | [Source](https://doi.org/10.7153/jmi-2026-20-20) | ✓ |
+| [BibiRazaFunctionalSpechtHolder](../LeanMathProofs/Batch19/BibiRazaFunctionalSpechtHolder.lean) | Batch19 | 期刊与论文命题 | Positive linear functional on a real function subspace; positivity of the two functional masses explicitly required because source Specht ratios divide them. Nonnegative weights al… | [Source](https://files.ele-math.com/articles/mia-27-42.pdf#page=3) | ✓ |
+| [FuruichiIntegratedChordGap](../LeanMathProofs/Batch19/FuruichiIntegratedChordGap.lean) | Batch19 | 期刊与论文命题 | Two-sided estimates of upper chord minus C_f,ν in terms of average weighted min/max of barycentric parameters multiplying the midpoint gap. Explicit integrability. Pointwise gap es… | [Source](https://files.ele-math.com/articles/jmi-17-50.pdf#page=12) | ✓ |
+| [FuruichiIntegratedMidpointGap](../LeanMathProofs/Batch19/FuruichiIntegratedMidpointGap.lean) | Batch19 | 期刊与论文命题 | Two-sided integrated midpoint Jensen gap with factors 2 min(ν,1−ν), 2 max(ν,1−ν). Explicit integrability of the source expressions. Pointwise gap convexity followed by interval int… | [Source](https://files.ele-math.com/articles/jmi-17-50.pdf#page=9) | ✓ |
+| [FuruichiWeightedIntegralRatio](../LeanMathProofs/Batch19/FuruichiWeightedIntegralRatio.lean) | Batch19 | 期刊与论文命题 | Upper/lower comparison of weighted C_f,ν(t,1) and C_f,1/2(t,1); nonnegative f and explicit interval-integrability sufficient, t≠1. Split at weighted coordinate and compare each pos… | [Source](https://files.ele-math.com/articles/jmi-17-50.pdf#page=4) | ✓ |
+| [MartinPapiniOrthogonalModulusBounds](../LeanMathProofs/Batch19/MartinPapiniOrthogonalModulusBounds.lean) | Batch19 | 期刊与论文命题 | Birkhoff-orthogonal unit sum extremal bounds in terms of convexity and smoothness moduli. First three exact inequalities; fourth under explicit continuity on ⟦0,h+⟧ or attained sup… | [Source](https://files.ele-math.com/articles/mia-27-28.pdf#page=6) | ✓ |
+| [SenasukhDrygasAdditiveDefect](../LeanMathProofs/Batch19/SenasukhDrygasAdditiveDefect.lean) | Batch19 | 期刊与论文命题 | Bound additive defect from three-variable Drygas functional inequality with complex coefficient norms summing to <2. Input additive commutative group, normed complex codomain; no c… | [Source](https://files.ele-math.com/articles/jmi-17-47.pdf#page=5) | ✓ |
+| [SenasukhDrygasParityDefect](../LeanMathProofs/Batch19/SenasukhDrygasParityDefect.lean) | Batch19 | 期刊与论文命题 | Both estimates for even component and Jensen defect under 4‖α‖+‖β‖<4 and control φ(0,0,0)=0. Evaluate special triples and divide positive factors. | [Source](https://files.ele-math.com/articles/jmi-17-47.pdf#page=7) | ✓ |
+| [TangMinNormJamesComparison](../LeanMathProofs/Batch19/TangMinNormJamesComparison.lean) | Batch19 | 期刊与论文命题 | Generalized James comparison with 2^((p−1)/p) C^(1/p). Both printed x−y and conventional x−z numerators covered; IsLUB representation. The x−y variant follows by taking z=y. | [Source](https://files.ele-math.com/articles/mia-27-25.pdf#page=6) | ✓ |
+| [TangPowerMinNormConstant](../LeanMathProofs/Batch19/TangPowerMinNormConstant.lean) | Batch19 | 期刊与论文命题 | New C_{−∞}^{(p)}(a,X) constant: lower bound and universal upper bound 2, exact saturation at a≥2. IsLUB formulation; nontriviality expressed by existence of a unit vector. Convexit… | [Source](https://files.ele-math.com/articles/mia-27-25.pdf#page=4) | ✓ |
+| [WFNMFractionGeneralMin](../LeanMathProofs/Batch19/WFNMFractionGeneralMin.lean) | Batch19 | 期刊与论文命题 | For strictly increasing f,g with positive values on positive indices and a positive open ratio interval, if feasible positive natural coordinates exist, the least-denominator then … | [Source](https://www.wfnmc.org/Journal%202017%201.pdf#page=45) | ✓ |
+| [WFNMTown2017PowerSums](../LeanMathProofs/Batch19/WFNMTown2017PowerSums.lean) | Batch19 | 期刊与论文命题 | Positive finite collection with power sums a_k; a1>…>a5 and strict growth after a5 is possible, witness 1/2 and65/64; reverse increase then decrease impossible from nondecreasing f… | [Source](https://www.wfnmc.org/Journal%202017%201.pdf#page=65) | ✓ |
+| [YangGeneralizedLYJBound](../LeanMathProofs/Batch19/YangGeneralizedLYJBound.lean) | Batch19 | 期刊与论文命题 | Generalized LYJ ratio's least upper bound from the two unit-sphere norm bounds E,F. Real normed vectors, positive parameters. Homogeneous reduction and elementary quadratic discrim… | [Source](https://files.ele-math.com/articles/mia-27-39.pdf#page=3) | ✓ |
 
 <a id='axiom-study'></a>
 

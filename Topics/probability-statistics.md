@@ -1,6 +1,6 @@
 # 概率、统计与不确定性 / Probability, statistics & uncertainty
 
-[← All topics](README.md) · 68 modules
+[← All topics](README.md) · 76 modules
 
 <a id='competition-problem'></a>
 
@@ -30,7 +30,7 @@
 
 <a id='journal-proposition'></a>
 
-## 期刊与论文命题 / Journal propositions (12)
+## 期刊与论文命题 / Journal propositions (13)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -46,10 +46,11 @@
 | [CruxMA32](../LeanMathProofs/Batch13/CruxMA32.lean) | Batch13 | 期刊与论文命题 | Independent fair six- and eight-sided dice; larger roll wins, tie triggers one reroll, second tie awards six-sided player. Zero-based Fin rolls preserve order. Exactly 1458 of 48² … | [Source](https://cms.math.ca/wp-content/uploads/2019/09/CRUXv45n7-1.pdf#page=4) | ✓ |
 | [TinaztepeReverseKL](../LeanMathProofs/Batch13/TinaztepeReverseKL.lean) | Batch13 | 期刊与论文命题 | Weighted logit concavity with qᵢ weights, algebraic logical-entropy and KL identities. | [Source](https://files.ele-math.com/articles/jmi-17-107.pdf#page=5) | ✓ |
 | [CruxMA20](../LeanMathProofs/Batch15/CruxMA20.lean) | Batch15 | 期刊与论文命题 | Ordered positive integral pieces of length 2k+1 equally probable by pair of cut sites; nondegenerate triangles probability (k+1)/(4k−2), k≥1, specifically 1/3 for length11. Lists o… | [Source](https://cms.math.ca/wp-content/uploads/crux-pdfs/CRUXv45n4.pdf#page=4) | ✓ |
+| [WFNMFractionSimpson](../LeanMathProofs/Batch19/WFNMFractionSimpson.lean) | Batch19 | 期刊与论文命题 | Bart 5/11 vs Lisa 3/7 first session, possible strict overall reversal despite Bart strictly better again in second session. Necessary and sufficient integer inequalities for arbitr… | [Source](https://www.wfnmc.org/Journal%202017%201.pdf#page=47) | ✓ |
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (37)
+## 专门公理体系专题 / Axiomatic framework studies (44)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -90,4 +91,11 @@
 | [EellsFitelsonConfirmation](../LeanMathProofs/Batch18/EellsFitelsonConfirmation.lean) | Batch18 | 专门公理体系专题 | HS and ES imply TS; one-parameter classification on Boolean truth-polarities and nonzero concrete table. | [Source](https://fitelson.org/confirmation/symmetry.pdf) | ✓ |
 | [KMMSmoothAmbiguity](../LeanMathProofs/Batch18/KMMSmoothAmbiguity.lean) | Batch18 | 专门公理体系专题 | Ambiguity-aversion mean equalization and strict monotonicity, linear model. Not general representation theorem. | [Source](https://doi.org/10.1111/j.1468-0262.2005.00640.x) | ✓ |
 | [SmetsPignisticTransform](../LeanMathProofs/Batch18/SmetsPignisticTransform.lean) | Batch18 | 专门公理体系专题 | Exact formula p(A)=a+c/2, checked concrete transform; not Dempster combination. | [Source](https://iridia.ulb.ac.be/~psmets/Pignistic_Transformation.pdf) | ✓ |
+| [DawidSebastianiScore](../LeanMathProofs/Batch19/DawidSebastianiScore.lean) | Batch19 | 专门公理体系专题 | Propriety from log bound, strictness when variance fixed and means differ, nontrivial example. | [Source](https://sites.stat.washington.edu/people/raftery/Research/PDF/Gneiting2007jasa.pdf) | ✓ |
+| [GoodmanKruskalPredictiveLambda](../LeanMathProofs/Batch19/GoodmanKruskalPredictiveLambda.lean) | Batch19 | 专门公理体系专题 | Conditional error no greater than marginal error; lambda bounds and asymmetric transpose example. | [Source](https://doi.org/10.1080/01621459.1954.10501231) | ✓ |
+| [GowerSimilarityMissingness](../LeanMathProofs/Batch19/GowerSimilarityMissingness.lean) | Batch19 | 专门公理体系专题 | Gower dissimilarity bounded given nonzero support; explicit all-pairs-comparable missingness model violates triangle inequality. Complete-data triangle is a helper, already existin… | [Source](https://cbio.mines-paristech.fr/~jvert/svn/bibli/local/Gower1971general.pdf) | ✓ |
+| [MurphyBrierDecomposition](../LeanMathProofs/Batch19/MurphyBrierDecomposition.lean) | Batch19 | 专门公理体系专题 | Reliability-resolution-uncertainty decomposition with nonzero resolution example. | [Source](https://journals.ametsoc.org/doi/abs/10.1175/1520-0450%281973%29012%3C0595%3AANVPOT%3E2.0.CO%3B2) | ✓ |
+| [ThurstoneCaseV](../LeanMathProofs/Batch19/ThurstoneCaseV.lean) | Batch19 | 专门公理体系专题 | Additive consistency iff scale reconstruction, uniqueness up to translation. | [Source](https://brocku.ca/MeadProject/Thurstone/Thurstone_1927f.html) | ✓ |
+| [WarrensChanceCorrection](../LeanMathProofs/Batch19/WarrensChanceCorrection.lean) | Batch19 | 专门公理体系专题 | Chance correction of mixture as explicitly adjusted weighted correction; nonzero denominator and sample correction. | [Source](https://doi.org/10.1155/2014/203907) | ✓ |
+| [WinklerIntervalScore](../LeanMathProofs/Batch19/WinklerIntervalScore.lean) | Batch19 | 专门公理体系专题 | Unique full interval when both tail masses exceed half miscoverage; explicit model. | [Source](https://sites.stat.washington.edu/people/raftery/Research/PDF/Gneiting2007jasa.pdf) | ✓ |
 

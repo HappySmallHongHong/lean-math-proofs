@@ -1,6 +1,6 @@
 # 决策、经济与社会数学 / Decision, economics & social mathematics
 
-[← All topics](README.md) · 57 modules
+[← All topics](README.md) · 62 modules
 
 <a id='journal-proposition'></a>
 
@@ -13,7 +13,7 @@
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (55)
+## 专门公理体系专题 / Axiomatic framework studies (60)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -72,4 +72,9 @@
 | [FosterHartOperationalRiskiness](../LeanMathProofs/Batch18/FosterHartOperationalRiskiness.lean) | Batch18 | 专门公理体系专题 | Exact logarithmic threshold iff a*b/(a−b), numerical example. Distinct from Aumann–Serrano CARA exponential criterion. | [Source](https://math.huji.ac.il/~hart/papers/risk090512.pdf) | ✓ |
 | [PlataComonotoneGini](../LeanMathProofs/Batch18/PlataComonotoneGini.lean) | Batch18 | 专门公理体系专题 | Unique normalized Gini score 1/2−x and concrete unequal distribution. | [Source](https://doi.org/10.1016/j.mathsocsci.2015.01.002) | ✓ |
 | [WoegingerWIndex](../LeanMathProofs/Batch18/WoegingerWIndex.lean) | Batch18 | 专门公理体系专题 | Unique w-index on all six partitions, verified model and hook score 2. Distinct triangular criterion, not Hirsch square or maximum citation. | [Source](https://sci2s.ugr.es/sites/default/files/files/TematicWebSites/hindex/Woeginger2008b.pdf) | ✓ |
+| [AtkinsonEDEWelfare](../LeanMathProofs/Batch19/AtkinsonEDEWelfare.lean) | Batch19 | 专门公理体系专题 | EDE bounds/uniqueness, normalized inequality range, reciprocal-utility harmonic formula. | [Source](https://inequality.stanford.edu/sites/default/files/media/_media/pdf/Classic_Media/Atkinson_1970_Measurement%20and%20Methodology.pdf) | ✓ |
+| [GilboaSchmeidlerMaxmin](../LeanMathProofs/Batch19/GilboaSchmeidlerMaxmin.lean) | Batch19 | 专门公理体系专题 | Endpoint representation, certainty mixing/uncertainty aversion, concrete non-singleton prior. | [Source](https://itzhakgilboa.weebly.com/uploads/8/3/6/3/8363317/gilboa_schmeidler_mmeu.pdf) | ✓ |
+| [GulDisappointmentAversion](../LeanMathProofs/Batch19/GulDisappointmentAversion.lean) | Batch19 | 专门公理体系专题 | Unique solution of endogenous certainty-equivalent equation, comparative β strictness and numerical example. | [Source](https://pages.stern.nyu.edu/~dbackus/Exotic/1Risk/Gul%20disapp%20Ec%20May%2001.pdf#page=12) | ✓ |
+| [LoomesSugdenRegret](../LeanMathProofs/Batch19/LoomesSugdenRegret.lean) | Batch19 | 专门公理体系专题 | Antisymmetric comparison, explicit cubic model with strict preference cycle. | [Source](https://doi.org/10.2307/2232669) | ✓ |
+| [TverskyKahnemanCumulativeProspect](../LeanMathProofs/Batch19/TverskyKahnemanCumulativeProspect.lean) | Batch19 | 专门公理体系专题 | Probability monotonicity and example of gain/loss weights not summing to one. | [Source](https://psych.fullerton.edu/mbirnbaum/teaching/psych466/articles/Tversky_Kahneman_JRU_92.pdf) | ✓ |
 
