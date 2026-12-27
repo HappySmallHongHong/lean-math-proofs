@@ -1,0 +1,3 @@
+3170a628a844c05944cb5939b5862ebfcf01f332f973f9eee961952e18e3fc0d  LeanMathProofs/Batch25/B25JournalCereLemma4.lean
+'B25JournalCereLemma4.even_weighted_binomial_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

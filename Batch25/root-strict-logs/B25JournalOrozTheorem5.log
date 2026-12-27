@@ -1,0 +1,4 @@
+72340a4efaf8c9dd24c955bd71f569f3bbfecc26df3098a4db75ff78a650b9c6  LeanMathProofs/Batch25/B25JournalOrozTheorem5.lean
+'B25JournalOrozTheorem5.wsum_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B25JournalOrozTheorem5.lucas_triangular_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

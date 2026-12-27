@@ -1,0 +1,4 @@
+3d6e3d836eb8f75d04af38cda96840e8d78f8ec7c54a3df4f25fcb5df027a4a0  LeanMathProofs/Batch25/B25JournalSchwabCor4.lean
+'B25JournalSchwabCor4.lucas_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B25JournalSchwabCor4.discriminant_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
