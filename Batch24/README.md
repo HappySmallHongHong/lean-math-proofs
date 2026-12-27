@@ -1,6 +1,6 @@
 # Batch 24 / 第二十四批数学形式化
 
-60 exact individually strict-checked source-specific targets (20 contest, 20 journal, 20 specialized mathematical models), one separately checked local mathematical correction not counted. Bounded public screening discloses public unproved statements and excludes direct completed matches; no claim of global first. **Staged only; Batch 24 integrated verification is pending. Batch 23 final hosted evidence is incorporated; Batch 23 main synchronization must precede publication.**
+60 exact individually strict-checked source-specific targets (20 contest, 20 journal, 20 specialized mathematical models), one separately checked local mathematical correction not counted. Bounded public screening discloses public unproved statements and excludes direct completed matches; no claim of global first. **Exact whole-source hosted integrated verification passed** [run 52119984957](https://github.com/HappySmallHongHong/lean-math-proofs/actions/runs/52119984957) at staging commit `eb868a3a6962c15b95e4b5438fd0e027dea4a960`: 4294 build jobs and strict verification of all 60 standalone errata. All new sources and the one new companion were separately rerun under strict checks. Prior B23 final hosted evidence incorporated; public main CI passed.
 
 ## Competition problems / 公开竞赛题
 
