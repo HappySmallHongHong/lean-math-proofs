@@ -12,6 +12,7 @@ AbuKhuzamRegularDRing,algebra-structures
 AdamekFConvexJensen,analysis-inequalities
 AdditiveFuzzyPreference,decision-economics
 AdelekeNeumannDSet,discrete-combinatorics
+AffineFixedDivisorInvolution,algebra-structures
 AlAhmadiToralCoordinateNaturality,algebra-structures
 AlbalahiComplementaryDiminished,discrete-combinatorics
 AlbalahiHyperbolicSombor,discrete-combinatorics
@@ -36,7 +37,11 @@ AndrusenkoConvexBernoulli,analysis-inequalities
 AntiPaschSteinerTripleSystem,discrete-combinatorics
 AperyPseudoFrobenius,number-algebra
 ArdilaSemimatroid,discrete-combinatorics
+ArithmeticGCDRemainder,number-algebra
+ArithmeticPolygonParametrization,number-algebra
+ArithmeticProgressionPolynomial,algebra-structures
 ArithmeticProgressionRValue,discrete-combinatorics
+ArithmeticResidueAvailability,discrete-combinatorics
 ArmstrongDependency,logic-information
 AsymmetricNorm,geometry-topology
 AsynchronousTransitionSystem,logic-information
@@ -326,6 +331,14 @@ Cayley2022Q6,discrete-combinatorics
 Cayley2023Q1,number-algebra
 Cayley2023Q4,geometry-topology
 Cayley2023Q6,discrete-combinatorics
+Cayley2024Q2,discrete-combinatorics
+Cayley2024Q3,number-algebra
+Cayley2025Q1,number-algebra
+Cayley2025Q3,geometry-topology
+Cayley2025Q5,number-algebra
+Cayley2026Q1,number-algebra
+Cayley2026Q3,geometry-topology
+Cayley2026Q4,geometry-topology
 CechClosure,geometry-topology
 CentralReversibleRing,algebra-structures
 CentrallyEssentialRing,algebra-structures
@@ -333,6 +346,7 @@ ChajdaBasicAlgebra,algebra-structures
 ChamberSystem,discrete-combinatorics
 ChanCyclotomicThree,number-algebra
 ChanQuarticMordellMap,number-algebra
+ChaoRichnessCorrection,probability-statistics
 ChapmanAbundance,probability-statistics
 ChemicalOrganization,logic-information
 ChepoiS3Convexity,analysis-inequalities
@@ -371,6 +385,8 @@ ChesneauTwoParameter4,analysis-inequalities
 ChewWeightedUtility,decision-economics
 ChoiceResolution,decision-economics
 ChoquetGrill,geometry-topology
+CloseFactorizationDeterminants,number-algebra
+CloseFactorsPellObstruction,number-algebra
 ClosedWeakHierarchy,discrete-combinatorics
 ClusteringQualityMeasure,decision-economics
 CoarseProximity,geometry-topology
@@ -573,6 +589,7 @@ DistanceMagicCycle,discrete-combinatorics
 DitopologicalTextureSpace,geometry-topology
 Diversity,decision-economics
 DivisibleDifferenceSet,discrete-combinatorics
+DixonExtremeGapRatio,probability-statistics
 DorfmanPoolTesting,probability-statistics
 DragomirPAngularLower,analysis-inequalities
 DragomirPAngularUpper,analysis-inequalities
@@ -660,6 +677,9 @@ Euclid2026Q5b,geometry-topology
 Euclid2026Q8B,geometry-topology
 Euclid2026Q8a,geometry-topology
 Euclid2026Q9b,geometry-topology
+EvenPowerPermutationSwap,analysis-inequalities
+ExponentGridAntichain,discrete-combinatorics
+EzekielCobwebPrice,decision-economics
 FNormSpace,geometry-topology
 FalmagneSurmiseSystem,logic-information
 FeeblyCleanRing,algebra-structures
@@ -703,10 +723,13 @@ Fermat2026Q20,geometry-topology
 Fermat2026Q21,geometry-topology
 Fermat2026Q22,geometry-topology
 Fermat2026Q24,number-algebra
+FermatResiduePropagation,number-algebra
+FerroStephensonSEDI,probability-statistics
 FieldsOkAbsoluteMobility,decision-economics
 FineRing,algebra-structures
 FiniteDifferenceStructure,analysis-inequalities
 FishburnSSBUtility,decision-economics
+FisherIdealFactorReversal,decision-economics
 FlowAlgebra,algebra-structures
 ForecastSymmetricMAPE,probability-statistics
 FosterHartOperationalRiskiness,decision-economics
@@ -789,12 +812,17 @@ GammaIncidenceSpace,discrete-combinatorics
 GaoHouRadiusParameterExtrema,analysis-inequalities
 GaoHouWeightedRadiusNorm,analysis-inequalities
 GapsetCanonicalPartition,discrete-combinatorics
+GearyContiguityPathThree,probability-statistics
 GeneralizedBooleanQuasiring,algebra-structures
 GeneralizedCommutingIdempotents,algebra-structures
 GeneralizedDeviationMeasure,probability-statistics
+GeneralizedFibonacciGCD,number-algebra
 GeneralizedTopology,geometry-topology
 GeneralizedUltrametric,geometry-topology
 GeneralizedWeaklySymmetricRing,algebra-structures
+GeneratingFunctionIntegerOrbit,number-algebra
+GetisOrdGeneralGPath,probability-statistics
+GilbertEquitableThreat,probability-statistics
 GilboaSchmeidlerMaxmin,decision-economics
 GnilkeDesignMosaic,discrete-combinatorics
 GoodTuringCoverage,probability-statistics
@@ -807,6 +835,7 @@ GoswamiGammaPower,analysis-inequalities
 GowerSimilarityMissingness,probability-statistics
 GrabischInteractionIndex,decision-economics
 GraphProductFPolynomialOrder,discrete-combinatorics
+GreedyDivisorStep,analysis-inequalities
 GriggsYehPathLabeling,discrete-combinatorics
 GroupDependentDeprivation,decision-economics
 GrunwaldGiniComparisonChain,decision-economics
@@ -828,6 +857,11 @@ Hamilton2023Q4,geometry-topology
 Hamilton2024Q1,number-algebra
 Hamilton2024Q3,number-algebra
 Hamilton2024Q5,number-algebra
+Hamilton2025Q1,geometry-topology
+Hamilton2025Q3,geometry-topology
+Hamilton2025Q4,number-algebra
+Hamilton2026Q2,number-algebra
+Hamilton2026Q5,number-algebra
 HamiltonLargestRemainder,decision-economics
 HampelRedescendingScore,probability-statistics
 HanBoxedMeanSharpConstant,analysis-inequalities
@@ -852,6 +886,7 @@ HeavenEarth2012Heavenly17,discrete-combinatorics
 HeavenEarth2012Heavenly2,number-algebra
 HeavenEarth2012Heavenly22,number-algebra
 HeavenEarth2012Heavenly6,geometry-topology
+HeightFactorizationMax,number-algebra
 HemiimplicativeSemilattice,algebra-structures
 HirschIndexAxioms,decision-economics
 HjelmslevPlane,geometry-topology
@@ -864,6 +899,7 @@ HorvathCoordinatePerspective,analysis-inequalities
 HorvathPseudoInverseIteration,analysis-inequalities
 HorvathThreeVectorSchwarz,analysis-inequalities
 HoskingBinaryLMoments,probability-statistics
+HowellFullDesign,discrete-combinatorics
 HutchensSegregationIndex,decision-economics
 Hypatia2003Q3,geometry-topology
 Hypatia2003Q4c,geometry-topology
@@ -992,6 +1028,13 @@ Maclaurin2023Q3,geometry-topology
 Maclaurin2023Q4,number-algebra
 Maclaurin2023Q5,discrete-combinatorics
 Maclaurin2023Q6,number-algebra
+Maclaurin2024Q1,number-algebra
+Maclaurin2024Q2,discrete-combinatorics
+Maclaurin2024Q5,geometry-topology
+Maclaurin2025Q1,geometry-topology
+Maclaurin2025Q5,number-algebra
+Maclaurin2026Q2,geometry-topology
+Maclaurin2026Q5,geometry-topology
 MalmquistProductivityDecomposition,decision-economics
 MantelHaenszelPooling,probability-statistics
 MaoEllipticCoefficientBound,analysis-inequalities
@@ -1004,9 +1047,12 @@ MarinescuHomogeneousSection,analysis-inequalities
 MarinescuWrightInnerCharacterization,analysis-inequalities
 MartinPapiniOrthogonalModulusBounds,analysis-inequalities
 MasonReflexiveRing,algebra-structures
+MastersPartialCredit,probability-statistics
 MatkovicResidualJensen,analysis-inequalities
 MatkovicResidualJensenConverse,analysis-inequalities
+MaxMinGeneralizedEigenspace,algebra-structures
 MaximumCitationIndex,decision-economics
+McDonaldOmegaCongeneric,probability-statistics
 McNemarStatistic,probability-statistics
 MeilaPartitionAlignment,discrete-combinatorics
 MengerMinMetric,geometry-topology
@@ -1025,6 +1071,7 @@ MishraPolylogTuran,analysis-inequalities
 ModalTransitionSystem,logic-information
 ModularMetric,geometry-topology
 MokkenMonotoneHomogeneity,probability-statistics
+MontgomeryDynamicColoring,discrete-combinatorics
 MoradiComplexRhombicPhase,analysis-inequalities
 MoranPathAutocorrelation,probability-statistics
 MultiNormedSpace,geometry-topology
@@ -1041,6 +1088,7 @@ NeymanAllocation,probability-statistics
 NiSkewHilbertMaximum,analysis-inequalities
 NiSkewJamesComparison,analysis-inequalities
 NiSkewScaleComparison,analysis-inequalities
+NicomachusOddBalanced,number-algebra
 NikolovaCrossPolyaSzego,analysis-inequalities
 NikolovaCrossYoungRatio,analysis-inequalities
 NikolovaTwoFunctionalCauchy,analysis-inequalities
@@ -1053,6 +1101,7 @@ OgryczakMeanSemideviation,decision-economics
 OneNonzeroNilpotentIdeal,algebra-structures
 OnphaengHalfShiftFloor,analysis-inequalities
 OperatorSequenceSpace,geometry-topology
+OpticalDifferencePacking,discrete-combinatorics
 OrderedLeftGroupRegular,algebra-structures
 OrdinalBanzhafRanking,decision-economics
 OrdinalFairAssignment,decision-economics
@@ -1077,6 +1126,7 @@ PecaricCsiszarConvexComparison,probability-statistics
 PecaricRajicFiniteAngular,analysis-inequalities
 PericControlConcavity,analysis-inequalities
 PericStrongControlChord,analysis-inequalities
+PettittCrossChangeScore,probability-statistics
 PhungHuyKantorovichAuxiliarySign,analysis-inequalities
 PhungHuyLogarithmicSign,analysis-inequalities
 PhungNestedConvexRatios,analysis-inequalities
@@ -1158,9 +1208,12 @@ SababhehRadicalReverseRatio,analysis-inequalities
 SababhehRadicalSuperadditive,analysis-inequalities
 SalimMahmoodAliInvolutionProduct,algebra-structures
 SalimMahmoodAliStrongWeakTripotent,algebra-structures
+SamejimaGradedResponse,probability-statistics
 SametFourthDifferenceHH,analysis-inequalities
+SamuelsonMultiplierAccelerator,decision-economics
 SayyariHarmonicPairedMeans,analysis-inequalities
 ScarsiniConcordance,probability-statistics
+SchnabelPooledAbundance,probability-statistics
 SchotzConcaveDerivativeBounds,analysis-inequalities
 ScottInformationSystem,logic-information
 SectionalPseudocomplementedPoset,algebra-structures
@@ -1192,12 +1245,14 @@ SmetsPignisticTransform,probability-statistics
 SocialProductArgumentation,decision-economics
 SolidarityValueAxioms,decision-economics
 SomersOrdinalD,probability-statistics
+SopenaOrientedColoring,discrete-combinatorics
 SpanierQuasiTopology,geometry-topology
 SpecialAlmostCleanRing,algebra-structures
 SpecializationSemilattice,algebra-structures
 SpectralSegregation,decision-economics
 SpohnRanking,probability-statistics
 SqrtQuasiMVAlgebra,logic-information
+SquareTriangularExchange,number-algebra
 SriwongsaGradedTriangle,analysis-inequalities
 StallingsPregroup,algebra-structures
 StarReversibleRing,algebra-structures
@@ -1243,6 +1298,7 @@ TernaryMengerAlgebra,algebra-structures
 TernaryQuasigroup,algebra-structures
 TernarySemigroup,algebra-structures
 ThinTransitiveSaturatedQuartet,discrete-combinatorics
+ThirdOrderNullDivisors,number-algebra
 ThresholdImageChainBounds,geometry-topology
 ThurstoneCaseV,probability-statistics
 TijsTauValue,decision-economics
@@ -1251,6 +1307,7 @@ TinaztepeKyFanOneLarge,analysis-inequalities
 TinaztepeReverseKL,probability-statistics
 TokenMedium,discrete-combinatorics
 ToleranceRoughSets,logic-information
+ToneSlackBasedScore,decision-economics
 TothMeanSequencePowerSeriesBound,analysis-inequalities
 TransitFunction,discrete-combinatorics
 TreeLocationRule,decision-economics
@@ -1274,6 +1331,7 @@ UniquelyCleanRing,algebra-structures
 UnitAdditiveRing,algebra-structures
 UnitStableRangeOneTwoGood,algebra-structures
 VagueSet,logic-information
+ValuationOneLiftUnique,number-algebra
 VariablePrecisionRoughSets,logic-information
 ViolatorSpaces,discrete-combinatorics
 WDistance,geometry-topology
@@ -1310,6 +1368,7 @@ WeaklyTripotentRing,algebra-structures
 WeaklyTwoInvolutionCleanRing,algebra-structures
 WehrungWeaklyDistributiveHom,algebra-structures
 WeiLiWeaklyNormalRing,algebra-structures
+WeightedFibonacciLucasAddition,number-algebra
 WeightedSurplusDivision,decision-economics
 WeitzmanDiversity,decision-economics
 WillmottRefinedAgreement,probability-statistics
@@ -1329,6 +1388,7 @@ YaariDualUtility,decision-economics
 YangGeneralizedLYJBound,analysis-inequalities
 YangZhangKantorovichGap,analysis-inequalities
 ZabavskyClearScaling,algebra-structures
+ZengaThreeIncomeCurve,decision-economics
 ZhangLiuSongHyperbolicAlbertson,discrete-combinatorics
 ZhangLiuSongHyperbolicElliptic,discrete-combinatorics
 ZhangLiuSongHyperbolicForgotten,discrete-combinatorics
