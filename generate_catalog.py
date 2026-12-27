@@ -17,6 +17,19 @@ def group(s):
  if re.search(r'journal|期刊',s,re.I):return 'journal proposition'
  if re.search(r'number|数论|geometry|几何|contest|competition|题|组合|sequences|数列|inequalit',s,re.I):return 'competition/problem'
  return 'unclassified'
+recovered_sources={}; recovered_targets={}
+source_sidecar=root/'HistoricalAudit/legacy-mapping.csv'
+if source_sidecar.exists():
+ with source_sidecar.open(encoding='utf-8-sig',newline='') as handle:
+  for line,row in enumerate(csv.DictReader(handle),2):
+   key=row['module']; assert key not in recovered_sources
+   recovered_sources[key]=(line,row)
+target_sidecar=root/'HistoricalAudit/formal-targets.csv'
+if target_sidecar.exists():
+ with target_sidecar.open(encoding='utf-8-sig',newline='') as handle:
+  for row in csv.DictReader(handle):
+   key=row['module']; assert key not in recovered_targets
+   recovered_targets[key]=row['formal_target']
 rows=[]
 for f in sorted((root/'LeanMathProofs').rglob('*.lean')):
  rel=f.relative_to(root).as_posix(); batch=f.parent.name if f.parent.name.startswith('Batch') else 'Batch01'; name=f.stem
@@ -84,6 +97,14 @@ for f in sorted((root/'LeanMathProofs').rglob('*.lean')):
   source_label='Crux Mathematicorum 52(7) p.346 Problem 5169';exact.append('Batch04/replacement-sources.md#L1')
  if name=='COMC2026C4b':kind='replacement'
  if name=='Crux5169':kind='replacement'
+ if name in recovered_sources:
+  auditline,auditrow=recovered_sources[name]
+  assert auditrow['batch']==batch
+  if not source_label:source_label=auditrow['source_label_recovered']
+  if not result:result=auditrow['exact_scope']
+  if not exact:exact.append(f'HistoricalAudit/legacy-mapping.csv#L{auditline}')
+  source_urls+=urls(auditrow['source_urls_as_recorded'])
+ if not result and name in recovered_targets:result=recovered_targets[name]
  if not exact:
   refs=[f'{index.relative_to(root).as_posix()}'+(f'#L{indexline}' if indexline else '')]
   # only exact index pointer rather than guessing a source
@@ -102,6 +123,8 @@ expected_imports={r['lean_path'][:-5].replace('/','.') for r in rows}
 assert root_imports==expected_imports, (root_imports-expected_imports,expected_imports-root_imports)
 assert all(r['historical_sha_match']=='yes' for r in rows), [r['module'] for r in rows if r['historical_sha_match']!='yes']
 assert all(r['source_urls'] for r in rows), [r['module'] for r in rows if not r['source_urls']]
+assert all(r['source_label'] and r['formal_target'] for r in rows), [r['module'] for r in rows if not r['source_label'] or not r['formal_target']]
+assert all(r['source_records'] and not re.search(r'README.md#L', r['source_records']) for r in rows), [r['module'] for r in rows if not r['source_records'] or re.search(r'README.md#L', r['source_records'])]
 buf=io.StringIO(newline='')
 w=csv.DictWriter(buf,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
 payload=buf.getvalue().encode('utf-8-sig')
