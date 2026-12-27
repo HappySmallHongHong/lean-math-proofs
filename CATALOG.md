@@ -2,9 +2,9 @@
 
 The machine-readable [CATALOG.csv](CATALOG.csv) is the master register of all main Lean modules. It contains one row per actual file, not one row per helper theorem. Historical checked modules with an overlapping public prior statement remain documented and excluded from the stricter count. Separately checked corrections are indexed in [Errata](Errata/README.md).
 
-## Current staged baseline / 当前阶段基线
+## Current verified baseline / 当前已核验基线
 
-Batch 01–23: **1342** actual main modules, **1340** qualifying candidates under bounded public prior-formalization screening, **2** historical excluded records. All 1342 source SHA-256 hashes agree with their recorded batch verification hashes; all 1342 have specific primary-source records and formal targets, and all are included in the aggregate import. Batch 23 contributes 60 strict individually checked main modules and 2 separate independently checked local corrections; whole integration pending. Cumulative correction index: 73 entries, 59 standalone companions. These are not counted twice.
+Batch 01–23: **1342** actual main modules, **1340** qualifying candidates under bounded public prior-formalization screening, **2** historical excluded records. All 1342 source SHA-256 hashes agree with their recorded batch verification hashes; all 1342 have specific primary-source records and formal targets, and all are included in the aggregate import. Batch 23 contributes 60 strict individually checked main modules and 2 separate independently checked local corrections; exact whole source integration and strict standalone errata passed [hosted verification](https://github.com/HappySmallHongHong/lean-math-proofs/actions/runs/52099402439). Cumulative correction index: 73 entries, 59 standalone companions. These are not counted twice.
 
 | Category | Actual modules |
 |---|---:|

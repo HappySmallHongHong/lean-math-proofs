@@ -4,7 +4,7 @@
 
 This is a personal learning project initiated by an undergraduate student. The project explores independently encoded, publicly sourced mathematics problems, journal propositions and specialized axiomatic systems using Lean 4 with Mathlib. The formalization and debugging are AI-assisted; the repository documents the actual machine checks and the sources of the mathematical problems.
 
-> **Disclaimer:** This is an exploratory learning project, not a peer-reviewed mathematical publication. We do not claim to have discovered new mathematics or to have produced the world's first formalizations. Bounded public searches did not locate matching existing Lean statements or proofs for the qualifying candidates, but these searches are not complete and do not establish priority. Mechanical proof checking verifies the precise formal statements in the files, not automatically that every informal source was encoded without error. Please independently review the statement-to-source correspondence and report issues. The original problems and mathematical ideas remain credited to their respective sources; the formalizations are AI-assisted.
+> **Disclaimer:** This is an exploratory learning project, not a peer-reviewed mathematical publication. We do not claim to have discovered new mathematics or to have produced the world's first formalizations. Bounded public searches did not locate directly equivalent completed Lean proofs for the qualifying candidates. Previously public but unproved matching statements and catalogue-only uncertain entries are explicitly credited where encountered. These searches are not exhaustive and do not establish priority or first formal statements. Mechanical proof checking verifies the precise formal statements in the files, not automatically that every informal source was encoded without error. Please independently review the statement-to-source correspondence and report issues. The original problems and mathematical ideas remain credited to their respective sources; the formalizations are AI-assisted.
 
 ## 浏览导航 / Browse
 
@@ -195,7 +195,7 @@ See the [source, proof and lightweight review index](Batch03/README.md). All acc
 
 ## Batch 23 / 第二十三批
 
-[Source, proof and independent review index](Batch23/README.md): 20 competition problems, 20 journal mathematical propositions and 20 specialized structure/model studies, all individual strict checks and independent light review passed. Two independent source-local text/table corrections not in main count. Direct public Fowlkes–Mallows prior excluded, and prior public unproved ATLAS statements openly credited. Integrated whole build PENDING in this staging version.
+[Source, proof and independent review index](Batch23/README.md): 20 competition problems, 20 journal mathematical propositions and 20 specialized structure/model studies, all individual strict checks and independent light review passed. Two independent source-local text/table corrections not in main count. Direct public Fowlkes–Mallows prior excluded, and prior public unproved ATLAS statements openly credited. The exact source staging commit passed [hosted integrated verification](https://github.com/HappySmallHongHong/lean-math-proofs/actions/runs/52099402439) (4224 build jobs; 59 strict standalone errata, 254 axiom reports). All 60 new main files and two separate corrections also passed independent strict per-file verification. Cumulative 1342 main / 1340 qualifying; 73 correction notes, 59 standalone companions.
 
 ## Independently checked errata / 独立论文勘误
 
@@ -238,4 +238,4 @@ GitHub Actions provides a separate [hosted verification workflow](https://github
 
 这是一个由大学本科生发起的个人学习项目，尝试把公开竞赛题、数学问题改写成 Lean 4 的严格形式化证明。源码由 AI 辅助编写与调试，同时记录题源、自然语言说明和实际机器验证结果。
 
-**免责声明：** 本仓库仅用于学习和探索，不代表经过同行评审的学术成果，不宣称数学原创突破，也不宣称全球首次形式化。虽然筛选时未检索到完全匹配的既有公开 Lean 陈述或证明（包含未完成证明），但公开检索并不穷尽所有资料。Lean 检查通过表明形式化后的精确定理成立，不能自动保证原题与形式化表述不存在偏差。欢迎独立复核并提出错误或改进意见。题目及相关数学思想归原作者或发布机构，形式化过程使用 AI 辅助。
+**免责声明：** 本仓库仅用于学习和探索，不代表经过同行评审的学术成果，不宣称数学原创突破，也不宣称全球首次形式化。符合筛选条件的项目未检索到直接等价且已完成的既有公开 Lean 证明；已发现的公开未证明陈述及仅有目录记录的情况均按实际证据注明。公开检索并不穷尽所有资料，不主张首次陈述或首次形式化。Lean 检查通过表明形式化后的精确定理成立，不能自动保证原题与形式化表述不存在偏差。欢迎独立复核并提出错误或改进意见。题目及相关数学思想归原作者或发布机构，形式化过程使用 AI 辅助。
