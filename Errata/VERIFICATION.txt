@@ -588,3 +588,17 @@ Batch22 independent local source correction (not counted):
 'Aczel2020VarianceEndpointCorrection.gap_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
 EXIT=0
 
+
+Batch23 independently checked local source corrections (not counted):
+6ad4166ae1e4b6ca679fd10df555b35e6052c9c90cd59e7658e6ead1c70ff8f0  Errata/UKMTHamilton2024RespondentCount.lean
+'UKMTHamilton2024RespondentCount.respondent_count_and_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTHamilton2024RespondentCount.source_count_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTHamilton2024RespondentCount.counterexample' depends on axioms: [propext]
+EXIT=0
+
+24227d5a24904112e1c8d01cbb4584105cd38750b2646512d3398c980d44917b  Errata/UKMTMaclaurin2023BeadTable.lean
+'UKMTMaclaurin2023BeadTable.dropped_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTMaclaurin2023BeadTable.printed_row_inconsistent' depends on axioms: [propext]
+'UKMTMaclaurin2023BeadTable.corrected_row_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
