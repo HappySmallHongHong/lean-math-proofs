@@ -6,6 +6,25 @@ This is a personal learning project initiated by an undergraduate student. The p
 
 > **Disclaimer:** This is an exploratory learning project, not a peer-reviewed mathematical publication. We do not claim to have discovered new mathematics or to have produced the world's first formalizations. Bounded public searches did not locate matching existing Lean statements or proofs for the qualifying candidates, but these searches are not complete and do not establish priority. Mechanical proof checking verifies the precise formal statements in the files, not automatically that every informal source was encoded without error. Please independently review the statement-to-source correspondence and report issues. The original problems and mathematical ideas remain credited to their respective sources; the formalizations are AI-assisted.
 
+## 浏览导航 / Browse
+
+**推荐从主题而非批次进入。** Start with the topic index instead of historical release folders.
+
+| 数学领域 / Fields | 数学领域 / Fields |
+|---|---|
+| [数论与初等代数 / Number theory & algebra](Topics/number-algebra.md) | [数学分析与不等式 / Analysis & inequalities](Topics/analysis-inequalities.md) |
+| [几何、度量与拓扑 / Geometry & topology](Topics/geometry-topology.md) | [离散数学、组合与图论 / Discrete & combinatorics](Topics/discrete-combinatorics.md) |
+| [抽象代数、序与格 / Algebraic structures](Topics/algebra-structures.md) | [概率、统计与不确定性 / Probability & statistics](Topics/probability-statistics.md) |
+| [决策、经济与社会数学 / Decision & economics](Topics/decision-economics.md) | [逻辑、信息与计算 / Logic & computation](Topics/logic-information.md) |
+
+- [完整主题索引 / All topics](Topics/README.md)
+- [竞赛题、论文命题、公理体系 / Browse by source type](Topics/by-source.md)
+- [按历次批次浏览 / Batch archive](Topics/by-batch.md)
+- [机器可读主题总清单 / Topic CSV](Topics/TOPICS.csv) · [跨批次主清单 / Master CSV](CATALOG.csv)
+- [独立勘误 / Source-local corrections](Errata/README.md)
+
+The original Lean paths remain stable so links, imports and source hashes are preserved. One editorial primary field per module; interdisciplinary items can be found in source/batch indexes and via catalogue search. Topic assignments do not change proof or screening status.
+
 ## What is included
 
 - **1042 checked modules (1040 qualifying candidates after the documented public screening):** first batch 20 problems; [second batch 60 modules](Batch02/README.md) (20 competition/published-sheet problems, 20 journal mathematical propositions, and 20 specialized axiomatic-system studies), plus one replacement contest problem after the stricter Batch 01 recheck; [third batch 60 modules](Batch03/README.md) (20 publicly sourced problems, 20 journal propositions, and 20 specialized axiomatic-system studies); [fourth batch 60 modules](Batch04/README.md) (20 publicly sourced problems, 20 journal propositions and 20 specialized axiomatic-system studies), plus one replacement journal proposition after the Batch 03 rescreen; [fifth batch 60 modules](Batch05/README.md) (20 publicly sourced problems, 20 journal propositions and 20 specialized axiomatic-system studies); [sixth batch 60 modules](Batch06/README.md), [seventh batch 60 modules](Batch07/README.md), [eighth batch 60 modules](Batch08/README.md), [ninth batch 60 modules](Batch09/README.md), [tenth batch 60 modules](Batch10/README.md), [eleventh batch 60 modules](Batch11/README.md), [twelfth batch 60 modules](Batch12/README.md), [thirteenth batch 60 modules](Batch13/README.md), [fourteenth batch 60 modules](Batch14/README.md), [fifteenth batch 60 modules](Batch15/README.md), [sixteenth batch 60 modules](Batch16/README.md), [seventeenth batch 60 modules](Batch17/README.md), and [eighteenth batch 60 modules](Batch18/README.md) (same categories). Axioms are explicit assumptions, not newly asserted global axioms; the studies verify derived consequences and concrete models.
@@ -14,6 +33,9 @@ This is a personal learning project initiated by an undergraduate student. The p
 - Verification records, theorem axiom reports and SHA-256 hashes: [Batch 01](VERIFICATION.txt), [Batch 02](Batch02/VERIFICATION.txt), [Batch 03](Batch03/VERIFICATION.txt), [Batch 04](Batch04/VERIFICATION.txt), [Batch 05](Batch05/VERIFICATION.txt), [Batch 06](Batch06/VERIFICATION.txt), [Batch 07](Batch07/VERIFICATION.txt), [Batch 08](Batch08/VERIFICATION.txt), [Batch 09](Batch09/VERIFICATION.txt), [Batch 10](Batch10/VERIFICATION.txt), [Batch 11](Batch11/VERIFICATION.txt), [Batch 12](Batch12/VERIFICATION.txt), [Batch 13](Batch13/VERIFICATION.txt), [Batch 14](Batch14/VERIFICATION.txt), [Batch 15](Batch15/VERIFICATION.txt), [Batch 16](Batch16/VERIFICATION.txt), [Batch 17](Batch17/VERIFICATION.txt), [Batch 18](Batch18/VERIFICATION.txt).
 - Individual source correspondence and public prior-formalization screening for the new modules: [Batch 02 source index](Batch02/README.md), [Batch 03 source index](Batch03/README.md), [Batch 04 source index](Batch04/README.md), [Batch 05 source index](Batch05/README.md), [Batch 06 source index](Batch06/README.md), [Batch 07 source index](Batch07/README.md), [Batch 08 source index](Batch08/README.md), [Batch 09 source index](Batch09/README.md), [Batch 10 source index](Batch10/README.md), [Batch 11 source index](Batch11/README.md), [Batch 12 source index](Batch12/README.md), [Batch 13 source index](Batch13/README.md), [Batch 14 source index](Batch14/README.md), [Batch 15 source index](Batch15/README.md), [Batch 16 source index](Batch16/README.md), [Batch 17 source index](Batch17/README.md), [Batch 18 source index](Batch18/README.md).
 - A pinned Lean and Mathlib environment. No `sorry`, user-defined axioms, or `native_decide` in the completed proofs.
+
+<details>
+<summary>历史批次详细说明 / Detailed batch history</summary>
 
 ## First 20 problems / 首批 20 题
 
@@ -143,6 +165,8 @@ See the [source, proof and lightweight review index](Batch03/README.md). All acc
 [Sources, proofs and light review](Batch18/README.md). The new 60 source-specific mathematical targets received strict checking, independent lightweight review and bounded public screening, with exact or directly overlapping public targets conservatively excluded. The integrated build was actually rerun after a cold-cache resource termination on an unchanged historical module. Two separate local corrections are documented independently and not counted as new main items.
 
 第十八批60项完成，合格候选累计1040项；累计清单、查重规范与独立勘误同步更新，不宣称全球首次。
+
+</details>
 
 ## Independently checked errata / 独立论文勘误
 

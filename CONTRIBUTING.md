@@ -20,3 +20,7 @@ Provide the original source and page, the particular claim, the problem with it 
 The repository's Apache-2.0 license applies to original contributions covered by that license, not to external papers, problems, images, or source datasets. Credit the original authors and link to the source. Do not present AI-assisted work as independently human-authored or peer-reviewed.
 
 中文：先查源和查重，再形式化、严格编译、核对公理及独立轻审，最后更新总清单和复现记录。只计入已完成且通过有界公开查重的独立主项；勘误另列。
+
+## Topic navigation / 主题分类
+
+Each main module has one primary browsing field in `Topics/assignments.csv`. This is editorial, not an assertion that a result has no other field. After adding/removing modules, update assignments and regenerate `python3 generate_catalog.py .` and `python3 generate_topics.py .`; use both scripts with `--check` to verify coverage and file contents. Keep stable Lean module paths and historical batch records.

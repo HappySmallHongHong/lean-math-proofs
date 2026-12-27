@@ -15,3 +15,4 @@ while IFS= read -r -d '' file; do
   python3 -c 'import re,sys; s=sys.stdin.read(); allowed={"propext","Classical.choice","Quot.sound"}; reports=re.findall(r"depends on axioms: \[([^\]]*)\]",s); bad={a.strip() for r in reports for a in r.split(",") if a.strip()}-allowed; assert not bad, f"Unexpected axioms: {bad}"' <<<"$output"
 done < <(find LeanMathProofs Errata -type f -name '*.lean' -print0)
 echo 'All individual proof checks passed.'
+python3 generate_topics.py . --check
