@@ -1,0 +1,5 @@
+bf3bed24af02da2d3b98fd5b5978deacb52dc8315d307c954b84fa51920ab09d  LeanMathProofs/Batch25/MallowsCp.lean
+'Batch25.MallowsCp.full_model_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.MallowsCp.selection_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.MallowsCp.penalty_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

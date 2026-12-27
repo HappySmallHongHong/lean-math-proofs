@@ -1,0 +1,7 @@
+86f8f18a3a64045b023b57e648ac6d99277b5096cb75b299d506ff8d6a4f91b4  LeanMathProofs/Batch25/BayerDiaconisRiffle.lean
+'Batch25.BayerDiaconisRiffle.probability_antitone_rising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.BayerDiaconisRiffle.exact_variation_improves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.BayerDiaconisRiffle.three_card_two_shuffle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.BayerDiaconisRiffle.three_card_four_shuffle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.BayerDiaconisRiffle.one_shuffle_not_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
