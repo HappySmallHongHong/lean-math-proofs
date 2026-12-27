@@ -1,6 +1,6 @@
 # 概率、统计与不确定性 / Probability, statistics & uncertainty
 
-[← All topics](README.md) · 119 modules
+[← All topics](README.md) · 130 modules
 
 <a id='competition-problem'></a>
 
@@ -54,7 +54,7 @@
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (83)
+## 专门公理体系专题 / Axiomatic framework studies (94)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -141,4 +141,15 @@
 | [HaldaneKosambiComposition](../LeanMathProofs/Batch23/HaldaneKosambiComposition.lean) | Batch23 | 专门公理体系专题 | Nonnegative fractions below 1/2; Haldane and Kosambi composition laws closed, explicit positive difference and example. No experimental design or empirical claim. | [Source](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EE98E88EEF1C93AB8D17A2A2E463D830/S0016672398003371a.pdf/div-class-title-three-point-linkage-analysis-in-crosses-of-allogamous-plant-species-div.pdf#page=5) | ✓ |
 | [NagelkerkeRescaledLikelihood](../LeanMathProofs/Batch23/NagelkerkeRescaledLikelihood.lean) | Batch23 | 专门公理体系专题 | Transformed likelihoods p=L0^(2/n), q=L1^(2/n), 0<p≤q≤1 and p<1; exact gap to one, range, strictly increasing in fit q, endpoint witnesses. No regression fit evaluated. | [Source](https://doi.org/10.1093/biomet/78.3.691) | ✓ |
 | [WillmottRefinedAgreement](../LeanMathProofs/Batch23/WillmottRefinedAgreement.lean) | Batch23 | 专门公理体系专题 | Piecewise refined index c=2, nonnegative total absolute error and positive observed total absolute deviation. Range (−1,1⟧, exact sign threshold, strictly decreasing in error, exam… | [Source](https://doi.org/10.1002/joc.2419) | ✓ |
+| [ChaoRichnessCorrection](../LeanMathProofs/Batch24/ChaoRichnessCorrection.lean) | Batch24 | 专门公理体系专题 | Unadjusted and corrected singleton/doubleton estimators. Exact gap for positive doubletons, strict order for positive singletons, corrected estimate above observed for singleton co… | [Source](https://www.researchgate.net/profile/Anne-Chao/publication/268975118_Non-parametric_estimation_of_the_classes_in_a_population/links/5b3327daa6fdcc8506d13201/Non-parametric-estimation-of-the-classes-in-a-population.pdf) | ✓ |
+| [DixonExtremeGapRatio](../LeanMathProofs/Batch24/DixonExtremeGapRatio.lean) | Batch24 | 专门公理体系专题 | Four ordered observations, nonzero full range. Lower/upper gap-ratio scores; exact complementary interior spread, sum ≤1 and equality iff interior observations coincide; positive a… | [Source](https://doi.org/10.1214/aoms/1177729747) | ✓ |
+| [FerroStephensonSEDI](../LeanMathProofs/Batch24/FerroStephensonSEDI.lean) | Batch24 | 专门公理体系专题 | Hit and false alarm probabilities in (0,1). Log-ratio SEDI strict bounds, positive skill when hit rate exceeds false-alarm rate, complement symmetry and zero for equal rates. Inter… | [Source](https://doi.org/10.1175/WAF-D-10-05030.1) | ✓ |
+| [GearyContiguityPathThree](../LeanMathProofs/Batch24/GearyContiguityPathThree.lean) | Batch24 | 专门公理体系专题 | Three-vertex path with symmetric binary edge weights. Exact centered sum-of-squares reduction in two consecutive differences; sharp range ⟦1/2,3/2⟧ on nonconstant data with endpoin… | [Source](https://doi.org/10.2307/2986645) | ✓ |
+| [GetisOrdGeneralGPath](../LeanMathProofs/Batch24/GetisOrdGeneralGPath.lean) | Batch24 | 专门公理体系专题 | Path of three positive observations, symmetric binary adjacency and no diagonal. Closed complement, strict range (0,1), increasing central observation increases G and concrete case… | [Source](https://doi.org/10.1111/j.1538-4632.1992.tb00261.x) | ✓ |
+| [GilbertEquitableThreat](../LeanMathProofs/Batch24/GilbertEquitableThreat.lean) | Batch24 | 专门公理体系专题 | 2×2 nonnegative count table, positive denominator. Algebraic equivalent of chance-corrected ratio; sharp range ⟦−1/3,1⟧, both endpoints and chance-zero witness. The score name does… | [Source](https://repository.library.noaa.gov/view/noaa/57235/noaa_57235_DS1.pdf#page=11) | ✓ |
+| [MastersPartialCredit](../LeanMathProofs/Batch24/MastersPartialCredit.lean) | Batch24 | 专门公理体系专题 | Three-category adjacent-logit model, positive exponentiated thresholds and ability. Normalization, exact adjacent odds and strict increase of expected score, symmetric example. No … | [Source](https://www.cambridge.org/core/journals/psychometrika/article/abs/rasch-model-for-partial-credit-scoring/D7202CB6D2D1593889B1318DD6297E01) | ✓ |
+| [McDonaldOmegaCongeneric](../LeanMathProofs/Batch24/McDonaldOmegaCongeneric.lean) | Batch24 | 专门公理体系专题 | Two indicators with factor variance one and uncorrelated residuals. Exact omega–alpha discrepancy proportional to squared loading difference, inequality and equality iff equal load… | [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC10795570/) | ✓ |
+| [PettittCrossChangeScore](../LeanMathProofs/Batch24/PettittCrossChangeScore.lean) | Batch24 | 专门公理体系专题 | Integer-valued signed cross-block score; each sign in ⟦−1,1⟧ and antisymmetric; exact bound ±mn, separated increasing blocks reach lower bound and witness. No p-value or change-poi… | [Source](https://doi.org/10.2307/2346729) | ✓ |
+| [SamejimaGradedResponse](../LeanMathProofs/Batch24/SamejimaGradedResponse.lean) | Batch24 | 专门公理体系专题 | Three-category common-slope logistic model with exponentiated positive ability and ordered thresholds. Category probability normalization and positivity, exact interior category fo… | [Source](https://doi.org/10.1002/j.2333-8504.1968.tb00153.x) | ✓ |
+| [SchnabelPooledAbundance](../LeanMathProofs/Batch24/SchnabelPooledAbundance.lean) | Batch24 | 专门公理体系专题 | Two census product totals and positive recapture counts. Unadjusted aggregate estimator as weighted mean of individual ratios, bounds, increase upon positive product with zero new … | [Source](https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/fish-bull/fb52.12.pdf#page=9) | ✓ |
 

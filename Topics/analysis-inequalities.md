@@ -1,6 +1,6 @@
 # 数学分析与不等式 / Analysis & inequalities
 
-[← All topics](README.md) · 212 modules
+[← All topics](README.md) · 214 modules
 
 <a id='competition-problem'></a>
 
@@ -20,7 +20,7 @@
 
 <a id='journal-proposition'></a>
 
-## 期刊与论文命题 / Journal propositions (193)
+## 期刊与论文命题 / Journal propositions (195)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -217,6 +217,8 @@
 | [ResponseCurveResidualStability](../LeanMathProofs/Batch22/ResponseCurveResidualStability.lean) | Batch22 | 期刊与论文命题 | Analysis: positive-part supremum violation changes by at most twice the pointwise uniform difference; bounded nonempty residual ranges model the continuous compact-domain case. | [Source](https://doi.org/10.3390/math14122209) | ✓ |
 | [OnphaengHalfShiftFloor](../LeanMathProofs/Batch23/OnphaengHalfShiftFloor.lean) | Batch23 | 期刊与论文命题 | Divide q+floor(m/2) and −q−ceil(m/2) by m with nonnegative remainders; derive both half-shift intervals, then apply floor/ceiling characterization. | [Source](https://math.colgate.edu/~integers/z45/z45.pdf#page=13) | ✓ |
 | [ZhaoSecondDifference](../LeanMathProofs/Batch23/ZhaoSecondDifference.lean) | Batch23 | 期刊与论文命题 | Move the first two shifted terms of the source recurrence to the left; divide by the strictly positive n+2. This proves the difference formula, not the later log-balanced theorem. | [Source](https://math.colgate.edu/~integers/z100/z100.pdf#page=3) | ✓ |
+| [EvenPowerPermutationSwap](../LeanMathProofs/Batch24/EvenPowerPermutationSwap.lean) | Batch24 | 期刊与论文命题 | Given i<j and a<b, the two original differences i−a and j−b are complementary convex combinations of the swapped outer pair i−b,j−a. Apply convexity twice and sum. The argument wor… | [Source](https://math.colgate.edu/~integers/aa125/aa125.pdf#page=2) | ✓ |
+| [GreedyDivisorStep](../LeanMathProofs/Batch24/GreedyDivisorStep.lean) | Batch24 | 期刊与论文命题 | Assume 0<d<R<b≤2d. The next remainder R−d is smaller than d. The standard log inequality log(d/b)≤d/b−1 gives (b−d)/b≤log(b/d), and a direct nonnegative-product comparison gives R−… | [Source](https://math.colgate.edu/~integers/aa140/aa140.pdf#page=3) | ✓ |
 
 <a id='axiom-study'></a>
 

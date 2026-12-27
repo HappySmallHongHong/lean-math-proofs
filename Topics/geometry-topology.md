@@ -1,10 +1,10 @@
 # 几何、度量与拓扑 / Geometry, metric spaces & topology
 
-[← All topics](README.md) · 223 modules
+[← All topics](README.md) · 232 modules
 
 <a id='competition-problem'></a>
 
-## 竞赛与公开题单 / Competition problems (147)
+## 竞赛与公开题单 / Competition problems (156)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -155,6 +155,15 @@
 | [Hamilton2023Q4](../LeanMathProofs/Batch23/Hamilton2023Q4.lean) | Batch23 | 竞赛与公开题单 | PQ/PR=(PD/PB)^2 in affine parameter model; both distances use same ray scaling. Q and R lie at ray parameters 1/(1−p) and 1/p from A, P at 1. The BD parameter gives PD/PB=p/(1−p). … | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Hamilton_2023_Paper.pdf#page=3) | ✓ |
 | [Maclaurin2023Q1](../LeanMathProofs/Batch23/Maclaurin2023Q1.lean) | Batch23 | 竞赛与公开题单 | Initial height 33 cm, horizontal distance 56 cm, plank length 65 cm. Subtract the three squared-length equations to solve the two linear equations; use positive length to select 65… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Maclaurin_2023_Paper-3.pdf#page=3) | ✓ |
 | [Maclaurin2023Q3](../LeanMathProofs/Batch23/Maclaurin2023Q3.lean) | Batch23 | 竞赛与公开题单 | AX/XD=1/3, using exact tangency and diameter condition. The midpoint center height is (s+x)/2, equal to radius √(s²+(s−x)²)/2. Cancelling gives x=s/4. | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Maclaurin_2023_Paper-3.pdf#page=3) | ✓ |
+| [Cayley2025Q3](../LeanMathProofs/Batch24/Cayley2025Q3.lean) | Batch24 | 竞赛与公开题单 | x=10,a=140,v=420; removing block lowers water from 5 to 3, drop 2. Cross-sectional water area is tank minus block footprint. Subtract three volume equalities to solve x and a, then… | [Source](https://ukmt.org.uk/wp-content/uploads/2025/03/Cayley_2025_Paper.pdf#page=3) | ✓ |
+| [Cayley2026Q3](../LeanMathProofs/Batch24/Cayley2026Q3.lean) | Batch24 | 竞赛与公开题单 | y=4x/5, z=3x/5, and u=0, so AB perpendicular AF. Perimeters yield the 3:4:5 proportions. Squared distances subtract to force the horizontal projection u=0; no standalone synthetic … | [Source](https://ukmt.org.uk/wp-content/uploads/2026/03/Cayley_Paper_2026.pdf#page=3) | ✓ |
+| [Cayley2026Q4](../LeanMathProofs/Batch24/Cayley2026Q4.lean) | Batch24 | 竞赛与公开题单 | Equal squared distances DF²=DE², making DEF isosceles. Equal AB and AD distances force u=s/2. Midpoints E and F are equidistant from D as their horizontal offsets are opposite. | [Source](https://ukmt.org.uk/wp-content/uploads/2026/03/Cayley_Paper_2026.pdf#page=3) | ✓ |
+| [Hamilton2025Q1](../LeanMathProofs/Batch24/Hamilton2025Q1.lean) | Batch24 | 竞赛与公开题单 | x=6y, h=200, v=600y and final drop 20. Eliminate hy by taking linear combinations of the three volume equations; cancel positive y. Substitute in no-column water height. | [Source](https://ukmt.org.uk/wp-content/uploads/2025/03/Hamilton_2025_Paper.pdf#page=3) | ✓ |
+| [Hamilton2025Q3](../LeanMathProofs/Batch24/Hamilton2025Q3.lean) | Batch24 | 竞赛与公开题单 | CX:XB=24:25. The two similarity relationships show AD=(7/5)AB and AB=(7/5)BX. Subtract BX from BC=AD. | [Source](https://ukmt.org.uk/wp-content/uploads/2025/03/Hamilton_2025_Paper.pdf#page=3) | ✓ |
+| [Maclaurin2024Q5](../LeanMathProofs/Batch24/Maclaurin2024Q5.lean) | Batch24 | 竞赛与公开题单 | Exactly smaller leg pairs (11/10,11/2) or (2,1), according to the two possible similarity correspondences; converse witnesses. Area gives 5a+b=11; direct matching gives b=5a, swapp… | [Source](https://ukmt.org.uk/wp-content/uploads/2024/03/Maclaurin-Mathematical-Olympiad-2024-Question-Paper-1.pdf#page=3) | ✓ |
+| [Maclaurin2025Q1](../LeanMathProofs/Batch24/Maclaurin2025Q1.lean) | Batch24 | 竞赛与公开题单 | x=12, water volume2160, no box water depth6; further drop3. Equal volume yields (x−12)(x+3)=0; positivity excludes −3. | [Source](https://ukmt.org.uk/wp-content/uploads/2025/03/Maclaurin_2025_Paper.pdf#page=3) | ✓ |
+| [Maclaurin2026Q2](../LeanMathProofs/Batch24/Maclaurin2026Q2.lean) | Batch24 | 竞赛与公开题单 | x=1/6,y=2/5 and z=13/30. Area gives xy=1/15, perimeter z=x+y−2/15; Pythagoras yields a fixed sum x+y. Factor to select smaller root. | [Source](https://ukmt.org.uk/wp-content/uploads/2026/03/Maclaurin_Paper_2026.pdf#page=3) | ✓ |
+| [Maclaurin2026Q5](../LeanMathProofs/Batch24/Maclaurin2026Q5.lean) | Batch24 | 竞赛与公开题单 | AB=k=√7. Equal sloping sides force u=−1/2; squared EB fixes h²=27/4. Then k²=7; positive root is √7. | [Source](https://ukmt.org.uk/wp-content/uploads/2026/03/Maclaurin_Paper_2026.pdf#page=3) | ✓ |
 
 <a id='journal-proposition'></a>
 

@@ -1,10 +1,10 @@
 # 离散数学、组合与图论 / Discrete mathematics, combinatorics & graph theory
 
-[← All topics](README.md) · 227 modules
+[← All topics](README.md) · 235 modules
 
 <a id='competition-problem'></a>
 
-## 竞赛与公开题单 / Competition problems (66)
+## 竞赛与公开题单 / Competition problems (68)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -74,10 +74,12 @@
 | [Cayley2023Q6](../LeanMathProofs/Batch23/Cayley2023Q6.lean) | Batch23 | 竞赛与公开题单 | All reachable monochromatic terminal states are blue; explicit legal trace reaches (0,13,0). No almost-sure termination claim. Each changing move flips all parities. Red and yellow… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Cayley_2023_Paper.pdf#page=3) | ✓ |
 | [Hamilton2022Q6](../LeanMathProofs/Batch23/Hamilton2022Q6.lean) | Batch23 | 竞赛与公开题单 | The set of reachable move counts is infinite iff the target is odd; exact reachable range at each positive length. The first move makes the position odd; subsequent moves are even.… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Hamilton_2022_Paper.pdf#page=3) | ✓ |
 | [Maclaurin2023Q5](../LeanMathProofs/Batch23/Maclaurin2023Q5.lean) | Batch23 | 竞赛与公开题单 | Every colour occurs exactly once in four outer corners, all distinct. For each colour, take alternating summed counts across the nine adjacent blocks. All non-corner indicators can… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Maclaurin_2023_Paper-3.pdf#page=3) | ✓ |
+| [Cayley2024Q2](../LeanMathProofs/Batch24/Cayley2024Q2.lean) | Batch24 | 竞赛与公开题单 | Exactly 14,15,16,17 correct are possible. The score equation and group capacities bound the number correct. For each of the four possible totals exhibit legal counts. | [Source](https://ukmt.org.uk/wp-content/uploads/2024/03/Cayley-Mathematical-Olympiad-2024-Question-Paper-1-1.pdf#page=3) | ✓ |
+| [Maclaurin2024Q2](../LeanMathProofs/Batch24/Maclaurin2024Q2.lean) | Batch24 | 竞赛与公开题单 | Exactly 10199 unordered pairs; m≤1≤n equivalence. Integer factor inequality (m−1)(n−1)≤0 iff m≤1≤n. Count the two disjoint classes m≤0,n≥1 and m=1,n≥2. | [Source](https://ukmt.org.uk/wp-content/uploads/2024/03/Maclaurin-Mathematical-Olympiad-2024-Question-Paper-1.pdf#page=3) | ✓ |
 
 <a id='journal-proposition'></a>
 
-## 期刊与论文命题 / Journal propositions (107)
+## 期刊与论文命题 / Journal propositions (109)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -188,10 +190,12 @@
 | [AlbalahiHyperbolicSombor](../LeanMathProofs/Batch23/AlbalahiHyperbolicSombor.lean) | Batch23 | 期刊与论文命题 | For sorted positive endpoint degrees a≤b, sqrt(a²+b²)/a≥sqrt(2); equality iff a=b. Sum the inequalities; nonnegative sum of slacks zero iff every slack zero. | [Source](https://www.dmlett.com/archive/v16/DML25_v16_pp108-115.pdf#page=2) | ✓ |
 | [AlbalahiSomborDegreeBounds](../LeanMathProofs/Batch23/AlbalahiSomborDegreeBounds.lean) | Batch23 | 期刊与论文命题 | Each edge minimum lies between δ and Δ, so dividing its nonnegative Sombor contribution by Δ/a/δ gives the ordered three terms. Sum and factor constant denominators. Distinct relat… | [Source](https://www.dmlett.com/archive/v16/DML25_v16_pp108-115.pdf#page=2) | ✓ |
 | [AzariMultiplicativeSomborBounds](../LeanMathProofs/Batch23/AzariMultiplicativeSomborBounds.lean) | Batch23 | 期刊与论文命题 | Every edge term lies between sqrt(2)δ and sqrt(2)Δ by monotonicity of sqrt; product preserves bounds for nonnegative factors. Finite edge-weight table, not connected graph equality… | [Source](https://files.ele-math.com/articles/jmi-20-26.pdf#page=6) | ✓ |
+| [ArithmeticResidueAvailability](../LeanMathProofs/Batch24/ArithmeticResidueAvailability.lean) | Batch24 | 期刊与论文命题 | Adding a distinguished residue raises the old occurrence count by one. Free pairs are exactly old zero-count rows times non-distinguished residues. Available pairs are the disjoint… | [Source](https://math.colgate.edu/~integers/aa50/aa50.pdf#page=6) | ✓ |
+| [ExponentGridAntichain](../LeanMathProofs/Batch24/ExponentGridAntichain.lean) | Batch24 | 期刊与论文命题 | Projection onto the first r of r+1 coordinates is injective on an antichain: identical first coordinates force comparability by the final coordinate. Since there are (M+1)^r possib… | [Source](https://math.colgate.edu/~integers/aa152/aa152.pdf#page=5) | ✓ |
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (52)
+## 专门公理体系专题 / Axiomatic framework studies (56)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -247,6 +251,10 @@
 | [GriggsYehPathLabeling](../LeanMathProofs/Batch23/GriggsYehPathLabeling.lean) | Batch23 | 专门公理体系专题 | Integral L(2,1) on finite paths, normalized labels in 0..k; exact minimum spans P4=3 and P5=4 by explicit labels and symbolic obstruction. | [Source](https://people.math.sc.edu/griggs/griggsyeh92.pdf#page=1) | ✓ |
 | [HarmoniousCycleColoring](../LeanMathProofs/Batch23/HarmoniousCycleColoring.lean) | Batch23 | 专门公理体系专题 | Proper coloring with unique unordered edge color pairs. All cycles using three colors have at most three edges (injective code), hence C4/C5 obstruction and concrete C3/C4 examples… | [Source](https://epubs.siam.org/doi/10.1137/0604032) | ✓ |
 | [IrvingManloveBColoring](../LeanMathProofs/Batch23/IrvingManloveBColoring.lean) | Batch23 | 专门公理体系专题 | Proper coloring and representative of each color adjacent to every other color; P4 uses two but cannot use three, C5 uses three but cannot use four, symbolic degree obstructions wi… | [Source](https://eprints.gla.ac.uk/12/) | ✓ |
+| [HowellFullDesign](../LeanMathProofs/Batch24/HowellFullDesign.lean) | Batch24 | 专门公理体系专题 | Full H(n,2n), pair per cell, unique row and column incidence for every symbol, pair uniqueness. Symbolic H(2,4) obstruction, explicit H(3,6) model, full case only. | [Source](https://www.sciencedirect.com/science/article/pii/0097316584900761) | ✓ |
+| [MontgomeryDynamicColoring](../LeanMathProofs/Batch24/MontgomeryDynamicColoring.lean) | Batch24 | 专门公理体系专题 | Proper vertex coloring with nonmonochromatic neighborhoods of degree≥2. C5 dynamic coloring injective hence needs ≥5 colors, explicit five-color model; chorded C5 admits four color… | [Source](https://researchrepository.wvu.edu/etd/1397/) | ✓ |
+| [OpticalDifferencePacking](../LeanMathProofs/Batch24/OpticalDifferencePacking.lean) | Batch24 | 专门公理体系专题 | Weight-3 cyclic difference packing (correlation limit 1). Six directed, nonzero modular differences per word globally injective; general bound 6m≤v−1. Optimal length-13 two-word mo… | [Source](https://fanchung.ucsd.edu/mypaps/fanpap/97_opticalorthocodes.pdf#page=1) | ✓ |
+| [SopenaOrientedColoring](../LeanMathProofs/Batch24/SopenaOrientedColoring.lean) | Batch24 | 专门公理体系专题 | Proper arc endpoints and no reversed color pair across arcs. Generic two-arc path endpoint separation, directed four-cycle requires ≥4 colors, directed six-cycle three-color model. | [Source](https://www.sciencedirect.com/science/article/pii/S0012365X15001211) | ✓ |
 
 <a id='replacement'></a>
 

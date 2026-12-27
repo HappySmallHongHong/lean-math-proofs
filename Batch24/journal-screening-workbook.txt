@@ -1,0 +1,24 @@
+Workbook sha 577430f83caf094f1d9b99c9a3d18d92130fa21e74939d1b528b39c1927a7b0c
+
+CORPUS canonical workbook 140214
+AffineFixedDivisorInvolution 0 []
+ArithmeticGCDRemainder 0 []
+ArithmeticPolygonParametrization 5 [(29061, 'theorem lean_workbook_29061 (m : ℕ) : ∑ k in Finset.Icc 1 m, ((2 * k ^ 2 + 3 * k - 1) / (k + 2)!)= (3 * (m + 3)! - 4 * m ^ 2 - 18 * m - 18) / (2 * (m + 3)!)  :=  by sorry Prove by '), (76677, ': 0 < x) (hy : 0 < y) (hz : 0 < z) : ∑ i in {x, y, z}, √(i^2 * j^2 * k^2 + i^3 * k^2 * j + k^3 * i^2 * j - i^3 * k^3) ≤ 3 * x * y * z * √2   :=  by sorry Prove that for positive real'), (86633, ' b^2 + c^2 = (k + 1) * (a * b + b * c + c * a)) (hk : k ≥ 0) : (-2 * k^2 - 3 * k + 9 - 2 * Real.sqrt (k^3 * (k + 3))) / (27 * (k + 3)^2) ≤ a * b * c ∧ a * b * c ≤ (-2 * k^2 - 3 * k'), (106779, 'heorem lean_workbook_plus_49458 (a k : ℕ) : a^2 = (k^2 + k)^2 + (2 * k^2 + 3 * k + 1)^2 + (k * (2 * k + 1))^2   :=  by sorry $a^2=(k^2+k)^2+(2k^2+3k+1)^2+(k(2k+1))^2$  []'), (137829, ' + 8 * b * k * a^2 + b^3 + c^3 - a * c^2 - a^2 * c + c^3 * k^4 - 2 * k^2 * c^3 + 3 * k^4 * c * a^2)^2 ≥ 0   :=  by sorry Prove that $(a^3k^4+a^3+3ak^4c^2+6ak^2c^2+8akc^2+b^3k^4-b^2c-b^2a')]
+ArithmeticProgressionPolynomial 0 []
+ArithmeticResidueAvailability 0 []
+CloseFactorizationDeterminants 0 []
+CloseFactorsPellObstruction 0 []
+EvenPowerPermutationSwap 0 []
+ExponentGridAntichain 0 []
+FermatResiduePropagation 6 [(2418, "D 11]  :=  by sorry Prove that $7^{10} \\equiv 1 \\pmod{11}$ using Fermat's Little Theorem.  ['simp only [Int.ModEq, pow_mod, Int.ofNat_mod]\\nnorm_num', 'show 7 ^ 10 % 11 = 1 % 11\\nnorm_num', 'show 7 ^ 10 % 11 = 1\\n"), (11021, "that $3^{20}\\equiv 1\\pmod{100}$ without using Euler's Theorem or Fermat's Little Theorem.  ['rw [Int.ModEq]\\nnorm_num', 'change 3 ^ 20 % 100 = 1\\nnorm_num [Nat.ModEq]', 'rw [Int.ModEq]\\nnorm_num [pow_succ]'"), (91084, "269]   :=  by sorry Prove that $2^{268} \\equiv 1 \\mod 269$ using Fermat's Little Theorem.  ['norm_num [pow_two, Int.ModEq]', 'change 2 ^ 268 % 269 = 1 % 269\\nnorm_num [pow_succ, pow_mul, pow_one]', 'norm_num [Int.ModEq, p"), (99386, "x_k=x_{k+p(p-1)}$ by considering the two cases $p|k,p\\not|k$ and Fermat's small theorem. Hence for the least period $P$ we have $P|p(p-1)$. Since $x_k=0\\iff p|k$ we have $p|P$. Write $P=p\\phi$. Then $a^a\\equiv (a+p\\"), (108356, "MOD 11]   :=  by sorry Prove that $8^{10} \\equiv 1$ mod 11 using Fermat's Little Theorem.  ['simp [Int.ModEq]', 'norm_num [pow_succ, pow_one, Int.ModEq]', 'conv => lhs; rw [← pow_one 8]', 'conv => lhs; rw [← "), (115392, " 2017]   :=  by sorry Prove $2^{2017–1}\\equiv 1(mod 2017)$ using Fermat's Little Theorem.  ['apply Int.ModEq.symm\\nnorm_num [Int.ModEq]', 'conv => lhs; rw [← pow_one (2 : ℤ)]', 'conv in 2 ^ (2017 - 1) => norm")]
+GeneralizedFibonacciGCD 0 []
+GeneratingFunctionIntegerOrbit 0 []
+GreedyDivisorStep 0 []
+HeightFactorizationMax 0 []
+MaxMinGeneralizedEigenspace 0 []
+NicomachusOddBalanced 1 [(16467, "leq \\frac{4}{27}$ for $a, b, c \\geq 0$ and $a + b + c = 1$ using Stolarsky's theorem.  []")]
+SquareTriangularExchange 0 []
+ThirdOrderNullDivisors 0 []
+ValuationOneLiftUnique 0 []
+WeightedFibonacciLucasAddition 0 []
+
