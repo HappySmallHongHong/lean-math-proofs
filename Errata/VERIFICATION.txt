@@ -602,3 +602,12 @@ EXIT=0
 'UKMTMaclaurin2023BeadTable.corrected_row_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
 EXIT=0
 
+
+Batch24 independently checked local correction (not counted):
+8f6c60084d2a14b64cdf60905afd32e1d549efddf8bdb63df7846b306fde8960  Errata/UKMTHamilton2025PrimeFactorization.lean
+'UKMTHamilton2025PrimeFactorization.actual_factors' does not depend on any axioms
+'UKMTHamilton2025PrimeFactorization.prime_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTHamilton2025PrimeFactorization.composite_1817' depends on axioms: [propext]
+'UKMTHamilton2025PrimeFactorization.valid_small_factor' depends on axioms: [propext]
+EXIT=0
+
