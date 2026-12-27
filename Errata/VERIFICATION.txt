@@ -530,3 +530,53 @@ SHA256 956bc68bbca269f8a88c7e518363971de662b816231c6bceaf46190042d73f04
 'BinSaadTruncatedHypergeomErratum.published_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
 EXIT=0
 
+Batch 20 independent strict companion checks (2026-12-27)
+=== Errata/KhashanNilInvolutionErratum.lean ===
+SHA256 fd6d4ecb7a7e7dbf5cba08aa3b5be9739bf4ec37b65844318a54997228269ee3
+'KhashanNilInvolutionErratum.original_forward' depends on axioms: [propext]
+'KhashanNilInvolutionErratum.corrected_nonunits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KhashanNilInvolutionErratum.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Errata/GuerriniBerezinOptimalParameterErratum.lean ===
+SHA256 ba3c832ebe1e0af1f2317626c279ee81922051c45844fc5c37cfb8cd33c64a09
+'GuerriniBerezinOptimalParameterErratum.corrected_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuerriniBerezinOptimalParameterErratum.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuerriniBerezinOptimalParameterErratum.published_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0
+
+=== Errata/ShevlyakovHampelIntervalCorrection.lean ===
+SHA256 f567cbc6ddb6d8054e53ab3399f90f1760131635e484bafd95c026649f34da47
+'ShevlyakovHampelIntervalCorrection.printedNotSingleValued' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShevlyakovHampelIntervalCorrection.printedMissingInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShevlyakovHampelIntervalCorrection.correctedUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+
+=== COMC2004B2cCoefficientErratum.lean
+d8bf319c5c8a025ff8679f7feaa20b6f116088b019dd66ca27934bc4a5c07c89  Errata/COMC2004B2cCoefficientErratum.lean
+'Batch21.Errata.COMC2004B2cCoefficientErratum.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch21.Errata.COMC2004B2cCoefficientErratum.printed_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0
+
+
+=== GaoHouRadiusDistanceErratum.lean
+a7b7a01df76d508f89afbab244c929eacb6b90d68f10a14ff959e60a5b788110  Errata/GaoHouRadiusDistanceErratum.lean
+'GaoHouRadiusDistanceErratum.reverse_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaoHouRadiusDistanceErratum.valid_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+
+=== TrivialExtensionNilpotentCountErratum.lean
+afb14d6cd775cdda0d45b2571619c12bf6d2a8d8d3284f2056173184a2891b39  Errata/TrivialExtensionNilpotentCountErratum.lean
+'TrivialExtensionNilpotentCountErratum.power_fst' depends on axioms: [propext, Quot.sound]
+'TrivialExtensionNilpotentCountErratum.nil_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrivialExtensionNilpotentCountErratum.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrivialExtensionNilpotentCountErratum.printed_examples_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrivialExtensionNilpotentCountErratum.corrected_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
