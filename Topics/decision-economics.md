@@ -1,6 +1,6 @@
 # 决策、经济与社会数学 / Decision, economics & social mathematics
 
-[← All topics](README.md) · 62 modules
+[← All topics](README.md) · 71 modules
 
 <a id='journal-proposition'></a>
 
@@ -13,7 +13,7 @@
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (60)
+## 专门公理体系专题 / Axiomatic framework studies (69)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@
 | [MaximumCitationIndex](../LeanMathProofs/Batch13/MaximumCitationIndex.lean) | Batch13 | 专门公理体系专题 | General upper bound by maximum citation count via repeated coordinate increment, staircase-profile values, and maximum model validates all axioms. These are key source characteriza… | [Source](https://sci2s.ugr.es/sites/default/files/files/TematicWebSites/hindex/Woeginger2008.pdf#page=4) | ✓ |
 | [SocialProductArgumentation](../LeanMathProofs/Batch13/SocialProductArgumentation.lean) | Batch13 | 专门公理体系专题 | An unattacked argument equals raw support; support bounds; exact mutual-attack formula when denominator nonzero; two-argument model from positive/negative votes with epsilon1. Dist… | [Source](https://www.cs.cmu.edu/~jmartins/papers/ijcai11.pdf#page=4) | ✓ |
 | [OrdinalBanzhafRanking](../LeanMathProofs/Batch14/OrdinalBanzhafRanking.lean) | Batch14 | 专门公理体系专题 | `equalCountsTie` and swap-score identity; concrete positive marginal count total preorder, not full general uniqueness theorem. | [Source](https://ijcai.org/proceedings/2019/0054.pdf#page=4) | ✓ |
-| [OrdinalFairAssignment](../LeanMathProofs/Batch14/OrdinalFairAssignment.lean) | Batch14 | 专门公理体系专题 | Hashimoto–Hirata–Kesten–Kurino–Ünver, Two axiomatic approaches to the probabilistic serial mechanism, Theoretical Economics 9 (2014), 259–261, Definition 1 and Theorem 1: Exact two… | [Source](https://www.wzb.eu/system/files/docs/ende/wett/hhkku-te-2014.pdf#page=7) | ✓ |
+| [OrdinalFairAssignment](../LeanMathProofs/Batch14/OrdinalFairAssignment.lean) | Batch14 | 专门公理体系专题 | L37: theorem rowSum (x : ℝ) (i : Bool) : probability x i false + probability x i true = 1 ; L40: theorem columnSum (x : ℝ) (a : Bool) : probability x false a + probability x true a… | [Source](https://www.wzb.eu/system/files/docs/ende/wett/hhkku-te-2014.pdf#page=7) | ✓ |
 | [StatusQuoChoice](../LeanMathProofs/Batch14/StatusQuoChoice.lean) | Batch14 | 专门公理体系专题 | `antisymmetry`, `transitive` for pairwise revealed comparison; model retains designated status and otherwise selects maximal alternative. | [Source](https://www.econweb.umd.edu/~masatlioglu/SQB.pdf#page=6) | ✓ |
 | [TaskOrientedNegotiation](../LeanMathProofs/Batch14/TaskOrientedNegotiation.lean) | Batch14 | 专门公理体系专题 | `efficient`, `uniqueCostPair`: sum equals joint cost and both costs uniquely prescribed; shared one-task model, half costs. | [Source](https://ijcai.org/proceedings/2009/0069.pdf) | ✓ |
 | [TreeLocationRule](../LeanMathProofs/Batch14/TreeLocationRule.lean) | Batch14 | 专门公理体系专题 | `replication`: positive integer replication preserves location; weighted mean distance d*b/(a+b) concrete. | [Source](https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Axiomatic-characterization.pdf#page=3) | ✓ |
@@ -77,4 +77,13 @@
 | [GulDisappointmentAversion](../LeanMathProofs/Batch19/GulDisappointmentAversion.lean) | Batch19 | 专门公理体系专题 | Unique solution of endogenous certainty-equivalent equation, comparative β strictness and numerical example. | [Source](https://pages.stern.nyu.edu/~dbackus/Exotic/1Risk/Gul%20disapp%20Ec%20May%2001.pdf#page=12) | ✓ |
 | [LoomesSugdenRegret](../LeanMathProofs/Batch19/LoomesSugdenRegret.lean) | Batch19 | 专门公理体系专题 | Antisymmetric comparison, explicit cubic model with strict preference cycle. | [Source](https://doi.org/10.2307/2232669) | ✓ |
 | [TverskyKahnemanCumulativeProspect](../LeanMathProofs/Batch19/TverskyKahnemanCumulativeProspect.lean) | Batch19 | 专门公理体系专题 | Probability monotonicity and example of gain/loss weights not summing to one. | [Source](https://psych.fullerton.edu/mbirnbaum/teaching/psych466/articles/Tversky_Kahneman_JRU_92.pdf) | ✓ |
+| [KakwaniProgressivity](../LeanMathProofs/Batch20/KakwaniProgressivity.lean) | Batch20 | 专门公理体系专题 | 0 | [Source](https://doi.org/10.2307/2231833) | ✓ |
+| [AlkireFosterAdjustedHeadcount](../LeanMathProofs/Batch21/AlkireFosterAdjustedHeadcount.lean) | Batch21 | 专门公理体系专题 | Count censors nonpoor at k; adjusted headcount monotone under expansion of every individual's deprivation set. Finite sample with k=2 verifies censored count 2. Prior unidimensiona… | [Source](https://doi.org/10.1016/j.jpubeco.2010.11.006) | ✓ |
+| [ElectreVetoOutranking](../LeanMathProofs/Batch21/ElectreVetoOutranking.lean) | Batch21 | 专门公理体系专题 | Pareto dominance implies outranking; actual 3-cycle proves nontransitive; tightening veto reverses a concordance-passing result. | [Source](https://www.sciencedirect.com/science/article/pii/S0377221724005988) | ✓ |
+| [FehrSchmidtInequityAversion](../LeanMathProofs/Batch21/FehrSchmidtInequityAversion.lean) | Batch21 | 专门公理体系专题 | Exact low-offer acceptance threshold alpha/(1+2alpha); proposer utility strictly increases with offered share below half iff beta>1/2. Concrete rejection. | [Source](https://econweb.ucsd.edu/~jandreon/Econ264/papers/Fehr%20Schmidt%20QJE%201999.pdf#page=13) | ✓ |
+| [JohnstonPowerIndex](../LeanMathProofs/Batch21/JohnstonPowerIndex.lean) | Batch21 | 专门公理体系专题 | Arbitrary finite nonempty critical-set family: per-coalition shares sum to 1 and normalized total power is 1. Three-player weighted veto model critical sets {0,1},{0,2},{0}, powers… | [Source](https://www.sciencedirect.com/science/article/pii/S0377221705009057) | ✓ |
+| [MalmquistProductivityDecomposition](../LeanMathProofs/Batch21/MalmquistProductivityDecomposition.lean) | Batch21 | 专门公理体系专题 | Actual real sqrt factorization and positive-distance witness (same technology, 4x output distance). Neither DEA estimation nor prior static CCR model. | [Source](https://file.lianxh.cn/Refs/TE/Zhang/Fare_1994_AER.pdf#page=8) | ✓ |
+| [OgryczakMeanSemideviation](../LeanMathProofs/Batch21/OgryczakMeanSemideviation.lean) | Batch21 | 专门公理体系专题 | Exact semideviation (high-low)/4 and sharp k≤2 criterion for monotonicity of mean−k*semideviation under both ordered outcomes increasing, k≥0. Not general stochastic dominance char… | [Source](https://doi.org/10.1016/S0377-2217(98) | ✓ |
+| [SelfConfirmingSequentialGame](../LeanMathProofs/Batch21/SelfConfirmingSequentialGame.lean) | Batch21 | 专门公理体系专题 | Nash implies self-confirming; if entry occurs then belief must equal actual move, giving Nash; off-path incorrect beliefs give strict counterexample to reverse implication. Restric… | [Source](https://economics.mit.edu/sites/default/files/inline-files/sce.pdf#page=2) | ✓ |
+| [WeightedSurplusDivision](../LeanMathProofs/Batch21/WeightedSurplusDivision.lean) | Batch21 | 专门公理体系专题 | Efficiency plus equal weight-adjusted complaint iff each receives stand-alone payoff plus weight times surplus; unique solution; model 3,6. | [Source](https://www.mdpi.com/2073-8994/11/9/1169) | ✓ |
 
