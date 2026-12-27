@@ -1,6 +1,6 @@
 # 概率、统计与不确定性 / Probability, statistics & uncertainty
 
-[← All topics](README.md) · 130 modules
+[← All topics](README.md) · 139 modules
 
 <a id='competition-problem'></a>
 
@@ -54,7 +54,7 @@
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (94)
+## 专门公理体系专题 / Axiomatic framework studies (103)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -152,4 +152,13 @@
 | [PettittCrossChangeScore](../LeanMathProofs/Batch24/PettittCrossChangeScore.lean) | Batch24 | 专门公理体系专题 | Integer-valued signed cross-block score; each sign in ⟦−1,1⟧ and antisymmetric; exact bound ±mn, separated increasing blocks reach lower bound and witness. No p-value or change-poi… | [Source](https://doi.org/10.2307/2346729) | ✓ |
 | [SamejimaGradedResponse](../LeanMathProofs/Batch24/SamejimaGradedResponse.lean) | Batch24 | 专门公理体系专题 | Three-category common-slope logistic model with exponentiated positive ability and ordered thresholds. Category probability normalization and positivity, exact interior category fo… | [Source](https://doi.org/10.1002/j.2333-8504.1968.tb00153.x) | ✓ |
 | [SchnabelPooledAbundance](../LeanMathProofs/Batch24/SchnabelPooledAbundance.lean) | Batch24 | 专门公理体系专题 | Two census product totals and positive recapture counts. Unadjusted aggregate estimator as weighted mean of individual ratios, bounds, increase upon positive product with zero new … | [Source](https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/fish-bull/fb52.12.pdf#page=9) | ✓ |
+| [BayerDiaconisRiffle](../LeanMathProofs/Batch25/BayerDiaconisRiffle.lean) | Batch25 | 专门公理体系专题 | Probability per permutation from source formula choose(a+n−r,n)/a^n, where r rising sequences and a positive integer shuffle parameter. 3 cards with counts 1,4,1, for a=2 or4, norm… | [Source](https://www.stat.berkeley.edu/~aldous/157/Papers/bayer_diaconis.pdf#page=11) | ✓ |
+| [BrysMedcoupleKernel](../LeanMathProofs/Batch25/BrysMedcoupleKernel.lean) | Batch25 | 专门公理体系专题 | Distinct endpoints l<u with l≤median≤u, positive affine scale. Individual medcouple kernel bounded in ⟦−1,1⟧, location/scale invariance, reflection, asymmetric pair witnesses. No c… | [Source](https://www.tandfonline.com/doi/abs/10.1198/106186004X12632) | ✓ |
+| [DunnClusterSeparation](../LeanMathProofs/Batch25/DunnClusterSeparation.lean) | Batch25 | 专门公理体系专题 | Four ordered abstract points 0,a,a+g,a+g+b, positive widths, gap g>max widths. Comparison of contiguous vs crossing partition using actual min distance and max diameter; separated … | [Source](https://www.tandfonline.com/doi/abs/10.1080/01969727408546059) | ✓ |
+| [GneitingSphericalScore](../LeanMathProofs/Batch25/GneitingSphericalScore.lean) | Batch25 | 专门公理体系专题 | Binary forecast p,q and outcome expectation inner product divided by Euclidean norm. Spherical-score squared strict inequality for p≠q (even without probability constraints), equal… | [Source](https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf#page=5) | ✓ |
+| [GuttmanLambdaTwo](../LeanMathProofs/Batch25/GuttmanLambdaTwo.lean) | Batch25 | 专门公理体系专题 | Three-item symmetric covariance off-diagonal entries a,b,c (each counted twice), common positive total variance D. λ2≥λ3=α by Cauchy sum-of-squares; equal off-diagonal witness cons… | [Source](https://doi.org/10.1007/BF02288892) | ✓ |
+| [MallowsCp](../LeanMathProofs/Batch25/MallowsCp.lean) | Batch25 | 专门公理体系专题 | Cp=RSS/σ²+2p−n for positive common variance estimate; nested-model F relation using RSS_K=(n−k)σ², k>p; exact selection threshold for penalty, not recommendation to perform automat… | [Source](https://www.stat.cmu.edu/technometrics/70-79/VOL-15-04/v1504661.pdf#page=2) | ✓ |
+| [NadarayaWatsonLOOCV](../LeanMathProofs/Batch25/NadarayaWatsonLOOCV.lean) | Batch25 | 专门公理体系专题 | Finite row of fixed normalized kernel weights, positive diagonal weight and positive off-diagonal total at deleted index. Exact held-out residual / diagonal correction, strict trai… | [Source](https://epubs.siam.org/doi/10.1137/1109020) | ✓ |
+| [NeweyPowellExpectile](../LeanMathProofs/Batch25/NeweyPowellExpectile.lean) | Batch25 | 专门公理体系专题 | Two distinct observations x<y with equal weights; sum (rather than average) of asymmetric squared residuals, 0<t<1. Exact inside-interval completion of square, global minimizer, st… | [Source](https://www.princeton.edu/~erp/ERParchives/archivepdfs/M325.pdf) | ✓ |
+| [TukeyBiweight](../LeanMathProofs/Batch25/TukeyBiweight.lean) | Batch25 | 专门公理体系专题 | At unit cutoff ψ(x)=x(1−x²)² for abs x≤1, zero otherwise; boundary redescending, strictly positive on (0,1), oddness, interior vs severe outlier witness. No empirical robustness cl… | [Source](https://www.tandfonline.com/doi/abs/10.1080/00401706.1974.10489171) | ✓ |
 

@@ -1,10 +1,10 @@
 # 离散数学、组合与图论 / Discrete mathematics, combinatorics & graph theory
 
-[← All topics](README.md) · 235 modules
+[← All topics](README.md) · 250 modules
 
 <a id='competition-problem'></a>
 
-## 竞赛与公开题单 / Competition problems (68)
+## 竞赛与公开题单 / Competition problems (74)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -76,10 +76,16 @@
 | [Maclaurin2023Q5](../LeanMathProofs/Batch23/Maclaurin2023Q5.lean) | Batch23 | 竞赛与公开题单 | Every colour occurs exactly once in four outer corners, all distinct. For each colour, take alternating summed counts across the nine adjacent blocks. All non-corner indicators can… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Maclaurin_2023_Paper-3.pdf#page=3) | ✓ |
 | [Cayley2024Q2](../LeanMathProofs/Batch24/Cayley2024Q2.lean) | Batch24 | 竞赛与公开题单 | Exactly 14,15,16,17 correct are possible. The score equation and group capacities bound the number correct. For each of the four possible totals exhibit legal counts. | [Source](https://ukmt.org.uk/wp-content/uploads/2024/03/Cayley-Mathematical-Olympiad-2024-Question-Paper-1-1.pdf#page=3) | ✓ |
 | [Maclaurin2024Q2](../LeanMathProofs/Batch24/Maclaurin2024Q2.lean) | Batch24 | 竞赛与公开题单 | Exactly 10199 unordered pairs; m≤1≤n equivalence. Integer factor inequality (m−1)(n−1)≤0 iff m≤1≤n. Count the two disjoint classes m≤0,n≥1 and m=1,n≥2. | [Source](https://ukmt.org.uk/wp-content/uploads/2024/03/Maclaurin-Mathematical-Olympiad-2024-Question-Paper-1.pdf#page=3) | ✓ |
+| [UKMTJMO2019B5](../LeanMathProofs/Batch25/UKMTJMO2019B5.lean) | Batch25 | 竞赛与公开题单 | Digital 24-hour display HH:MM; hours 0..23 and minutes 0..59, leading zeroes allowed. Result: Exactly 450 displayed times contain digit 5.. Mathematical model as stated; ordinary g… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/jmo-2019-q.pdf#page=3) | ✓ |
+| [UKMTJMO2023B6](../LeanMathProofs/Batch25/UKMTJMO2023B6.lean) | Batch25 | 竞赛与公开题单 | Five circles in the official diagram: four vertices of a square with cyclic edges and one extra vertex joined only to lower-right corner; three labeled colors. Result: Exactly 36 p… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Junior-Mathematical-Olympiad-2023-Paper-2.pdf#page=3) | ✓ |
+| [UKMTJMO2024B3](../LeanMathProofs/Batch25/UKMTJMO2024B3.lean) | Batch25 | 竞赛与公开题单 | Arrange integers 1..n around circle, adjacent numbers have opposite parity and never differ by 1. Represent cyclic ordering by a bijective labeling on Fin n (label = value+1). Resu… | [Source](https://ukmt.org.uk/wp-content/uploads/2024/06/JMO-2024-Questions.pdf#page=3) | ✓ |
+| [UKMTJMO2024B6](../LeanMathProofs/Batch25/UKMTJMO2024B6.lean) | Batch25 | 竞赛与公开题单 | Pair each integer from 1 through 2n into n pairs, every pair sum divisible by 3. A fixed-point-free involution on Fin (2n) encodes pairing with label i+1. Result: Pairing exists if… | [Source](https://ukmt.org.uk/wp-content/uploads/2024/06/JMO-2024-Questions.pdf#page=3) | ✓ |
+| [UKMTJMO2026Q4](../LeanMathProofs/Batch25/UKMTJMO2026Q4.lean) | Batch25 | 竞赛与公开题单 | A cube vertex is encoded by three binary coordinates; select three distinct vertices, not all on a common face. Since labels are bijective, count independent of chosen labeling. Re… | [Source](https://ukmt.org.uk/wp-content/uploads/2026/06/JMO_Paper_2026-2.pdf#page=2) | ✓ |
+| [UKMTJMO2026Q6](../LeanMathProofs/Batch25/UKMTJMO2026Q6.lean) | Batch25 | 竞赛与公开题单 | 3×3 grid orthogonal walks beginning in center, 2n steps and back to center; all distinct walks counted, revisits allowed. Result: One empty walk, and exactly 4·8^(n−1) for positive… | [Source](https://ukmt.org.uk/wp-content/uploads/2026/06/JMO_Paper_2026-2.pdf#page=3) | ✓ |
 
 <a id='journal-proposition'></a>
 
-## 期刊与论文命题 / Journal propositions (109)
+## 期刊与论文命题 / Journal propositions (114)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -192,10 +198,15 @@
 | [AzariMultiplicativeSomborBounds](../LeanMathProofs/Batch23/AzariMultiplicativeSomborBounds.lean) | Batch23 | 期刊与论文命题 | Every edge term lies between sqrt(2)δ and sqrt(2)Δ by monotonicity of sqrt; product preserves bounds for nonnegative factors. Finite edge-weight table, not connected graph equality… | [Source](https://files.ele-math.com/articles/jmi-20-26.pdf#page=6) | ✓ |
 | [ArithmeticResidueAvailability](../LeanMathProofs/Batch24/ArithmeticResidueAvailability.lean) | Batch24 | 期刊与论文命题 | Adding a distinguished residue raises the old occurrence count by one. Free pairs are exactly old zero-count rows times non-distinguished residues. Available pairs are the disjoint… | [Source](https://math.colgate.edu/~integers/aa50/aa50.pdf#page=6) | ✓ |
 | [ExponentGridAntichain](../LeanMathProofs/Batch24/ExponentGridAntichain.lean) | Batch24 | 期刊与论文命题 | Projection onto the first r of r+1 coordinates is injective on an antichain: identical first coordinates force comparability by the final coordinate. Since there are (M+1)^r possib… | [Source](https://math.colgate.edu/~integers/aa152/aa152.pdf#page=5) | ✓ |
+| [B25JournalCereLemma4](../LeanMathProofs/Batch25/B25JournalCereLemma4.lean) | Batch25 | 期刊与论文命题 | Full even weighted binomial summation. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Cereceda/cere9.pdf#page=6) | ✓ |
+| [B25JournalCereLemma7](../LeanMathProofs/Batch25/B25JournalCereLemma7.lean) | Batch25 | 期刊与论文命题 | Weighted binomial summation, cross-multiplied. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Cereceda/cere9.pdf#page=8) | ✓ |
+| [B25JournalCoonsLemma5](../LeanMathProofs/Batch25/B25JournalCoonsLemma5.lean) | Batch25 | 期刊与论文命题 | Relative positions determine infinite binary word via equivalent increasing disjoint exhaustive enumerations. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Coons/coons6.pdf#page=5) | ✓ |
+| [B25JournalGreeneCor9](../LeanMathProofs/Batch25/B25JournalGreeneCor9.lean) | Batch25 | 期刊与论文命题 | Alternating support multiplicity of perfect 2^j cover under repeated translation; indexed sublists. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Greene/greene6.pdf#page=5) | ✓ |
+| [B25JournalHetyeiLemma2](../LeanMathProofs/Batch25/B25JournalHetyeiLemma2.lean) | Batch25 | 期刊与论文命题 | Reduced unicellular hypermonopole bounds; fixed-point-free permutation, cycle counts, defining genus relation. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Hetyei/hetyei2.pdf#page=5) | ✓ |
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (56)
+## 专门公理体系专题 / Axiomatic framework studies (60)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -255,6 +266,10 @@
 | [MontgomeryDynamicColoring](../LeanMathProofs/Batch24/MontgomeryDynamicColoring.lean) | Batch24 | 专门公理体系专题 | Proper vertex coloring with nonmonochromatic neighborhoods of degree≥2. C5 dynamic coloring injective hence needs ≥5 colors, explicit five-color model; chorded C5 admits four color… | [Source](https://researchrepository.wvu.edu/etd/1397/) | ✓ |
 | [OpticalDifferencePacking](../LeanMathProofs/Batch24/OpticalDifferencePacking.lean) | Batch24 | 专门公理体系专题 | Weight-3 cyclic difference packing (correlation limit 1). Six directed, nonzero modular differences per word globally injective; general bound 6m≤v−1. Optimal length-13 two-word mo… | [Source](https://fanchung.ucsd.edu/mypaps/fanpap/97_opticalorthocodes.pdf#page=1) | ✓ |
 | [SopenaOrientedColoring](../LeanMathProofs/Batch24/SopenaOrientedColoring.lean) | Batch24 | 专门公理体系专题 | Proper arc endpoints and no reversed color pair across arcs. Generic two-arc path endpoint separation, directed four-cycle requires ≥4 colors, directed six-cycle three-color model. | [Source](https://www.sciencedirect.com/science/article/pii/S0012365X15001211) | ✓ |
+| [EfficientOpenDomination](../LeanMathProofs/Batch25/EfficientOpenDomination.lean) | Batch25 | 专门公理体系专题 | On cyclic lifts f:N→Bool, the two distinct neighbors of vertex n+1 are f n and f(n+2); the exactly-one condition is their inequality. Four-step periodicity, period-four Boolean wit… | [Source](https://dmtcs.episciences.org/articles/1267/download#page=1) | ✓ |
+| [FertinStarColoringCycle](../LeanMathProofs/Batch25/FertinStarColoringCycle.lean) | Batch25 | 专门公理体系专题 | Finite 5-cycle with cyclic consecutive paths, proper edge-neighbor constraints, and no alternating 2-color 4-vertex path. No 3-color assignment, explicit 4-color coloring. No gener… | [Source](https://onlinelibrary.wiley.com/doi/abs/10.1002/jgt.20029) | ✓ |
+| [IntervalEdgeCycle](../LeanMathProofs/Batch25/IntervalEdgeCycle.lean) | Batch25 | 专门公理体系专题 | On degree-2 cyclic ordered edges adjacent incident colors differ exactly one. Parity alternates, any closed cycle length is even; positive colors 1,2 alternate. This is a necessary… | [Source](https://arxiv.org/abs/1401.8079) | ✓ |
+| [QiLaplacianCentrality](../LeanMathProofs/Batch25/QiLaplacianCentrality.lean) | Batch25 | 专门公理体系专题 | Undirected weighted 3-vertex path with positive edge weights a,b. Energy degree-square sum plus twice edge-weight squares; deleting left/right leaves a single edge energy 4b²/4a², … | [Source](https://www.math.wvu.edu/~cqzhang/Publication-files/my-paper/INS-2012-Laplacian-W.pdf#page=1) | ✓ |
 
 <a id='replacement'></a>
 

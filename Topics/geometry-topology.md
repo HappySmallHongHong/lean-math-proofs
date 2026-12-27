@@ -1,10 +1,10 @@
 # 几何、度量与拓扑 / Geometry, metric spaces & topology
 
-[← All topics](README.md) · 232 modules
+[← All topics](README.md) · 234 modules
 
 <a id='competition-problem'></a>
 
-## 竞赛与公开题单 / Competition problems (156)
+## 竞赛与公开题单 / Competition problems (158)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -164,6 +164,8 @@
 | [Maclaurin2025Q1](../LeanMathProofs/Batch24/Maclaurin2025Q1.lean) | Batch24 | 竞赛与公开题单 | x=12, water volume2160, no box water depth6; further drop3. Equal volume yields (x−12)(x+3)=0; positivity excludes −3. | [Source](https://ukmt.org.uk/wp-content/uploads/2025/03/Maclaurin_2025_Paper.pdf#page=3) | ✓ |
 | [Maclaurin2026Q2](../LeanMathProofs/Batch24/Maclaurin2026Q2.lean) | Batch24 | 竞赛与公开题单 | x=1/6,y=2/5 and z=13/30. Area gives xy=1/15, perimeter z=x+y−2/15; Pythagoras yields a fixed sum x+y. Factor to select smaller root. | [Source](https://ukmt.org.uk/wp-content/uploads/2026/03/Maclaurin_Paper_2026.pdf#page=3) | ✓ |
 | [Maclaurin2026Q5](../LeanMathProofs/Batch24/Maclaurin2026Q5.lean) | Batch24 | 竞赛与公开题单 | AB=k=√7. Equal sloping sides force u=−1/2; squared EB fixes h²=27/4. Then k²=7; positive root is √7. | [Source](https://ukmt.org.uk/wp-content/uploads/2026/03/Maclaurin_Paper_2026.pdf#page=3) | ✓ |
+| [UKMTJMO2022B2](../LeanMathProofs/Batch25/UKMTJMO2022B2.lean) | Batch25 | 竞赛与公开题单 | Two-digit interior angles ab,ac,cd,bd read from a 2×2 digit grid, sum 360 degrees; a,b,c nonzero digit, d digit. Result: Four digit-grid patterns; three unordered angle multisets {… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/JMO_2022_Paper-1.pdf#page=3) | ✓ |
+| [UKMTJMO2025Q1](../LeanMathProofs/Batch25/UKMTJMO2025Q1.lean) | Batch25 | 竞赛与公开题单 | Large outer square side a+b, two white squares sides a>b>0 integer. Shaded complementary rectangles have total area 286. Result: (a,b)=(143,1) or (13,11).. Geometry-to-area bridge:… | [Source](https://ukmt.org.uk/wp-content/uploads/2025/06/JMO-2025-Paper.pdf#page=2) | ✓ |
 
 <a id='journal-proposition'></a>
 
