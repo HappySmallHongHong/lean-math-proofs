@@ -22,6 +22,7 @@ This is a personal learning project initiated by an undergraduate student. The p
 - [按历次批次浏览 / Batch archive](Topics/by-batch.md)
 - [机器可读主题总清单 / Topic CSV](Topics/TOPICS.csv) · [跨批次主清单 / Master CSV](CATALOG.csv)
 - [独立勘误 / Source-local corrections](Errata/README.md)
+- [回顾性语义质量审核 / Retrospective semantic quality audit](QualityAudit/README.md): bounded audit of 30 sampled modules, reproducible inventory and independent checks; the separate strict-checked COMC 2009 B3(c) no-model observation is counted neither as a main module nor as a correction.
 
 The original Lean paths remain stable so links, imports and source hashes are preserved. One editorial primary field per module; interdisciplinary items can be found in source/batch indexes and via catalogue search. Topic assignments do not change proof or screening status.
 
