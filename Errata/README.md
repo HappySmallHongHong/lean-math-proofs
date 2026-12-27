@@ -80,6 +80,8 @@ During formalization we sometimes encounter a precisely stated mathematical erro
 | [Călugăreanu (2018), p147](Calugareanu-2018-NilpotentCount.md) | Trivial extension nilpotent count p vs p² | Exact bijection, count and corrected k=1 examples; no wider classification claim |
 | [Gao–Hou (2025), Cor.2.16](GaoHou-Corollary216.md) | Non-strict radial monotonicity does not imply the pointwise converse | Exact zero-element counterexample and valid forward implication under convexity and symmetry |
 
+| [Raţiu–Minculete (2020), Theorem 7 Eq.27](Aczel2020VarianceEndpointCorrection.md) | Endpoint observations wrongly included in nonzero gap factors / 极端点不当代入 | Counterexample (1,2), corrected weighted endpoint-excluded bound and gap identity |
+
 [Verification logs and SHA-256](VERIFICATION.txt). Several notes link already-counted modules (including Batch09 CausalSite and ReferentialSuccess). The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
 
 ```sh
