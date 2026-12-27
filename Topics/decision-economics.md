@@ -1,6 +1,6 @@
 # 决策、经济与社会数学 / Decision, economics & social mathematics
 
-[← All topics](README.md) · 84 modules
+[← All topics](README.md) · 89 modules
 
 <a id='journal-proposition'></a>
 
@@ -13,7 +13,7 @@
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (82)
+## 专门公理体系专题 / Axiomatic framework studies (87)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -99,4 +99,9 @@
 | [FriedkinJohnsenTwoAgent](../LeanMathProofs/Batch23/FriedkinJohnsenTwoAgent.lean) | Batch23 | 专门公理体系专题 | Two-agent mutual-attention matrix, symmetric susceptibility 0≤s<1 and fixed initial anchors. Closed-form unique equilibrium and disagreement iff differing anchors; example. This fi… | [Source](https://doi.org/10.1080/0022250X.1990.9990069) | ✓ |
 | [HallTidemanConcentration](../LeanMathProofs/Batch23/HallTidemanConcentration.lean) | Batch23 | 专门公理体系专题 | Two sorted shares x and 1−x, x≥1/2, ordinary rank-weighted index. Sharp bounds and exact factorization of difference from HHI, interior example. No market advice. Prior diversity i… | [Source](https://doi.org/10.1080/01621459.1967.10482897) | ✓ |
 | [RothErevReinforcement](../LeanMathProofs/Batch23/RothErevReinforcement.lean) | Batch23 | 专门公理体系专题 | Two positive propensities, nonnegative rewards added only to chosen action, normalized probability. Repeated constant rewards exact closed form, positive reward strictly increases … | [Source](https://econweb.ucsd.edu/~jandreoni/Econ264/papers/Roth%20Erev%20GEB%201995.pdf#page=12) | ✓ |
+| [EzekielCobwebPrice](../LeanMathProofs/Batch24/EzekielCobwebPrice.lean) | Batch24 | 专门公理体系专题 | Lagged positive-slope supply and current linear demand, exact market-clearing equivalence, closed signed price deviation and strict one-step contraction for supply slope smaller th… | [Source](https://doi.org/10.2307/1881734) | ✓ |
+| [FisherIdealFactorReversal](../LeanMathProofs/Batch24/FisherIdealFactorReversal.lean) | Batch24 | 专门公理体系专题 | Four positive cross-expenditure aggregates, Fisher price and quantity geometric means. Exact factor reversal, time reversal and ordering between Laspeyres/Paasche components, numer… | [Source](https://www.elibrary.imf.org/display/book/9781589063044/ch015.xml) | ✓ |
+| [SamuelsonMultiplierAccelerator](../LeanMathProofs/Batch24/SamuelsonMultiplierAccelerator.lean) | Batch24 | 专门公理体系专题 | Constant autonomous expenditure, lagged consumption and accelerator on consumption changes. Stationary level, exact homogeneous recentering, characteristic-root geometric mode and … | [Source](https://doi.org/10.2307/1927758) | ✓ |
+| [ToneSlackBasedScore](../LeanMathProofs/Batch24/ToneSlackBasedScore.lean) | Batch24 | 专门公理体系专题 | Non-oriented SBM score with two normalized input and output slacks. Range ⟦0,1⟧, unity iff all slacks zero, strict monotonicity in one input slack and in output slack when numerato… | [Source](https://doi.org/10.1016/S0377-2217(99) | ✓ |
+| [ZengaThreeIncomeCurve](../LeanMathProofs/Batch24/ZengaThreeIncomeCurve.lean) | Batch24 | 专门公理体系专题 | Three ordered equally weighted nonnegative observations with positive maximum. Both interior rank-split curve ordinates, range ⟦0,1⟧, exact decline under positive common translatio… | [Source](https://boa.unimib.it/handle/10281/4119) | ✓ |
 
