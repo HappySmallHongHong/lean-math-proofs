@@ -1,5 +1,7 @@
 # Sources, statement correspondence and search notes
 
+**Batch 19:** [60 source-specific records](Batch19/README.md), verified source correspondence, bounded screening, strict checks and light review.
+
 **Batch 18:** [60 additional annotated source records](Batch18/README.md), bounded screening, individual strict checks, independent review and separately indexed corrections.
 
 **Batch 17:** [60 additional source and proof records](Batch17/README.md). Independent review, actual strict verification, public prior-art screening, and separate local corrections.
