@@ -199,7 +199,7 @@ See the [source, proof and lightweight review index](Batch03/README.md). All acc
 
 ## Batch 24 / 第二十四批
 
-[Source, proof and independent review index](Batch24/README.md): 20 competition problems, 20 journal mathematical propositions, 20 specialized mathematical framework studies; 60 individually strict-checked main modules, one separate local correction, independent light review. Cumulative 1402 main modules / 1400 qualifying records; 74 correction notes and 60 standalone companions. **Batch 24 whole integrated verification and publication are pending. Batch 23 hosted verification passed and its final evidence is incorporated; Batch 23 public main synchronization is still required before publishing Batch 24.**
+[Source, proof and independent review index](Batch24/README.md): 20 competition problems, 20 journal mathematical propositions, 20 specialized mathematical framework studies; 60 individually strict-checked main modules, one separate local correction, independent light review. Cumulative 1402 main modules / 1400 qualifying records; 74 correction notes and 60 standalone companions. The exact source staging commit passed [hosted integrated verification](https://github.com/HappySmallHongHong/lean-math-proofs/actions/runs/52119984957) (4294 build jobs; all 60 strict standalone errata, 258 direct axiom reports). Batch 23 integrated verification and public main CI also passed. All new source files passed separate strict checks and independent light review.
 
 ## Independently checked errata / 独立论文勘误
 

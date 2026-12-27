@@ -2,9 +2,9 @@
 
 The machine-readable [CATALOG.csv](CATALOG.csv) is the master register of all main Lean modules. It contains one row per actual file, not one row per helper theorem. Historical checked modules with an overlapping public prior statement remain documented and excluded from the stricter count. Separately checked corrections are indexed in [Errata](Errata/README.md).
 
-## Current staged baseline / 当前阶段基线
+## Current verified baseline / 当前已核验基线
 
-Batch 01–24: **1402** actual main modules, **1400** qualifying candidates under bounded public prior-formalization screening, **2** historical excluded records. All 1402 source SHA-256 hashes agree with their recorded batch verification hashes; all 1402 have specific primary-source records and formal targets, and all are included in the aggregate import. Batch 24 contributes 60 strict individually checked main modules and 1 separate independently checked local correction; Batch 24 whole integration pending; Batch 23 exact-source hosted complete build and strict standalone errata passed [run 52099402439](https://github.com/HappySmallHongHong/lean-math-proofs/actions/runs/52099402439), whose final evidence is now incorporated. Batch 23 main synchronization must precede publication. Cumulative correction index: 74 entries, 60 standalone companions. These are not counted twice.
+Batch 01–24: **1402** actual main modules, **1400** qualifying candidates under bounded public prior-formalization screening, **2** historical excluded records. All 1402 source SHA-256 hashes agree with their recorded batch verification hashes; all 1402 have specific primary-source records and formal targets, and all are included in the aggregate import. Batch 24 contributes 60 strict individually checked main modules and 1 separate independently checked local correction; Batch 24 exact-source whole integration and strict standalone errata passed [run 52119984957](https://github.com/HappySmallHongHong/lean-math-proofs/actions/runs/52119984957); Batch 23 final evidence incorporated and public main CI passed [run 52115895237](https://github.com/HappySmallHongHong/lean-math-proofs/actions/runs/52115895237). Cumulative correction index: 74 entries, 60 standalone companions. These are not counted twice.
 
 | Category | Actual modules |
 |---|---:|
