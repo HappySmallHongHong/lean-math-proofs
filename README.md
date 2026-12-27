@@ -189,7 +189,9 @@ See the [source, proof and lightweight review index](Batch03/README.md). All acc
 
 ## Batch 22 / 第二十二批
 
-[Source, formal proof and review index](Batch22/README.md): 20 contest problems, 20 journal propositions and 20 specialized structural studies. Excluded direct Mathlib and StatLean matches and verified replacements. One independent source-local correction is not counted in the main 60. Integrated verification is pending in this staging version.
+[Source, formal proof and review index](Batch22/README.md): 20 contest problems, 20 journal propositions and 20 specialized structural studies. Excluded direct Mathlib and StatLean matches and verified replacements. One independent source-local correction is not counted in the main 60. The exact source staging tree passed [hosted integrated verification](https://github.com/HappySmallHongHong/lean-math-proofs/actions/runs/52090975005) (4164 build jobs and strict standalone errata). All 60 new modules and one separate erratum had already passed individual strict checks. Cumulative 1282 main modules / 1280 qualifying; 71 correction notes, 57 standalone companions.
+
+第二十二批60项逐文件严格编译及独立轻审通过，确切远端分支完成4164项构建及独立勘误检查。公理依赖记录见本批验证文档；新勘误单列不重复计数。
 
 ## Independently checked errata / 独立论文勘误
 
