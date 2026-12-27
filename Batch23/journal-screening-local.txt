@@ -1,0 +1,230 @@
+CANONICAL WORKBOOK records 140214 SHA256 577430f83caf094f1d9b99c9a3d18d92130fa21e74939d1b528b39c1927a7b0c
+Workbook fields ['natural_language_statement', 'answer', 'tags', 'formal_statement', 'split', 'proof']
+
+WORKBOOK ChanCyclotomicThree hits 0
+
+WORKBOOK ChanQuarticMordellMap hits 10
+42193 'em lean_workbook_42193 (a b c d e : ℝ) (h : a / 5 + b / 4 + c / 3 + d / 2 + e = 0) : ∃ x, a * x ^ 4 + b * x ^ 3 + c * x ^ 2 + d * x + e = 0  :=  by sorry Prove that the polynomial $ax^4+bx^3+cx^2+dx+e$ has at least one real zero if $\\frac{a}{5}+\\frac{b}{4}+\\frac{c}{3}+\\fra'
+62421 'ean_workbook_plus_5100 (a b c d e : ℝ) (h : a / 5 + b / 4 + c / 3 + d / 2 + e = 0) : ∃ x, a * x ^ 4 + b * x ^ 3 + c * x ^ 2 + d * x + e = 0   :=  by sorry Prove that the polynomial $ax^4+bx^3+cx^2+dx+e$ has at least one real zero if $\\frac{a}{5}+\\frac{b}{4}+\\frac{c}{3}+\\fr'
+66244 '∀ x, f (x + 1/3) - f (x^2 + 1/3) = -x^4 + 1/3 * x^2 + 2/3 * x) : ∃ a b c d :ℝ, ∀ x, f x = a * x^4 + b * x^3 + c * x^2 + d * x + e   :=  by sorry Determine all continuous functions $f\\colon \\mathbb{R}\\to\\mathbb{R}$ for which $f(x+\\frac{1}{3})-f(x^2+\\frac{1}{3})=-x^4+\\'
+86628 'eorem lean_workbook_plus_29307 (a b c : ℝ) (ha : a ≠ 0) (hab : a * b * c ≠ 0) : (∀ x : ℝ, a * x ^ 4 - b * x ^ 3 + c * x ^ 2 - x + 1 = 0 → x > 0) → c ≥ 80 * a + b   :=  by sorry Prove that if all roots of the equation $ax^{4}-bx^{3}+cx^{2}-x+1=0$ are positive, then $c\\geq80'
+96427 'theorem lean_workbook_plus_39106 (a b c d : ℝ) (P : ℝ → ℝ) (hP : P = fun x : ℝ => a * x ^ 4 + b * x ^ 3 + c * x ^ 2 + d * x) : P (-5) = 1 ∧ P (-2) = 1 ∧ P 2 = 1 ∧ P 5 = 1 → P 10 = -71   :=  by sorry Given for some real $a, b, c, d$ ,\\n$$P(x) = ax^4 + bx^3 + cx^2 + '
+120424 'theorem lean_workbook_plus_63103  (a b c d e : ℝ)\n  (f : ℝ → ℝ)\n  (h₀ : ∀ x, f x = a * x^4 + b * x^3 + c * x^2 + d * x + e)\n  (h₁ : f 1 = 1 / (1^2 * (1 + 1)))\n  (h₂ : f 2 = 1 / (2^2 * (2 + 1)))\n  (h₃ : f 3 = 1 / (3^2 * (3 + 1)))\n  (h₄ : f 4 = 1 / (4^2 * (4 + 1'
+124225 '_workbook_plus_66904 (a b c d e : ℝ) (f : ℝ → ℝ) (hf: f x = x^8 - 4*x^7 + 7*x^6 - 7*x^5 + a*x^4 + b*x^3 + c*x^2 + d*x + e) : (∃ a1 a2 a3 a4 a5 a6 a7 a8 : ℝ, f x = (x - a1)*(x - a2)*(x - a3)*(x - a4)*(x - a5)*(x - a6)*(x - a7)*(x - a8)) ↔ a = 14 ∧ b = 21 ∧ c = 7'
+129091 'theorem lean_workbook_plus_71770  (a b c d : ℝ)\n  (f g : ℝ → ℝ)\n  (h₀ : ∀ x, f x = x^5 + a * x^4 + b * x^3 + c * x^2 + d * x + e)\n  (h₁ : ∀ x, g x = x^5 + f x)\n  (h₂ : f 3 = g 3)\n  (h₃ : f 11 = g 11)\n  (h₄ : f 4 = g 4)\n  (h₅ : f 2 = g 2)\n  (h₆ : b = 24) :\n  a = 0 ∧ '
+133887 'theorem lean_workbook_plus_76566 (f : ℝ → ℝ) (hf: f = 2009 * X^5 + a * X^4 + b * X^3 + c * X^2 + d * X + e) (h1 : f 1 = 1) (h2 : f 2 = 2) (h3 : f 3 = 3) (h4 : f 4 = 7) (h5 : f 5 = 9) : f 6 = 241076   :=  by sorry Find $f(6)$ if $f(x)$ is a poly'
+135387 'theorem lean_workbook_plus_78066 (a b c d : ℝ) (P : ℝ → ℝ) (hP : P = fun x : ℝ => a * x ^ 4 + b * x ^ 3 + c * x ^ 2 + d * x) : P (-5) = 1 ∧ P (-2) = 1 ∧ P 2 = 1 ∧ P 5 = 1 → P 10 = 7201   :=  by sorry Given for some real $a, b, c, d$ ,\\n$$P(x) = ax^4 + bx^3 + cx^2 +'
+
+WORKBOOK LouwsmaMartinoOddGreedyFirst hits 0
+
+WORKBOOK LouwsmaMartinoOddUnitFractions hits 0
+
+WORKBOOK GryszkaTribonacciSquareSum hits 0
+
+WORKBOOK KomatsuConsecutiveStarGCD hits 0
+
+WORKBOOK KomatsuStarCongruenceLocal hits 1
+131560 ': ℕ → ℕ) (hf: f 1 = 2 ∧ ∀ n, f (n + 1) = 10 * f n + 2 * n + 2): f n = 12 * 10 ^ (n - 1) + 2 * n - 10   :=  by sorry We have $a_1=2$ and $a_{n+1}=10a_n+2n+2$ '
+
+WORKBOOK SheCyclotomicGCD hits 6
+246 'theorem lean_workbook_246 (n : ℤ) (h : n > 1) : gcd (n - 1) (n^2 + n + 1) = 1 ∨ gcd (n - 1) (n^2 + n + 1) = 3  :=  by sorry Prove that if $n>1$ is an integer, then $\\gcd\\left(n-1,n^2+n+1\\right)=1$ or $3$. '
+19384 'theorem lean_workbook_19384 (n : ℕ) : Nat.gcd (n^2 - n + 1) (n^2 + n + 1) = 1  :=  by sorry Prove that the greatest common divisor of $n^2 - n + 1$ and $n^2 + n + 1$ is 1 for all positive integers $n$. '
+62017 'theorem lean_workbook_plus_4696 (n : ℕ) : Nat.gcd (n^2 - n + 1) (n^2 + n + 1) = 1   :=  by sorry Prove that the greatest common divisor of $n^2 - n + 1$ and $n^2 + n + 1$ is 1 for all positive integers $n$. '
+63465 'e $x^2-x+1 \\mid (x+1)^2 = x^2+2x+1$. So $x^2-x+1 \\mid 3x$, thus $x^2-x+1 \\mid 3$, since $\\gcd(x^2-x+1,x)=1$. There are only two possibilities; $x^2-x+1 =1$, forcing $x=1$ (this is excluded in this part), and $x^2-x+1 =3$, forcing $x=2$, thus $\\boxed{a=b=c=2}$ is the only other solution. '
+68821 'theorem lean_workbook_plus_11500 (n : ℕ) : n.gcd (n^2 + n + 1) = 1   :=  by sorry Prove that $\\gcd(n, n^2 + n + 1) = 1$ for all positive integers $n$. '
+90040 'theorem lean_workbook_plus_32719 (n : ℤ) (h : n > 1) : gcd (n - 1) (n^2 + n + 1) = 1 ∨ gcd (n - 1) (n^2 + n + 1) = 3   :=  by sorry Prove that if $n>1$ is an integer, then $\\gcd\\left(n-1,n^2+n+1\\right)=1$ or $3$. '
+
+WORKBOOK SheCubeGap hits 9
+8236 ': ℝ) : a^3 - b^3 = (a - b) * (a^2 + a * b + b^2)  :=  by sorry Derive the formula for the difference of cubes, $a^3 - b^3 = (a-b)(a^2 + ab + b^2)$. '
+49715 'theorem lean_workbook_49715 (a b : ℝ) (h₁ : a^3 - b^3 = 2) (h₂ : a^5 - b^5 ≥ 5) : a^2 + b^2 ≥ 2  :=  by sorry Let $a,b$ be real numbers such that $a^3-b^3=2 $ and $a^5-b^5\\geq 5 . $ Prove that $a^2+b^2\\geq 2'
+50293 'an_workbook_50293 (a b : ℝ) : a^3 - b^3 = (a - b) * (a^2 + a * b + b^2)  :=  by sorry Sum/difference of cubes: $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$ '
+78672 'theorem lean_workbook_plus_21351 (a b : ℝ) (h₁ : a^3 - b^3 = 2) (h₂ : a^5 - b^5 ≥ 5) : a^2 + b^2 ≥ 2   :=  by sorry Let $a,b$ be real numbers such that $a^3-b^3=2 $ and $a^5-b^5\\geq 5 . $ Prove that $a^2+b^2\\geq '
+84615 ' ℝ) : a^3 - b^3 = (a - b) * (a^2 + a * b + b^2)   :=  by sorry Derive the formula for the difference of cubes, $a^3 - b^3 = (a-b)(a^2 + ab + b^2)$. '
+115534 'theorem lean_workbook_plus_58213 (x y : ℝ) (hx : x^2 + y^2 = 1) (hy : 3*x^3 - y^3 = 1/(x + y)) : x = 1 ∧ y = 0   :=  by sorry Solve the system of equations: $x^2+y^2=1$ , $3x^3-y^3=\\frac{1}{x+y}$ . [(x, y) = (-2/sqrt(5), 1/sqrt(5)), (x'
+130036 'kbook_plus_72715 (a b : ℝ) : a^3 - b^3 = (a - b) * (a^2 + a * b + b^2)   :=  by sorry Sum/difference of cubes: $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$ '
+130302 '+ z) % p = 0   :=  by sorry $x^3 \\equiv y^3 \\pmod{p}$ so $y^3-x^3 \\equiv 0 \\pmod{p}$ . By difference of cubes $(y-x)(y^2+xy+x^2) \\equiv 0 \\pmod{p}$ , but since $p>y>x$ , $y-x \\not\\equiv 0 \\pmod{p}$ and thus $y^2+xy+x^2 \\equiv 0 \\pmod{p}$ . Similarly $y^2+yz+z'
+134845 'ℝ) :\n  (10 * x^2)^3 - 1^3 = (10 * x^2 - 1) * (100 * x^4 + 10 * x^2 + 1)   :=  by sorry By Difference of Cubes, $(10x^2)^3 - 1^3 = (10x^2-1)(100x^4+10x^2+1)$ '
+
+WORKBOOK ZhaoSecondDifference hits 0
+
+WORKBOOK BelkhirLeonardoFibonacci hits 0
+
+WORKBOOK BelkhirLeonardoPartialSum hits 0
+
+WORKBOOK BradfordEgyptianTypeII hits 0
+
+WORKBOOK OnphaengHalfShiftFloor hits 8
+27634 'theorem lean_workbook_27634 (n k : ℕ) (h₁ : ⌊(1 / 2 : ℝ) + Real.sqrt (n + 1 / 2)⌋ = k) :  k^2 + k - 1 ≥ n ∧ n ≥ k^2 - k + 1  :=  by sorry If $\\lfloor{ \\frac{1}{2}+\\sqrt{n+\\frac{1}{2}}}\\rfloor = k$, show that $k^2+k-1 \\geq n \\geq '
+67243 'theorem lean_workbook_plus_9922 (n k : ℕ) (h₁ : ⌊(1 / 2 : ℝ) + Real.sqrt (n + 1 / 2)⌋ = k) :  k^2 + k - 1 ≥ n ∧ n ≥ k^2 - k + 1   :=  by sorry If $\\lfloor{ \\frac{1}{2}+\\sqrt{n+\\frac{1}{2}}}\\rfloor = k$, show that $k^2+k-1 \\geq n \\geq'
+72902 '1 : ∀ ε : ℝ, ε > 0 → ∃ N : ℕ, ∀ x : ℝ, x > N → |(-⌊Real.sqrt x⌋ + x * ∑ k in Finset.Icc 1 ⌊Real.sqrt x⌋, (1 / (k + x))) - (-1 / 2)| < ε   :=  by sorry Show that $ \\lim_{x\\\\to\\\\infty } \\\\left( -\\\\left\\\\lfloor\\\\sqrt{x}\\\\right\\\\rfloor +x\\\\cdot\\\\sum_{k=1}^{\\\\lfloor \\\\sqrt{x} \\\\rfloo'
+78833 'theorem lean_workbook_plus_21512 (n : ℕ) : ⌊Real.sqrt n + 1 / 2⌋ = ⌊Real.sqrt (n + Real.sqrt n)⌋   :=  by sorry Prove that: $\\left\\lfloor \\sqrt { n } +\\frac { 1 }{ 2 } \\right\\rfloor =\\left\\lfloor \\sqrt { n+\\sqrt {'
+80398 '077  (n : ℕ)\n  (s : ℕ)\n  -- note: we use (s : ℝ) to define s as a real number\n  (h₀ : s = ⌊Real.sqrt n + 1 / 2⌋)\n  -- note: we use (s : ℝ) to define s as a real number\n  (h₁ : 0 < s) :\n  s^2 - s + 1 ≤ n ∧ n ≤ s^2 + s   :=  by sorry Put $ s=\\left\\lfloor\\sqrt n+'
+84468 'theorem lean_workbook_plus_27147 (n : ℕ) : ⌊(1 / 2 : ℝ) + Real.sqrt (n + 1 / 2)⌋ = ⌊(1 / 2 : ℝ) + Real.sqrt (n + 1 / 4)⌋   :=  by sorry Prove that, for $n \\in \\mathbb{N}$ ,\\n\\n$\\lfloor \\frac{1}{2} + \\sqrt{ n + \\frac{1}{2}} \\rfloor = \\lfloor'
+92873 'theorem lean_workbook_plus_35552 : ∀ x : ℕ, (Real.sqrt 2 + 1)^(2 * x - 1) - ⌊(Real.sqrt 2 + 1)^(2 * x - 1)⌋ ≤ 1 / 2   :=  by sorry Prove $ (\\sqrt{2}+1)^{2x-1}-\\lfloor (\\sqrt{2}+1)^{2x-1}\\rfloor\\leq\\frac{1}{2},\\forall x\\in\\mathbb{N} $ '
+119428 'theorem lean_workbook_plus_62107 (n : ℕ) : ⌊n + Real.sqrt n + 1 / 2⌋ = n + ⌊Real.sqrt n + 1 / 2⌋   :=  by sorry Since $n$ is a positive integer, $\\lfloor n+\\sqrt n+\\frac12\\rfloor=n+\\lfloor \\sqrt n+\\frac12\\rfloor$ . '
+
+WORKBOOK AzariMultiplicativeSomborBounds hits 0
+
+WORKBOOK AlbalahiHyperbolicSombor hits 0
+
+WORKBOOK AlbalahiComplementaryDiminished hits 0
+
+WORKBOOK AbbadFibonacciPartialSum hits 0
+
+WORKBOOK DingPairedPowerSums hits 0
+
+WORKBOOK AyadBouchennaReverseDivisibility hits 0
+
+CORPUS Pinned mathlib 6305 files
+ChanCyclotomicThree hits 4
+RingTheory/Polynomial/Cyclotomic/Basic.lean "unless there is a primitive `n`th root of unity in `R`. For example,\n`cyclotomic' 3 ℤ = 1`, since there are no primitive cube roots of unity in `ℤ`. The main example is\n`R = ℂ`, we de"
+NumberTheory/Cyclotomic/Three.lean 'g notations are used in this\nfile: `K` is a number field such that `IsCyclotomicExtension {3} ℚ K`, `ζ` is any primitive `3`-rd\nroot of unity in `K`, `η` is the element in the units of the ring of integers corresponding to '
+NumberTheory/Cyclotomic/PID.lean 'roof is more and more involved.\n\n## Main results\n* `three_pid`: If `IsCyclotomicExtension {3} ℚ K` then `𝓞 K` is a principal ideal domain.\n* `five_pid`: If `IsCyclotomicExtension {5} ℚ K` then'
+NumberTheory/FLT/Three.lean 'mport Mathlib.NumberTheory.Cyclotomic.PID\nimport Mathlib.NumberTheory.Cyclotomic.Three\nimport Mathlib.Algebra.Ring.Divisibility.Lemmas\n\n/-!\n# Fermat Last Theorem in the case `n = 3`\nThe '
+ChanQuarticMordellMap hits 0
+LouwsmaMartinoOddGreedyFirst hits 0
+LouwsmaMartinoOddUnitFractions hits 0
+GryszkaTribonacciSquareSum hits 0
+KomatsuConsecutiveStarGCD hits 0
+KomatsuStarCongruenceLocal hits 0
+SheCyclotomicGCD hits 0
+SheCubeGap hits 0
+ZhaoSecondDifference hits 0
+BelkhirLeonardoFibonacci hits 0
+BelkhirLeonardoPartialSum hits 0
+BradfordEgyptianTypeII hits 0
+OnphaengHalfShiftFloor hits 0
+AzariMultiplicativeSomborBounds hits 271
+Topology/Gluing.lean " (h.V i j).inclusion'\n  f_id i := (h.V_id i).symm ▸ (Opens.inclusionTopIso (h.U i)).isIso_hom\n  f_open := fun i j : h.J => (h.V i j).isOpenEmbedding\n  t := h.t\n  t_id i := by"
+AlgebraicTopology/ExtraDegeneracy.lean "d : ExtraDegeneracy X) :\n    ExtraDegeneracy Y where\n  s' := (point.mapIso e).inv ≫ ed.s' ≫ (drop.mapIso e).hom.app (op ⦋0⦌)\n  s n := (drop.mapIso e).inv.app (op ⦋n⦌) ≫ ed.s "
+RepresentationTheory/FDRep.lean '=\n  FGModuleCat.isoToLinearEquiv ((Action.forget (FGModuleCat R) G).mapIso i)\n\ntheorem Iso.conj_ρ {V W : FDRep R G} (i : V ≅ W) (g : G) :\n    W.ρ g = (FDRep.isoToLinearEquiv '
+AlgebraicGeometry/AffineSpace.lean 'Spec (.of (MvPolynomial n R)) :=\n  isoOfIsAffine _ _ ≪≫ Scheme.Spec.mapIso (MvPolynomial.mapEquiv _\n    (Scheme.ΓSpecIso R).symm.commRingCatIsoToRingEquiv).toCommRingCatIso.o'
+AlgebraicGeometry/Gluing.lean 'lued.carrier ≅ (D_).glued := by\n  refine (PresheafedSpace.forget _).mapIso ?_ ≪≫\n    GlueData.gluedIso _ (PresheafedSpace.forget.{_, _, u} _)\n  refine SheafedSpace.forgetToPr'
+AlgebraicGeometry/Stalk.lean 'p_eq]\n  erw [stalkMap_germ U.ι U ⟨x, hxU⟩]\n  rw [Opens.ι_app, Opens.topIso_hom, ← Functor.map_comp_assoc]\n  exact (U.toScheme.presheaf.germ_res (homOfLE le_top) ⟨x, hxU⟩ (U :'
+AlgebraicGeometry/RationalMap.lean 'oPartialMap (f : X.Hom Y) :\n    X.PartialMap Y := ⟨⊤, dense_univ, X.topIso.hom ≫ f⟩\n\ninstance [X.Over S] [Y.Over S] (f : X ⟶ Y) [f.IsOver S] : f.toPartialMap.IsOver S where\n\n'
+AlgebraicGeometry/Scheme.lean 'cheme.{u}} (e : X ≅ Y) : X ≃ₜ Y :=\n  TopCat.homeoOfIso (forgetToTop.mapIso e)\n\n@[simp]\nlemma homeoOfIso_symm {X Y : Scheme} (e : X ≅ Y) :\n    (homeoOfIso e).symm = homeoOfIso'
+AlgebraicGeometry/Pullbacks.lean 'k.congrHom rfl (diagonalCover_map _ _ _ _) ≪≫\n      pullbackDiagonalMapIso _ _ _ _ ≪≫ (asIso (pullback.diagonal _)).symm\n  have H : pullback.snd (pullback.diagonal f) ((diago'
+AlgebraicGeometry/OpenImmersion.lean ", f(U)) ≅ Γ(X, U)` induced by an open immersion `f : X ⟶ Y`. -/\ndef appIso (U) : Γ(Y, f ''ᵁ U) ≅ Γ(X, U) :=\n  (asIso <| LocallyRingedSpace.IsOpenImmersion.invApp f.toLRSHom U"
+AlbalahiHyperbolicSombor hits 0
+AlbalahiComplementaryDiminished hits 0
+AbbadFibonacciPartialSum hits 0
+DingPairedPowerSums hits 0
+AyadBouchennaReverseDivisibility hits 1
+NumberTheory/Divisors.lean 'nalList ↔ a ∈ n.divisorsAntidiagonalList := by simp [mul_comm]\n\nlemma reverse_divisorsAntidiagonalList (n : ℕ) :\n    n.divisorsAntidiagonalList.reverse = n.divisorsAntidiagonalList.map '
+
+CORPUS compfiles 683 files
+ChanCyclotomicThree hits 0
+ChanQuarticMordellMap hits 1
+Compfiles/Usa1983P2.lean ' (x 1)) * (X - C (x 2)) * (X - C (x 3)) * (X - C (x 4))\n    = X^5 + C a * X^4 + C b * X^3 + C c * X^2 + C d * X + C e)) :\n    a = - ((x 0) + (x 1) + (x 2) + (x 3) + (x 4)) ∧\n    b = (x 0)*(x 1) + (x 0)'
+LouwsmaMartinoOddGreedyFirst hits 0
+LouwsmaMartinoOddUnitFractions hits 0
+GryszkaTribonacciSquareSum hits 0
+KomatsuConsecutiveStarGCD hits 0
+KomatsuStarCongruenceLocal hits 0
+SheCyclotomicGCD hits 1
+Compfiles/Usa2008P1.lean 'x² + x + 1, x² - x + 1) = 1\nlemma gcd_quad_identity (x : ℤ) :\n    Int.gcd (x^2 + x + 1) (x^2 - x + 1) = 1 := by\n  -- Apply Euclidean algorithm one step\n  rw [show x^2 + x + 1 = 2 * x + (x^2 - x + 1) b'
+SheCubeGap hits 0
+ZhaoSecondDifference hits 0
+BelkhirLeonardoFibonacci hits 0
+BelkhirLeonardoPartialSum hits 0
+BradfordEgyptianTypeII hits 0
+OnphaengHalfShiftFloor hits 0
+AzariMultiplicativeSomborBounds hits 0
+AlbalahiHyperbolicSombor hits 0
+AlbalahiComplementaryDiminished hits 0
+AbbadFibonacciPartialSum hits 0
+DingPairedPowerSums hits 0
+AyadBouchennaReverseDivisibility hits 1
+Compfiles/Imo2025P4.lean 'divisors.erase 1 :=\n  mem_divisors_erase_one.mpr ⟨hd1, hd, hn⟩\n\nlemma reverse_properDivisors_eq_div_divisors_erase_one {n : ℕ} (hn : n ≠ 0) :\n    ((Nat.properDivisors n).sort (· ≤ ·)).reverse =\n    (smallDiv'
+
+CORPUS miniF2F 492 files
+ChanCyclotomicThree hits 0
+ChanQuarticMordellMap hits 0
+LouwsmaMartinoOddGreedyFirst hits 0
+LouwsmaMartinoOddUnitFractions hits 0
+GryszkaTribonacciSquareSum hits 0
+KomatsuConsecutiveStarGCD hits 0
+KomatsuStarCongruenceLocal hits 0
+SheCyclotomicGCD hits 0
+SheCubeGap hits 0
+ZhaoSecondDifference hits 0
+BelkhirLeonardoFibonacci hits 0
+BelkhirLeonardoPartialSum hits 0
+BradfordEgyptianTypeII hits 0
+OnphaengHalfShiftFloor hits 0
+AzariMultiplicativeSomborBounds hits 0
+AlbalahiHyperbolicSombor hits 0
+AlbalahiComplementaryDiminished hits 0
+AbbadFibonacciPartialSum hits 0
+DingPairedPowerSums hits 0
+AyadBouchennaReverseDivisibility hits 0
+
+CORPUS ProofNet 131 files
+ChanCyclotomicThree hits 0
+ChanQuarticMordellMap hits 0
+LouwsmaMartinoOddGreedyFirst hits 0
+LouwsmaMartinoOddUnitFractions hits 0
+GryszkaTribonacciSquareSum hits 0
+KomatsuConsecutiveStarGCD hits 0
+KomatsuStarCongruenceLocal hits 0
+SheCyclotomicGCD hits 0
+SheCubeGap hits 0
+ZhaoSecondDifference hits 0
+BelkhirLeonardoFibonacci hits 0
+BelkhirLeonardoPartialSum hits 0
+BradfordEgyptianTypeII hits 0
+OnphaengHalfShiftFloor hits 0
+AzariMultiplicativeSomborBounds hits 0
+AlbalahiHyperbolicSombor hits 0
+AlbalahiComplementaryDiminished hits 0
+AbbadFibonacciPartialSum hits 0
+DingPairedPowerSums hits 0
+AyadBouchennaReverseDivisibility hits 0
+
+CORPUS formal-science 2 files
+ChanCyclotomicThree hits 0
+ChanQuarticMordellMap hits 0
+LouwsmaMartinoOddGreedyFirst hits 0
+LouwsmaMartinoOddUnitFractions hits 0
+GryszkaTribonacciSquareSum hits 0
+KomatsuConsecutiveStarGCD hits 0
+KomatsuStarCongruenceLocal hits 0
+SheCyclotomicGCD hits 0
+SheCubeGap hits 0
+ZhaoSecondDifference hits 0
+BelkhirLeonardoFibonacci hits 0
+BelkhirLeonardoPartialSum hits 0
+BradfordEgyptianTypeII hits 0
+OnphaengHalfShiftFloor hits 0
+AzariMultiplicativeSomborBounds hits 0
+AlbalahiHyperbolicSombor hits 0
+AlbalahiComplementaryDiminished hits 0
+AbbadFibonacciPartialSum hits 0
+DingPairedPowerSums hits 0
+AyadBouchennaReverseDivisibility hits 0
+
+CORPUS authored B22 baseline 1282 files
+ChanCyclotomicThree hits 0
+ChanQuarticMordellMap hits 0
+LouwsmaMartinoOddGreedyFirst hits 0
+LouwsmaMartinoOddUnitFractions hits 0
+GryszkaTribonacciSquareSum hits 0
+KomatsuConsecutiveStarGCD hits 0
+KomatsuStarCongruenceLocal hits 0
+SheCyclotomicGCD hits 0
+SheCubeGap hits 0
+ZhaoSecondDifference hits 0
+BelkhirLeonardoFibonacci hits 0
+BelkhirLeonardoPartialSum hits 0
+BradfordEgyptianTypeII hits 1
+Batch17/TverskyEliminationByAspects.lean 'eference%2C%20Belief%2C%20and%20Similarity%20Selected%20Writings%20%28Bradford%20Books%29.pdf#page=486 .\nThree options A,B,C with unique positive aspect weights a,b,c and a\nposit'
+OnphaengHalfShiftFloor hits 0
+AzariMultiplicativeSomborBounds hits 0
+AlbalahiHyperbolicSombor hits 1
+Batch22/ZhangLiuSongHyperbolicForgotten.lean '–Song, Mathematics 2026, 3023.\nThe forgotten-Sombor sum is bounded by hyperbolic Sombor with positive endpoints. -/\ntheorem bounds {ι : Type*} (s : Finset ι) (x y : ι→ℝ) (δ Δ : ℝ)\n    (hd'
+AlbalahiComplementaryDiminished hits 0
+AbbadFibonacciPartialSum hits 0
+DingPairedPowerSums hits 0
+AyadBouchennaReverseDivisibility hits 2
+Batch19/DivisibleDifferenceSet.lean '10.1016/S0378-3758(00)00278-0.\nAlso Davis, Almost Difference Sets and Reversible Divisible Difference Sets:\nhttps://scholarship.richmond.edu/mathcs-faculty-publications/150/.\nRelative subg'
+Batch10/BMO1997R1Q1.lean "em solution (n : ℕ) (hn : 1000≤n) (hn' : n<10000) (h0 : n%10≠0) :\n    reverse4 n=4*n+3 ↔ n=1997 := by\n  constructor\n  · intro h\n    let a:=n/1000\n    let b:=(n/100)%10\n    let c:=(n/10)%10\n    l"
