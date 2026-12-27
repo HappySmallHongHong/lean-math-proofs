@@ -1,6 +1,6 @@
 # 概率、统计与不确定性 / Probability, statistics & uncertainty
 
-[← All topics](README.md) · 76 modules
+[← All topics](README.md) · 100 modules
 
 <a id='competition-problem'></a>
 
@@ -30,7 +30,7 @@
 
 <a id='journal-proposition'></a>
 
-## 期刊与论文命题 / Journal propositions (13)
+## 期刊与论文命题 / Journal propositions (15)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -38,19 +38,21 @@
 | [CruxMA301](../LeanMathProofs/Batch06/CruxMA301.lean) | Batch06 | 期刊与论文命题 | Encode each marble by residue and block, prove label injective and covers exact 1..nm, event equivalence to equal residue modulo n; favorable subtype equivalent to Fin n × Fin m × … | [Source](https://cms.math.ca/wp-content/uploads/2025/01/Wholeissue_51_1.pdf#page=5) | ✓ |
 | [CruxMA302](../LeanMathProofs/Batch06/CruxMA302.lean) | Batch06 | 期刊与论文命题 | Enumerate 125 positions and six equally likely hidden faces, identify painted sides by coordinates on boundary, kernel counts 342 favorable out of 750. Exact rational ratio. | [Source](https://cms.math.ca/wp-content/uploads/2025/01/Wholeissue_51_1.pdf#page=5) | ✓ |
 | [CruxMA291](../LeanMathProofs/Batch07/CruxMA291.lean) | Batch07 | 期刊与论文命题 | Rational equalities, positive denominators, exact integer half-blue count. Clear fractions and solve linear equations, including witness. | [Source](https://cms.math.ca/wp-content/uploads/2024/11/Wholeissue_50_9r2.pdf#page=4) | ✓ |
-| [PecaricCsiszarConvexComparison](../LeanMathProofs/Batch10/PecaricCsiszarConvexComparison.lean) | Batch10 | 期刊与论文命题 | D. Pečarić, J. Pečarić, J. Miao, DOI 10.3390/axioms14080563, Theorem 9 Eq.(41), Section 4; finite-distribution comparison. | [Source](https://doi.org/10.3390/axioms14080563) | ✓ |
-| [JakseticFiniteZetaRatio](../LeanMathProofs/Batch11/JakseticFiniteZetaRatio.lean) | Batch11 | 期刊与论文命题 | Jaksetic, D. Pecaric and J. Pecaric, DOI10.7153/mia-2018-21-42, Thm11 p582, and Remark1 extension to all real exponents p583. | [Source](https://files.ele-math.com/articles/mia-21-42.pdf#page=8) | ✓ |
-| [JakseticZipfLogSubadditive](../LeanMathProofs/Batch11/JakseticZipfLogSubadditive.lean) | Batch11 | 期刊与论文命题 | Jaksetic, D. Pecaric, J. Pecaric, DOI10.7153/mia-2018-21-42, Thm8 Eq(21), p581, Zipf–Mandelbrot probability. | [Source](https://doi.org/10.7153/mia-2018-21-42) | ✓ |
+| [PecaricCsiszarConvexComparison](../LeanMathProofs/Batch10/PecaricCsiszarConvexComparison.lean) | Batch10 | 期刊与论文命题 | L41: theorem solution {ι κ : Type*} ⟦Fintype ι⟧ ⟦Fintype κ⟧ {f : ℝ→ℝ} (hf : ConvexOn ℝ (Ici 0) f) (p q : ι→ℝ) (P Q : κ→ℝ) (hp : ∀ i,0≤p i) (hP : ∀ i,0≤P i) (hq : ∀ i,0<q i) (hQ : ∀… | [Source](https://doi.org/10.3390/axioms14080563) | ✓ |
+| [JakseticFiniteZetaRatio](../LeanMathProofs/Batch11/JakseticFiniteZetaRatio.lean) | Batch11 | 期刊与论文命题 | L9: theorem solution (N : ℕ) (hN : 0<N) (q : ℝ) (hq : 0≤q) : Antitone (fun s : ℝ=>zeta N (s-1) q/zeta N s q) | [Source](https://files.ele-math.com/articles/mia-21-42.pdf#page=8) | ✓ |
+| [JakseticZipfLogSubadditive](../LeanMathProofs/Batch11/JakseticZipfLogSubadditive.lean) | Batch11 | 期刊与论文命题 | L10: theorem solution (N k : ℕ) (hN : 0<N) (hk : 0<k) (_hkN : k≤N) (q r s : ℝ) (hq : 0≤q) (hr : 0<r) (hs : 0<s) : (N:ℝ)*pmf N k (s+r) q≤((N:ℝ)*pmf N k s q)*((N:ℝ)*pmf N k r q) | [Source](https://doi.org/10.7153/mia-2018-21-42) | ✓ |
 | [CruxMA101](../LeanMathProofs/Batch12/CruxMA101.lean) | Batch12 | 期刊与论文命题 | Maximum visible dots in 3×3×3 stack of standard dice is153. Model maximal corner view by three visible exterior faces; at a die the three outward directional labels are distinct be… | [Source](https://cms.math.ca/wp-content/uploads/2021/02/CRUXv47n1-c.pdf#page=5) | ✓ |
 | [CruxMA77](../LeanMathProofs/Batch12/CruxMA77.lean) | Batch12 | 期刊与论文命题 | Probability that a uniform regular-decagon diagonal is neither shortest nor longest =4/7. Canonical increasing vertex-index pairs, separation 2..8 gives 35 diagonals; exclude separ… | [Source](https://cms.math.ca/wp-content/uploads/2020/07/CRUXv46n6.pdf#page=4) | ✓ |
 | [CruxMA32](../LeanMathProofs/Batch13/CruxMA32.lean) | Batch13 | 期刊与论文命题 | Independent fair six- and eight-sided dice; larger roll wins, tie triggers one reroll, second tie awards six-sided player. Zero-based Fin rolls preserve order. Exactly 1458 of 48² … | [Source](https://cms.math.ca/wp-content/uploads/2019/09/CRUXv45n7-1.pdf#page=4) | ✓ |
 | [TinaztepeReverseKL](../LeanMathProofs/Batch13/TinaztepeReverseKL.lean) | Batch13 | 期刊与论文命题 | Weighted logit concavity with qᵢ weights, algebraic logical-entropy and KL identities. | [Source](https://files.ele-math.com/articles/jmi-17-107.pdf#page=5) | ✓ |
 | [CruxMA20](../LeanMathProofs/Batch15/CruxMA20.lean) | Batch15 | 期刊与论文命题 | Ordered positive integral pieces of length 2k+1 equally probable by pair of cut sites; nondegenerate triangles probability (k+1)/(4k−2), k≥1, specifically 1/3 for length11. Lists o… | [Source](https://cms.math.ca/wp-content/uploads/crux-pdfs/CRUXv45n4.pdf#page=4) | ✓ |
 | [WFNMFractionSimpson](../LeanMathProofs/Batch19/WFNMFractionSimpson.lean) | Batch19 | 期刊与论文命题 | Bart 5/11 vs Lisa 3/7 first session, possible strict overall reversal despite Bart strictly better again in second session. Necessary and sufficient integer inequalities for arbitr… | [Source](https://www.wfnmc.org/Journal%202017%201.pdf#page=47) | ✓ |
+| [SharmaKurtosisVarianceBound](../LeanMathProofs/Batch21/SharmaKurtosisVarianceBound.lean) | Batch21 | 期刊与论文命题 | Finite real weighted distributions supported ⟦a,b⟧, 3V²≤M. Exact chain V≤(b−a)√((m−a)(b−m)/6)≤(b−a)²/(2√6), independent of the subset-variance theorem. | [Source](https://files.ele-math.com/articles/jmi-15-07.pdf#page=9) | ✓ |
+| [SharmaSubsetVarianceBound](../LeanMathProofs/Batch21/SharmaSubsetVarianceBound.lean) | Batch21 | 期刊与论文命题 | For any nonempty finite subset S of n indexed observations with r=card S, norm squared of difference of its mean and overall mean ≤ (n−r)/r times overall mean squared deviation. In… | [Source](https://files.ele-math.com/articles/jmi-15-07.pdf#page=5) | ✓ |
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (44)
+## 专门公理体系专题 / Axiomatic framework studies (66)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -98,4 +100,26 @@
 | [ThurstoneCaseV](../LeanMathProofs/Batch19/ThurstoneCaseV.lean) | Batch19 | 专门公理体系专题 | Additive consistency iff scale reconstruction, uniqueness up to translation. | [Source](https://brocku.ca/MeadProject/Thurstone/Thurstone_1927f.html) | ✓ |
 | [WarrensChanceCorrection](../LeanMathProofs/Batch19/WarrensChanceCorrection.lean) | Batch19 | 专门公理体系专题 | Chance correction of mixture as explicitly adjusted weighted correction; nonzero denominator and sample correction. | [Source](https://doi.org/10.1155/2014/203907) | ✓ |
 | [WinklerIntervalScore](../LeanMathProofs/Batch19/WinklerIntervalScore.lean) | Batch19 | 专门公理体系专题 | Unique full interval when both tail masses exceed half miscoverage; explicit model. | [Source](https://sites.stat.washington.edu/people/raftery/Research/PDF/Gneiting2007jasa.pdf) | ✓ |
+| [AalenBinaryAdditiveHazard](../LeanMathProofs/Batch20/AalenBinaryAdditiveHazard.lean) | Batch20 | 专门公理体系专题 | 0 | [Source](https://doi.org/10.1002/sim.4780080803) | ✓ |
+| [BirnbaumSaundersQuantile](../LeanMathProofs/Batch20/BirnbaumSaundersQuantile.lean) | Batch20 | 专门公理体系专题 | 1 | [Source](https://doi.org/10.2307/3212003) | ✓ |
+| [DemingErrorsInVariables](../LeanMathProofs/Batch20/DemingErrorsInVariables.lean) | Batch20 | 专门公理体系专题 | 0 | [Source](https://cran.r-project.org/web/packages/MethComp/MethComp.pdf#page=25) | ✓ |
+| [GoodTuringCoverage](../LeanMathProofs/Batch20/GoodTuringCoverage.lean) | Batch20 | 专门公理体系专题 | 0 | [Source](https://gwern.net/doc/statistics/order/capture/1953-good-2.pdf#page=3) | ✓ |
+| [GwetAC1](../LeanMathProofs/Batch20/GwetAC1.lean) | Batch20 | 专门公理体系专题 | 0 | [Source](https://doi.org/10.1348/000711006X126600) | ✓ |
+| [HampelRedescendingScore](../LeanMathProofs/Batch20/HampelRedescendingScore.lean) | Batch20 | 专门公理体系专题 | 0 | [Source](https://doi.org/10.1080/01621459.1974.10482962) | ✓ |
+| [HodgesLehmannWalshEstimator](../LeanMathProofs/Batch20/HodgesLehmannWalshEstimator.lean) | Batch20 | 专门公理体系专题 | 0 | [Source](https://doi.org/10.1214/aoms/1177704172) | ✓ |
+| [KendallConcordanceW](../LeanMathProofs/Batch20/KendallConcordanceW.lean) | Batch20 | 专门公理体系专题 | 0 | [Source](https://parsmodir.com/wp-content/uploads/2015/03/Kendall.pdf#page=2) | ✓ |
+| [LinConcordanceCorrelation](../LeanMathProofs/Batch20/LinConcordanceCorrelation.lean) | Batch20 | 专门公理体系专题 | 0 | [Source](https://doi.org/10.2307/2532051) | ✓ |
+| [MiettinenAttributableFraction](../LeanMathProofs/Batch20/MiettinenAttributableFraction.lean) | Batch20 | 专门公理体系专题 | 0 | [Source](https://jhanley.biostat.mcgill.ca/c609/material/Miettinen1974.pdf) | ✓ |
+| [PassingBablokPositiveSlopes](../LeanMathProofs/Batch20/PassingBablokPositiveSlopes.lean) | Batch20 | 专门公理体系专题 | 0 | [Source](https://doi.org/10.1515/cclm.1983.21.11.709) | ✓ |
+| [BlandAltmanAgreement](../LeanMathProofs/Batch21/BlandAltmanAgreement.lean) | Batch21 | 专门公理体系专题 | Both limits lie in ±t iff | [Source](https://doi.org/10.1177/096228029900800204) | ✓ |
+| [CronbachTwoItemAlpha](../LeanMathProofs/Batch21/CronbachTwoItemAlpha.lean) | Batch21 | 专门公理体系专题 | Equivalent expression 4c/(v1+v2+2c), alpha≤1, negative iff covariance negative, valid covariance model alpha=−2. Not claim alpha always estimates actual reliability. | [Source](https://cda.psych.uiuc.edu/psychometrika_highly_cited_articles/cronbach_1951.pdf#page=3) | ✓ |
+| [DINACognitiveDiagnosis](../LeanMathProofs/Batch21/DINACognitiveDiagnosis.lean) | Batch21 | 专门公理体系专题 | Mastery inclusion monotonicity, strict improvement iff moving from missing a required skill to satisfying all. Model with two required skills demonstrates either alone is insuffici… | [Source](https://doi.org/10.1002/ets2.12043) | ✓ |
+| [DingVanderWeeleBoundingFactor](../LeanMathProofs/Batch21/DingVanderWeeleBoundingFactor.lean) | Batch21 | 专门公理体系专题 | Factor between 1 and each parameter, strictly improves minimum if both >1; exact model x=2,y=3 factor 3/2. Algebraic properties only; not source's full confounding identification t… | [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC4820664/) | ✓ |
+| [DorfmanPoolTesting](../LeanMathProofs/Batch21/DorfmanPoolTesting.lean) | Batch21 | 专门公理体系专题 | Pair saves precisely iff (1−p)^2>1/2; triple uses fewer expected tests per person than pair iff p(1−p)^2<1/6. Exact p=1/10 witness. Not medical protocol recommendations. | [Source](https://jhanley.biostat.mcgill.ca/bios601/Likelihood/Dorfman1943PooledTests.pdf#page=3) | ✓ |
+| [HoskingBinaryLMoments](../LeanMathProofs/Batch21/HoskingBinaryLMoments.lean) | Batch21 | 专门公理体系专题 | Explicit L2=p(1−p), L3=p(1−p)(1−2p), skew ratio 1−2p strictly in (−1,1), model p=1/4. | [Source](https://doi.org/10.1111/j.2517-6161.1990.tb01775.x) | ✓ |
+| [KrippendorffBinaryNominalAlpha](../LeanMathProofs/Batch21/KrippendorffBinaryNominalAlpha.lean) | Batch21 | 专门公理体系专题 | Exact without-replacement disagreement, finite-population correction vs with-replacement Scott pi, sharp −1+2/n≤α≤1 and source worked example 2/21. | [Source](https://www.asc.upenn.edu/sites/default/files/2021-03/Computing%20Krippendorff%27s%20Alpha-Reliability.pdf) | ✓ |
+| [LeinsterCobboldDiversity](../LeanMathProofs/Batch21/LeinsterCobboldDiversity.lean) | Batch21 | 专门公理体系专题 | Strictly positive concentration; balanced proportions maximize diversity and uniquely do so if cross similarity <1; strict example. Not prior effective number with no similarity ma… | [Source](https://www.pure.ed.ac.uk/ws/files/16566744/Measuring_diversity_the_importance_of_species_similarity.pdf#page=5) | ✓ |
+| [MantelHaenszelPooling](../LeanMathProofs/Batch21/MantelHaenszelPooling.lean) | Batch21 | 专门公理体系专题 | Common stratum odds ratio exactly recovered; pooled estimator lies between stratum ratios; unequal model gives strict inequalities. Earlier Edwards odds association is a single-tab… | [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC3596394/pdf/#page=2) | ✓ |
+| [MoranPathAutocorrelation](../LeanMathProofs/Batch21/MoranPathAutocorrelation.lean) | Batch21 | 专门公理体系专题 | I=−(3/2)b²/(a²+b²+c²), sharp range ⟦−1,0⟧, witnesses ⟦−1,2,−1⟧ and ⟦−1,0,1⟧. Not a distributional significance test. | [Source](https://doi.org/10.1093/biomet/37.1-2.17) | ✓ |
+| [RousseeuwSilhouetteWidth](../LeanMathProofs/Batch21/RousseeuwSilhouetteWidth.lean) | Batch21 | 专门公理体系专题 | Width in ⟦−1,1⟧, positive iff a<b, swapped aggregates negate width, concrete positive example. Does not prove clustering algorithm or previous axiomatic CQM. | [Source](https://wis.kuleuven.be/statdatascience/robust/papers/publications-1987/rousseeuw-silhouettes-jcam-sciencedirectopenarchiv.pdf/%40%40download/file/Rousseeuw_Silhouettes_JCAM_ScienceDirectOpenArchive_1987.pdf#page=4) | ✓ |
 
