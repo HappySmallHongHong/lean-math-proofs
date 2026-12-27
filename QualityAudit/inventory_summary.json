@@ -1,0 +1,34 @@
+{
+  "archive_sha256": "afbcba75ba70242477a35d4acc85b64052e4de53a19d408e1591363daa7393a8",
+  "main": 1402,
+  "errata": 60,
+  "main_catalog_hash_matches": 1402,
+  "signals_main": {
+    "direct_false_hypothesis": 0,
+    "false_conclusion": 9,
+    "division_signal": 415,
+    "sqrt_log_rpow_signal": 130,
+    "arrow_hypothesis_signal": 342,
+    "geometry_signal": 35,
+    "placeholder_tokens": 0,
+    "witness_model_names": 574
+  },
+  "namespace_missing": [],
+  "namespace_reused": {
+    "MengerStudy": [
+      "LeanMathProofs/Batch02/MengerRankTwo.lean",
+      "LeanMathProofs/Batch05/MengerMinMetric.lean"
+    ]
+  },
+  "false_conclusion_paths": [
+    "LeanMathProofs/Batch04/Euclid2015Q8a.lean",
+    "LeanMathProofs/Batch06/CruxMA288.lean",
+    "LeanMathProofs/Batch08/CruxMA217.lean",
+    "LeanMathProofs/Batch09/CausalSite.lean",
+    "LeanMathProofs/Batch09/CruxMA159.lean",
+    "LeanMathProofs/Batch10/SymbolicUltrametric.lean",
+    "LeanMathProofs/Batch12/CourcelleQuasiTree.lean",
+    "LeanMathProofs/Batch17/Hypatia2014Q4b.lean",
+    "LeanMathProofs/Batch23/Hamilton2022Q4.lean"
+  ]
+}

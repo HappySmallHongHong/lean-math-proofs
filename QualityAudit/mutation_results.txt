@@ -1,0 +1,9 @@
+PASS rectangular four-point witness and 3→4 mutation
+PASS symbolic ultrametric model and induced-P4 mutation
+PASS Crux grid 99 and conflicting boundary mutation
+PASS Lewontin grid 19 valid tables; denominator mutation −3
+PASS Hypatia equal slices, collapsed endpoint distinct
+PASS unique regular lift, singular mutation 5 lifts
+PASS integer generating-function orbit and omitted-congruence mutation
+PASS COMC constant-zero functions satisfy +2→0 mutant, not original; no-model proof is separate natural argument
+ALL 8 INDEPENDENT FINITE/EXACT CHECK GROUPS PASS; no Lean compile claimed.
