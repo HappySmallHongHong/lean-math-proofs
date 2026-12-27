@@ -1,0 +1,392 @@
+Batch21 root independent strict checks, pinned Lean 4.19 & Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b. 60 main modules, 147 audited declarations (9 no axioms), all EXIT=0. Integrated lake build 4104 jobs, final EXIT=0.
+
+=== AlkireFosterAdjustedHeadcount.lean
+80b2a0d28908c1d0a91c7f11fea9e7c2c8d4e14c431b55c9395b2de1720bf030  LeanMathProofs/Batch21/AlkireFosterAdjustedHeadcount.lean
+'AlkireFosterAdjustedHeadcount.censored_mono' depends on axioms: [propext, Quot.sound]
+'AlkireFosterAdjustedHeadcount.deprivation_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlkireFosterAdjustedHeadcount.model_joint_deprivation' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== AperyPseudoFrobenius.lean
+46b4c0a0e6e5f233a40693337183c73628c2ab4cb1b10370087eb0d3a2ecd4db  LeanMathProofs/Batch21/AperyPseudoFrobenius.lean
+'AperyPseudoFrobenius.correspondence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AperyPseudoFrobenius.translated_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== ArithmeticProgressionRValue.lean
+bf99173aa7739cde4daad923fdc72ef09d0a5a5636681dc9ea6053347eca34e5  LeanMathProofs/Batch21/ArithmeticProgressionRValue.lean
+'ArithmeticProgressionRValue.sum_index' depends on axioms: [propext, Quot.sound]
+'ArithmeticProgressionRValue.zero_of_not_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticProgressionRValue.pairSet_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticProgressionRValue.triangle_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticProgressionRValue.mul_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticProgressionRValue.exact_r_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticProgressionRValue.r_value_of_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticProgressionRValue.r_value_not_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== BlandAltmanAgreement.lean
+e4f4c8c1a569a1b71b5c714537122ee757725bbda6f5ac19b824a4360b7e37fe  LeanMathProofs/Batch21/BlandAltmanAgreement.lean
+'BlandAltmanAgreement.tolerance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlandAltmanAgreement.reverse_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlandAltmanAgreement.model_not_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== COMC2003A6.lean
+34a18228c608f56360b107ffcf84d70fce30d9c1866b2bc9ebc064561064d9d3  LeanMathProofs/Batch21/COMC2003A6.lean
+'Batch21.COMC2003A6.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== COMC2003A8.lean
+eb7ff2ca396fdf36b69ade0d626fe3877389f24cddf73d3f4c72cadbf05e94a1  LeanMathProofs/Batch21/COMC2003A8.lean
+'Batch21.COMC2003A8.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch21.COMC2003A8.count' depends on axioms: [propext, Quot.sound]
+EXIT=0
+
+=== COMC2004A7.lean
+a3219a017ce7f22354311f8e42e2336fa46472c6e3afe94ffa0b725ba5a600c5  LeanMathProofs/Batch21/COMC2004A7.lean
+'Batch21.COMC2004A7.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== COMC2004B2c.lean
+0889552fc0e811e2ebc2cb10256925ceb1cf22f32cd168e610f859d6052f4e3c  LeanMathProofs/Batch21/COMC2004B2c.lean
+'Batch21.COMC2004B2c.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch21.COMC2004B2c.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== COMC2004B4a.lean
+3b106c1ba69ebfe0d9efd8c59b6bba60b2ed2ed45ff7500297c3e6c50e55fbc1  LeanMathProofs/Batch21/COMC2004B4a.lean
+'Batch21.COMC2004B4a.atMostEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch21.COMC2004B4a.unique' depends on axioms: [propext, Quot.sound]
+'Batch21.COMC2004B4a.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== COMC2005A8.lean
+701b726c9800bd512ba2efd4d7585e51e2d9ea35288bd7149c5c18f8c1192522  LeanMathProofs/Batch21/COMC2005A8.lean
+'Batch21.COMC2005A8.twiceSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch21.COMC2005A8.noEleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch21.COMC2005A8.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch21.COMC2005A8.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== COMC2005B3bc.lean
+4899a9126ce9c2efc8691a5cf16c6e2da963a24bd7fd1966df840018f354b156  LeanMathProofs/Batch21/COMC2005B3bc.lean
+'Batch21.COMC2005B3bc.squareRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch21.COMC2005B3bc.primeMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch21.COMC2005B3bc.oddClassify' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== COMC2008A5.lean
+3373cdefd8a67d6e5e891b19f63b170db1102c4655c71b24cbc31d1c176f769a  LeanMathProofs/Batch21/COMC2008A5.lean
+'Batch21.COMC2008A5.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== COMC2009A4.lean
+ad5757342307edb184cb6f7e90fd70ffd940cea9f1d33f229f6ed55823771f03  LeanMathProofs/Batch21/COMC2009A4.lean
+'Batch21.COMC2009A4.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch21.COMC2009A4.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== COMC2009B3c.lean
+6a006ff9bd44b137155f3deaec77657fdcf2ca84778ed38068c786a8b3eeb325  LeanMathProofs/Batch21/COMC2009B3c.lean
+'Batch21.COMC2009B3c.no_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== ChesneauPecaricLogConvexTransform.lean
+3f07d7a849aa501a7b8a81d7b0ac6b82802ef0190dc00b3acd11d7b96e4073a7  LeanMathProofs/Batch21/ChesneauPecaricLogConvexTransform.lean
+'ChesneauPecaricLogConvexTransform.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== ChesneauPecaricSubmultiplicativeTransform.lean
+c10735c55d5a5f7fefe404d1cea7d29c9e9a180200343bde84e7de1c55e1802f  LeanMathProofs/Batch21/ChesneauPecaricSubmultiplicativeTransform.lean
+'ChesneauPecaricSubmultiplicativeTransform.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== ChesneauPecaricVanishingTransform.lean
+84a6c8463e5b5afa46a5e800f81078f86611357f957c4a908ec6782dbecc705c  LeanMathProofs/Batch21/ChesneauPecaricVanishingTransform.lean
+'ChesneauPecaricVanishingTransform.antitone_convex_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChesneauPecaricVanishingTransform.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== CronbachTwoItemAlpha.lean
+5d462acbefb727de45e15b0b20a4675f45a0e981b4117a43b8233ab03084aad7  LeanMathProofs/Batch21/CronbachTwoItemAlpha.lean
+'CronbachTwoItemAlpha.alpha_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CronbachTwoItemAlpha.upper_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CronbachTwoItemAlpha.negative_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CronbachTwoItemAlpha.model_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== DINACognitiveDiagnosis.lean
+af86b69b997203e0569f22b5e52a18d966364f7d1cce14878e3470bf13d7b5de  LeanMathProofs/Batch21/DINACognitiveDiagnosis.lean
+'DINACognitiveDiagnosis.monotone_mastery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DINACognitiveDiagnosis.strict_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DINACognitiveDiagnosis.model_conjunctive' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== DingVanderWeeleBoundingFactor.lean
+cbd9a79f97634343b0f9a90a6d70f4e5b39cbfe50cb115135f7857c16773bcf0  LeanMathProofs/Batch21/DingVanderWeeleBoundingFactor.lean
+'DingVanderWeeleBoundingFactor.factor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DingVanderWeeleBoundingFactor.improves_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DingVanderWeeleBoundingFactor.model_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== DorfmanPoolTesting.lean
+4af0bd4a2a6ee4cc2f2aa7d93da97bb5524aafdd468b24d54155abd9cf805048  LeanMathProofs/Batch21/DorfmanPoolTesting.lean
+'DorfmanPoolTesting.pair_saves_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DorfmanPoolTesting.triple_vs_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DorfmanPoolTesting.model_saves' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== ElectreVetoOutranking.lean
+547490d61ce1126287a05f5cad3cac1d35672d28ba428ffdb23607221011fb32  LeanMathProofs/Batch21/ElectreVetoOutranking.lean
+'ElectreVetoOutranking.pareto' depends on axioms: [propext]
+'ElectreVetoOutranking.nontransitive_cycle' depends on axioms: [propext]
+'ElectreVetoOutranking.veto_changes_result' depends on axioms: [propext]
+EXIT=0
+
+=== FehrSchmidtInequityAversion.lean
+926844771ac13410734b6b0457b927444121866801ad39afaa081fb4c124c3e2  LeanMathProofs/Batch21/FehrSchmidtInequityAversion.lean
+'FehrSchmidtInequityAversion.accept_low_offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FehrSchmidtInequityAversion.proposer_fairness_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FehrSchmidtInequityAversion.model_rejects_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Fryer2006Q4c.lean
+02e207f304adb4451e04ec94720261b6f6d9bc1afa6389839f082f30451c122b  LeanMathProofs/Batch21/Fryer2006Q4c.lean
+'Fryer2006Q4c.solution' depends on axioms: [propext]
+EXIT=0
+
+=== Fryer2009Q4c.lean
+c1aa9d50a0d907fdd8e0d8403034fbc285aee62eb4c00f9f115a625c5c5c0c49  LeanMathProofs/Batch21/Fryer2009Q4c.lean
+'Fryer2009Q4c.digit_count' depends on axioms: [propext]
+'Fryer2009Q4c.middle' depends on axioms: [propext]
+EXIT=0
+
+=== Galois2006Q4c.lean
+139139bea5b2379b0309a819ce30923ef8bf02fa3d865d05681f3883de93e1cc  LeanMathProofs/Batch21/Galois2006Q4c.lean
+'Galois2006Q4c.range_exact' depends on axioms: [propext, Quot.sound]
+'Galois2006Q4c.attain' does not depend on any axioms
+EXIT=0
+
+=== Galois2007Q4c.lean
+c3b29e94e64ea9e77c318695a3a670d145126cbc229378ca746af4911988193e  LeanMathProofs/Batch21/Galois2007Q4c.lean
+'Galois2007Q4c.exact_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Galois2007Q4c.solution' does not depend on any axioms
+'Galois2007Q4c.no_duplicates' does not depend on any axioms
+EXIT=0
+
+=== Galois2008Q3c.lean
+ef2ff677a0f2173a82fa7bbd2e56f18fabd1658cd3bd9b256aeae50552f36f17  LeanMathProofs/Batch21/Galois2008Q3c.lean
+'Galois2008Q3c.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Galois2008Q4b.lean
+834cd1b722b579147026b84cc65cc883f18a252c3ea2ad86b041c0a2b52d1227  LeanMathProofs/Batch21/Galois2008Q4b.lean
+'Galois2008Q4b.chosen_removed' depends on axioms: [propext, Quot.sound]
+'Galois2008Q4b.after_length_lt' depends on axioms: [propext, Quot.sound]
+'Galois2008Q4b.solution' does not depend on any axioms
+'Galois2008Q4b.witness' does not depend on any axioms
+EXIT=0
+
+=== Galois2009Q2c.lean
+4e3666616211fb6b4aa4d4361f5dbebf375701f299a4112020ec0d2d364999a0  LeanMathProofs/Batch21/Galois2009Q2c.lean
+'Galois2009Q2c.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== GaoHouRadiusParameterExtrema.lean
+8deb341762771145c23ceee560a7bf9e6fbd0814a2b4d13b464fb780d34c91f6  LeanMathProofs/Batch21/GaoHouRadiusParameterExtrema.lean
+'GaoHouRadiusParameterExtrema.extrema' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== GaoHouWeightedRadiusNorm.lean
+ba2a841497890d3c112014a97494fb38da6db2f9d6043ebb8f6b653b7550a574  LeanMathProofs/Batch21/GaoHouWeightedRadiusNorm.lean
+'GaoHouWeightedRadiusNorm.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaoHouWeightedRadiusNorm.subadd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaoHouWeightedRadiusNorm.homog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaoHouWeightedRadiusNorm.norm_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== GapsetCanonicalPartition.lean
+79f869d33505b14a26af1a7d87c431fa09d7630e404b9f0e6b1fe7a5105576fe  LeanMathProofs/Batch21/GapsetCanonicalPartition.lean
+'GapsetCanonicalPartition.multiple_not_gap' depends on axioms: [propext, Quot.sound]
+'GapsetCanonicalPartition.shifted_layer' depends on axioms: [propext, Quot.sound]
+'GapsetCanonicalPartition.canonical_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== GeneralizedCommutingIdempotents.lean
+8df3f5c1157656916121fa1ae46ac43314497e61374295fa2224c726abe1c66d  LeanMathProofs/Batch21/GeneralizedCommutingIdempotents.lean
+'GeneralizedCommutingIdempotents.idem_power' depends on axioms: [propext]
+'GeneralizedCommutingIdempotents.equivalence' depends on axioms: [propext]
+EXIT=0
+
+=== HoskingBinaryLMoments.lean
+fe2f7212fff43ecc26789dc7a4922e28a140e72afc8506070e64fe1a4a8df7db  LeanMathProofs/Batch21/HoskingBinaryLMoments.lean
+'HoskingBinaryLMoments.moment_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HoskingBinaryLMoments.skew_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HoskingBinaryLMoments.strict_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HoskingBinaryLMoments.model_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Hypatia2006Q2c.lean
+884910422116f1a56be48ad546e4c881dc99ca701c67d4c1bc434b2ccc2ccd27  LeanMathProofs/Batch21/Hypatia2006Q2c.lean
+'Hypatia2006Q2c.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Hypatia2007Q4c.lean
+5b1297dc4f30f7eff914349a1a387335f29bed8a407c462e0549f3ddf1fbc1bb  LeanMathProofs/Batch21/Hypatia2007Q4c.lean
+'Hypatia2007Q4c.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hypatia2007Q4c.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Hypatia2009Q4b.lean
+a1418a9332482d25dd745e30492d16ef8561a59411dab0cc4695ec206495f063  LeanMathProofs/Batch21/Hypatia2009Q4b.lean
+'Hypatia2009Q4b.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== JiangBenczeMedianBisectorBounds.lean
+db340b78225af74b43e58c6d0afd3e9537a34e3ab8da751d6ce70e84b3eceee8  LeanMathProofs/Batch21/JiangBenczeMedianBisectorBounds.lean
+'JiangBenczeMedianBisectorBounds.theorem31' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== JohnstonPowerIndex.lean
+073fd1a497265dbecf8a8220a19f3016877e628e4b276c9ea57be6d097b30bf7  LeanMathProofs/Batch21/JohnstonPowerIndex.lean
+'JohnstonPowerIndex.share_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnstonPowerIndex.efficiency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnstonPowerIndex.model_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== KrippendorffBinaryNominalAlpha.lean
+27eff026b92846b3aa6913552b6cddcaacaf0dda70b1d2be5f4e08f4900779c9  LeanMathProofs/Batch21/KrippendorffBinaryNominalAlpha.lean
+'KrippendorffBinaryNominalAlpha.source_example_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrippendorffBinaryNominalAlpha.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrippendorffBinaryNominalAlpha.finite_population_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrippendorffBinaryNominalAlpha.alpha_upper_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrippendorffBinaryNominalAlpha.alpha_lower_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrippendorffBinaryNominalAlpha.sharp_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== LeinsterCobboldDiversity.lean
+5feed0d3b85cdf69062616f9137ca417560bf898c8ad9f117c95ff5433e35170  LeanMathProofs/Batch21/LeinsterCobboldDiversity.lean
+'LeinsterCobboldDiversity.concentration_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeinsterCobboldDiversity.balanced_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeinsterCobboldDiversity.balanced_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeinsterCobboldDiversity.model_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== Liu2014SixPolynomialSigns.lean
+314dc879fbe4a23bdc145f8c49f0e77ad72cbad1c51030a1b20f2092898f1b05  LeanMathProofs/Batch21/Liu2014SixPolynomialSigns.lean
+'Liu2014SixPolynomialSigns.M1_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Liu2014SixPolynomialSigns.M2_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Liu2014SixPolynomialSigns.M3_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Liu2014SixPolynomialSigns.M4_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Liu2014SixPolynomialSigns.M5_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Liu2014SixPolynomialSigns.M6_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Liu2014SixPolynomialSigns.lemma_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== MalmquistProductivityDecomposition.lean
+7ac94d0cf85d4ae563ec153f059e3fae121d4f638fe815bbb1707f8627432237  LeanMathProofs/Batch21/MalmquistProductivityDecomposition.lean
+'MalmquistProductivityDecomposition.decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MalmquistProductivityDecomposition.model_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== MantelHaenszelPooling.lean
+e491cb20aee90b56270ecf0929e1d107347781b4f39e6dbc489915b0caa36c0c  LeanMathProofs/Batch21/MantelHaenszelPooling.lean
+'MantelHaenszelPooling.den_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MantelHaenszelPooling.common_recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MantelHaenszelPooling.between_strata' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MantelHaenszelPooling.model_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== MoranPathAutocorrelation.lean
+25972f207ed816bf7a0faf72f6aba6eb5c509138746ea034659fb4cb6b71266c  LeanMathProofs/Batch21/MoranPathAutocorrelation.lean
+'MoranPathAutocorrelation.path_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoranPathAutocorrelation.path_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoranPathAutocorrelation.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== NilpotentFineProduct.lean
+0937807348157f658d5702d58262bd49ca99fd02698851e02115c1ea22bb92af  LeanMathProofs/Batch21/NilpotentFineProduct.lean
+'NilpotentFineProduct.product_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== OgryczakMeanSemideviation.lean
+b3f9110ca74ce6a5f0f194b99642789d6e137130f11c09400e8c31778adf4c7b  LeanMathProofs/Batch21/OgryczakMeanSemideviation.lean
+'OgryczakMeanSemideviation.semidev_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OgryczakMeanSemideviation.monotone_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OgryczakMeanSemideviation.model_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== OneNonzeroNilpotentIdeal.lean
+29a309e822bc02712403c6f0a69695ba4a0e1d6ebecbd730cb70f9f2a5868bb0  LeanMathProofs/Batch21/OneNonzeroNilpotentIdeal.lean
+'OneNonzeroNilpotentIdeal.structure_of_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== OrderedLeftGroupRegular.lean
+c4e9e640b2912bcb7de1137568a5d09456f733133c4854389172fe5947c5e8b8  LeanMathProofs/Batch21/OrderedLeftGroupRegular.lean
+'OrderedLeftGroupRegular.equivalence' does not depend on any axioms
+EXIT=0
+
+=== RousseeuwSilhouetteWidth.lean
+65d597c0758e592f59352fdccab9244970a776ec3d8955910e9e0916fee36a46  LeanMathProofs/Batch21/RousseeuwSilhouetteWidth.lean
+'RousseeuwSilhouetteWidth.width_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RousseeuwSilhouetteWidth.sign_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RousseeuwSilhouetteWidth.swap_reverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RousseeuwSilhouetteWidth.model_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== SelfConfirmingSequentialGame.lean
+d504ec6d575881899a8c3dec10a6f363b28539a2d30244ce4c4f1fa6237186d4  LeanMathProofs/Batch21/SelfConfirmingSequentialGame.lean
+'SelfConfirmingSequentialGame.nash_selfConfirming' does not depend on any axioms
+'SelfConfirmingSequentialGame.onPath_nash' does not depend on any axioms
+'SelfConfirmingSequentialGame.offPath_countermodel' does not depend on any axioms
+EXIT=0
+
+=== SharmaKurtosisVarianceBound.lean
+0166ea1a22e990ff242faab6b7e4f18f8f3972f124314a97e4e299dcb935d858  LeanMathProofs/Batch21/SharmaKurtosisVarianceBound.lean
+'SharmaKurtosisVarianceBound.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== SharmaSubsetVarianceBound.lean
+c3b150da828fc8c30f5d3a17142b5b62e6fd490329b3142db12c5471b19f8c02  LeanMathProofs/Batch21/SharmaSubsetVarianceBound.lean
+'SharmaSubsetVarianceBound.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== ShiWuOrderedMedianProduct.lean
+71971b94244d81442f9d94ca7ae858300196507fab11fc982c68755cfdcf1034  LeanMathProofs/Batch21/ShiWuOrderedMedianProduct.lean
+'ShiWuOrderedMedianProduct.lemma21' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== TriangleFreeComplementDominating.lean
+f2d3f19c0b7c36278e134b697a4441f514ffc0dd1ff8cd1f19ed87011bc1fad0  LeanMathProofs/Batch21/TriangleFreeComplementDominating.lean
+'TriangleFreeComplementDominating.blocked_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== UniUnitSemiprimeReduced.lean
+ea1e2bbb6acfaf6d91bf9962592ff499a2f6a2e782cb1de9877de8f90a4e6722  LeanMathProofs/Batch21/UniUnitSemiprimeReduced.lean
+'UniUnitSemiprimeReduced.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== UnitStableRangeOneTwoGood.lean
+fd1b4959993ecad8157c22f0b85f70aaf254bd110fd7697f39e8e5871530865b  LeanMathProofs/Batch21/UnitStableRangeOneTwoGood.lean
+'UnitStableRangeOneTwoGood.identity_iff' depends on axioms: [propext]
+'UnitStableRangeOneTwoGood.all_units_iff' depends on axioms: [propext]
+EXIT=0
+
+=== VariablePrecisionRoughSets.lean
+ab902d94583cc7cfeb11a9345610ed065dcd4bfe7fe13a07cbccb6faf2395b4b  LeanMathProofs/Batch21/VariablePrecisionRoughSets.lean
+'VariablePrecisionRoughSets.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VariablePrecisionRoughSets.precision_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VariablePrecisionRoughSets.lower_not_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== WeightedSurplusDivision.lean
+2741817108ae7f4e85cbcf85cc2851f5845e21e45794a63c6d962527fcd0b25a  LeanMathProofs/Batch21/WeightedSurplusDivision.lean
+'WeightedSurplusDivision.fair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedSurplusDivision.unique_fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedSurplusDivision.model_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+
+## Integrated verification (actual)
+Cold recovery rebuilt the pinned dependency cache. Initial parallel build terminated one historical module Fryer2024Q4c with process code 137; all other required modules built. Rebuilt that exact unchanged historical source in isolation with two available CPUs (target build 700/700, EXIT=0). Re-ran the whole project at two CPUs: 4104 jobs, aggregate LeanMathProofs built, Build completed successfully, EXIT=0. Source hashes were unchanged; no proof shortcuts or source mutation. All 1222 main module entries and 56 independent correction sources retained.

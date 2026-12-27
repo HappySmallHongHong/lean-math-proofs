@@ -1,0 +1,39 @@
+# Nonselected candidate notes
+
+No definite precise Lean prior identified for the ten selected candidates in the bounded screen. Unselected reserves, not counted or asserted new: 2003FryerQ2b classical take-away strategy; 2003HypatiaQ2b ordinary Nim (generic Nim theorem likely covers, conservatively not selected); 2003GaloisQ3b switch coin puzzle; 2004FryerQ2c bounded prize allocations; 2004GaloisQ4c grid squares (well-known counting formula may be formally covered); 2005GaloisQ3c pipe packing; 2005HypatiaQ4c expected local peaks (generic permutation expectation may directly cover); 2005FryerQ4c harmonic subsegment super-sum. 
+
+
+---
+
+# Bounded prior formalization audit (2026-12-27)
+
+Current exact published baseline1102 source modules. Selected official CEMC FGH2003–05 source IDs are unused in baseline and historical manifests. Full local screen covered canonical Workbook/Plus140214 records including informal/formal/proof fields, unfinished declarations, miniF2F492, ProofNet131 Lean and99884 JSONL, Compfiles683, Mathlib6305, and all1102 baseline modules. Source and math-fingerprint script/output in screen.py/screen.log. All exact source-specific queries returned zero. Broad conjunctive monochromatic/mod/3 pattern for Hypatia2004Q4c produced five Compfiles and one Mathlib hit, reviewed and unrelated: Imo1979P2 coloured polygon/triangles, Usa1976P1 monochromatic rectangles, Usa2007P3 coloured subsets, Imo1992P3 monochromatic triangle, Usa1981P2 graph links, and Mathlib HalesJewett coloured lines. No direct coverage of the repeated colour-ball count transition or impossible final state.
+
+Public indexed targeted searches used exact contest year and individual math fingerprints: power-sum seven powers of10 and 71111104; CBF/ABF external triangles and line coordinates 6,-1/12,2; equal sphere/cone slices; 20/20 visible polygon; QOM/QML/QLK/QKO equal areas; green/yellow/red balls to third colour; ten interval super-sum 1..10; toothpick no-repeat game; AP=BQ=CR and PBQ/PQR; equal-volume cylinder/sphere, equal-area cone/cylinder integer heights. Queries combined Lean/formalization and restricted public sources GitHub, Pith, ATLAS, LeftToSolve, the-omega-institute/Trough, Github.io and HuggingFace. Additional targeted chameleon/third-colour puzzle aliases returned ordinary mathematical discussions (NRICH and puzzle explanations) but no exact Lean declaration. Additional geometry terms returned generic ordinary mensuration or unrelated geometry notes; no precise public Lean match.
+
+Underlying generic facts (Pythagorean identity, arithmetic sums, parity, Euclidean area, integer-prime divisibility) are standard and not claimed new. Screening is bounded to specified publicly accessible corpora/indices, not a guarantee of worldwide novelty. A precise stronger or unfinished prior Lean statement would exclude the item if discovered.
+
+Canonical Workbook/Plus file SHA-256 verified: 577430f83caf094f1d9b99c9a3d18d92130fa21e74939d1b528b39c1927a7b0c.
+
+
+---
+
+# Batch20 geometry/combinatorics – ten official CEMC subparts
+
+All links are the organizer's released contest PDFs. Mathematical statements independently express the original problem constraints; no synthetic-geometry-library formalization is claimed where explicit Cartesian/area models are used. Domain positivity and non-degenerate cross-sections are respected.
+
+| Module | Original public source | Modeled claim and result |
+|---|---|---|
+| Fryer2003Q4b | [2003 Fryer Q4(b)](https://cemc.uwaterloo.ca/sites/default/files/documents/2003/2003FryerContest.pdf) | Powerset of indices0..6; every subtotal is sum of powers10^i. Exact set image erases empty total0, counts each distinct positive subtotal once. Card127 and power-sum71111104, ordinary kernel decision. |
+| Galois2003Q4b | [2003 Galois Q4(b)](https://cemc.uwaterloo.ca/sites/default/files/documents/2003/2003GaloisContest.pdf) | Square A=(1,4), B=(5,4), C=(5,8), D=(1,8), F=(x,y) on line through M=(6,-1), N=(12,2). Exterior triangles CBF and ABF have x≥5,y≤4; sum area2(x−5)+2(4−y)=16, line y=x/2−4. Exact iff F=(10,1). |
+| Hypatia2003Q3 | [2003 Hypatia Q3](https://cemc.uwaterloo.ca/sites/default/files/documents/2003/2003HypatiaContest.pdf) | Sphere diameter10 centered at height5; cone height10 base radius5 at floor. Non-degenerate horizontal circle slice at 0<h<10 has sphere squared-radius25−(h−5)² and cone squared-radius((10−h)/2)². Equal areas on closed physical height interval [0,10] iff h=2 or h=10, following official solution (height10 has collapsed slices). The additional non-degenerate theorem on 0<h<10 gives h=2 only. [Official solution Q3](https://cemc.uwaterloo.ca/sites/default/files/documents/2003/2003HypatiaSolution.pdf). |
+| Hypatia2003Q4c | [2003 Hypatia Q4(c)](https://cemc.uwaterloo.ca/sites/default/files/documents/2003/2003HypatiaContest.pdf) | Visible area of exterior point equals sum of area over each visible-facing side with base4 and perpendicular exterior distance; explicit coordinate piecewise expression. Proved level20 equivalent to eight exact side-segment equations (including endpoints), giving vertices (−9,4),(−9,8),(1,18),(5,18),(15,8),(15,4),(5,−6),(1,−6). Sum exact Euclidean edge lengths yields perimeter16+40√2. |
+| Hypatia2004Q3b | [2004 Hypatia Q3(b)](https://cemc.uwaterloo.ca/sites/default/files/documents/2004/2004HypatiaContest.pdf) | O=(0,0), M=(6,0), L=(10,t), K=(0,t), t>0. Interior Q=(c,d) has oriented positive twice-areas 6d,4d+6t−tc,10(t−d),tc. Prove no equal four-way split for t>0; statement stronger in that equations alone give contradiction. |
+| Hypatia2004Q4c | [2004 Hypatia Q4(c)](https://cemc.uwaterloo.ca/sites/default/files/documents/2004/2004HypatiaContest.pdf) | Counts of three colours initially3,4,5: move adds2 to selected third colour, subtracts1 from both other colours. Total12 and difference of first two counts modulo3 invariant under every sequence; every legal selection is included in model (proof stronger by allowing unconstrained donor counts), hence monochromatic impossible. |
+| Fryer2005Q4b | [2005 Fryer Q4(b)](https://cemc.uwaterloo.ca/sites/default/files/documents/2005/2005FryerContest.pdf) | Four consecutive basic integral distances a,b,c,d between five ordered points; exact ten interval-length list. Its sum4a+6b+6c+4d is even, contradicting a permutation of lengths1..10 whose sum55. Integer basic lengths follow because they are among the hypothesized 10 integral interval lengths. |
+| Hypatia2005Q2c | [2005 Hypatia Q2(c)](https://cemc.uwaterloo.ca/sites/default/files/documents/2005/2005HypatiaContest.pdf) | No-repeat toothpick moves: remove1..5 only if enough remaining and size not already used. Exact recursive normal-play winner predicate and finite depth9 adequate since every move removes≥1. Opening2 leaves losing state for opponent, and explicit response to opponent 1,3,4,5 is correspondingly4,4,3,1; resulting state has no legal moves, formally verified, hence is losing. |
+| Hypatia2005Q3b | [2005 Hypatia Q3(b)](https://cemc.uwaterloo.ca/sites/default/files/documents/2005/2005HypatiaContest.pdf) | Equilateral A=(0,0),B=(2,2√3),C=(4,0), side length4. P,Q,R one quarter along AB,BC,CA respectively. Exact determinant absolute areas PBQ=3√3/4 and PQR=7√3/4. |
+| Galois2005Q4b | [2005 Galois Q4(b)](https://cemc.uwaterloo.ca/sites/default/files/documents/2005/2005GaloisContest.pdf) | Positive common radius r, cylinder height H, cone height h and slant s. Exact cylinder/sphere equal volume and cone/cylinder equal total area, with s²=h²+r². Derive h/H=√7 and no simultaneous positive integral heights, via elementary infinite descent prime7 dividing each height. Positive integer lengths are naturally ℕ in the final impossibility theorem; no irrationality import/trust needed. |
+
+Each proof is mathematical rather than empirical. All finite calculations use ordinary proof-producing kernel decision, not native_decide.
+

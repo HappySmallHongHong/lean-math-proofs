@@ -73,6 +73,13 @@ During formalization we sometimes encounter a precisely stated mathematical erro
 | [Bin-Saad–Aown, Eq.10 and Theorem3 Eq.26](BinSaad-Aown-Hypergeometric-Truncation.md) | Truncation mismatch / 截断误差 | Finite sum correction and concrete ordinary hypergeometric counterexample |
 | [Badawi (2016), Theorem 2.6](Badawi-2016-Theorem26.md) | Reverse direction lacks non-semiprime witness / 反向条件缺失 | Proper zero ideal of ℚ counterexample, corrected equivalence; linked to existing main proof |
 
+| [Khashan–Handam (2018), Proposition 3](KhashanHandam-2018-Proposition3.md) | Converse wrongly extends from nonunits to all elements / 反向条件范围错误 | Concrete Z/3 model, corrected right-ideal nonunit statement and valid forward direction |
+| [Guerrini–Madhusudanan–Kumar (2026), Theorem 5.3](Guerrini-2026-Theorem53.md) | Affine objective incorrectly assigned an interior minimizer / 仿射目标错误取内点 | Scalar counterexample and exact endpoint minimizer classification |
+| [Shevlyakov et al. (2008), p.2908](Shevlyakov-2008-Hampel-interval.md) | Repeated third branch interval / 第三段区间印刷错误 | Overlap and uncovered interval counterexamples; corrected unique graph, nonnegative residual, odd reflection |
+| [COMC 2004 B2(c), p13](COMC2004B2cCoefficient.md) | Intermediate coefficient typographical error | Correct quadratic identity and exact counterexample; source final answer unchanged |
+| [Călugăreanu (2018), p147](Calugareanu-2018-NilpotentCount.md) | Trivial extension nilpotent count p vs p² | Exact bijection, count and corrected k=1 examples; no wider classification claim |
+| [Gao–Hou (2025), Cor.2.16](GaoHou-Corollary216.md) | Non-strict radial monotonicity does not imply the pointwise converse | Exact zero-element counterexample and valid forward implication under convexity and symmetry |
+
 [Verification logs and SHA-256](VERIFICATION.txt). Several notes link already-counted modules (including Batch09 CausalSite and ReferentialSuccess). The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
 
 ```sh

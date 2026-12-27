@@ -23,3 +23,5 @@
 | Batch17 | 60 | 60 | [Index](../Batch17/README.md) | [Verification](../Batch17/VERIFICATION.txt) |
 | Batch18 | 60 | 60 | [Index](../Batch18/README.md) | [Verification](../Batch18/VERIFICATION.txt) |
 | Batch19 | 60 | 60 | [Index](../Batch19/README.md) | [Verification](../Batch19/VERIFICATION.txt) |
+| Batch20 | 60 | 60 | [Index](../Batch20/README.md) | [Verification](../Batch20/VERIFICATION.txt) |
+| Batch21 | 60 | 60 | [Index](../Batch21/README.md) | [Verification](../Batch21/VERIFICATION.txt) |

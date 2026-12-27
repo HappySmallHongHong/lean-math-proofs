@@ -1,10 +1,10 @@
 # 逻辑、信息与计算 / Logic, information & computation
 
-[← All topics](README.md) · 45 modules
+[← All topics](README.md) · 46 modules
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (45)
+## 专门公理体系专题 / Axiomatic framework studies (46)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -53,4 +53,5 @@
 | [EqualityAlgebra](../LeanMathProofs/Batch14/EqualityAlgebra.lean) | Batch14 | 专门公理体系专题 | Complete E1–E7: meet semilattice with top, symmetric/reflexive unity-valued equality operation, top identity, two between-point inequalities, compatibility inequalities for meet an… | [Source](https://doi.org/10.1007/s11225-012-9457-0) | ✓ |
 | [AIFSKnowledgeMeasure](../LeanMathProofs/Batch16/AIFSKnowledgeMeasure.lean) | Batch16 | 专门公理体系专题 | `canonicalFeatures`, `determinedByFeatures`, `canonicalScore` prove feature factorization and canonical representative for every such measure. `model` uses max membership/nonmember… | [Source](https://www.mdpi.com/1099-4300/20/12/981) | ✓ |
 | [FalmagneSurmiseSystem](../LeanMathProofs/Batch16/FalmagneSurmiseSystem.lean) | Batch16 | 专门公理体系专题 | `emptyState`, `unionState`, `univState`, `clauseState`, `recover` show induced knowledge space and recover every clause exactly as minimal state containing its question. Model with… | [Source](https://www.stat.cmu.edu/~brian/nynke/726-2021/project%20HCI%20Prereqs%20%28Elaine%2C%20Smeet%20%26%20Zhou%29/2021-02-23/Falmagne90.pdf#page=7) | ✓ |
+| [VariablePrecisionRoughSets](../LeanMathProofs/Batch21/VariablePrecisionRoughSets.lean) | Batch21 | 专门公理体系专题 | Lower⊆upper, increasing beta expands lower and contracts upper; lower need not lie in the original target (one three-object granule, two also in target). Unlike earlier exact cover… | [Source](https://doi.org/10.1016/0022-0000(93) | ✓ |
 
