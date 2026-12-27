@@ -1,10 +1,10 @@
 # 几何、度量与拓扑 / Geometry, metric spaces & topology
 
-[← All topics](README.md) · 206 modules
+[← All topics](README.md) · 217 modules
 
 <a id='competition-problem'></a>
 
-## 竞赛与公开题单 / Competition problems (131)
+## 竞赛与公开题单 / Competition problems (141)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -139,10 +139,20 @@
 | [Hypatia2006Q2c](../LeanMathProofs/Batch21/Hypatia2006Q2c.lean) | Batch21 | 竞赛与公开题单 | Three adjacent right triangles ABE,BCE,CDE, each with 60° at E and AE=24. The union is ABCD because 3×60°=180°, E on AD. The successive adjacent legs BE,CE,DE are half of preceding… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2006/2006HypatiaContest.pdf) | ✓ |
 | [Hypatia2007Q4c](../LeanMathProofs/Batch21/Hypatia2007Q4c.lean) | Batch21 | 竞赛与公开题单 | Unit circles Q,S tangent to baseline, radius-r middle R tangent to baseline and all three unit circles, P upper tangent to Q,S,R. Symmetry follows from equal distances to Q,S and f… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2007/2007HypatiaContest.pdf) | ✓ |
 | [Hypatia2009Q4b](../LeanMathProofs/Batch21/Hypatia2009Q4b.lean) | Batch21 | 竞赛与公开题单 | Tetrahedron CXYZ cut from right equilateral prism edge 12,height16. Three midpoints imply CX=CY=XY=6,CZ=8 and right edge gives XZ=YZ=10. Equilateral face CXY altitude h=3√3 and iso… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2009/2009HypatiaContest.pdf) | ✓ |
+| [COMC1996A7](../LeanMathProofs/Batch22/COMC1996A7.lean) | Batch22 | 竞赛与公开题单 | Cartesian normalization B=(0,0), D=(20,0), C=(36,0); A=(x,y) equidistant from B and D, with BA·CA=0 using vectors from A. Concludes AC²=936. | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1996-exam-en.pdf#page=3) | ✓ |
+| [COMC1997A6](../LeanMathProofs/Batch22/COMC1997A6.lean) | Batch22 | 竞赛与公开题单 | Triangle sides AB=137, AC=241, BC=200. The two incircles share the same point on AD; tangent-length identities 2AE=137+AD−BD and 2AE=241+AD−DC. Derive both CD=152, BD=48. | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1997-exam-en.pdf#page=2) | ✓ |
+| [COMC1997A8](../LeanMathProofs/Batch22/COMC1997A8.lean) | Batch22 | 竞赛与公开题单 | Equal hourglass cones; normalized heights u,v and elapsed hour fraction t. Upper fill u³=1−t, bottom frustum fill 1−(1−v)³=t, with 2v=u. Exact height and time solution u=2/3,v=1/3,… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1997-exam-en.pdf#page=2) | ✓ |
+| [COMC1997B3](../LeanMathProofs/Batch22/COMC1997B3.lean) | Batch22 | 竞赛与公开题单 | Isosceles right triangle O=(0,0), square has P=(0,a), Q=(b,0), S=(a,a+b) on hypotenuse x+y=L. Square area a²+b² equals two fifths of triangle area L²/2. Conclude a/b=2. | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1997-exam-en.pdf#page=2) | ✓ |
+| [COMC1998A6](../LeanMathProofs/Batch22/COMC1998A6.lean) | Batch22 | 竞赛与公开题单 | Right triangle legs 60 and 80, hypotenuse100. Parameterize perimeter-bisecting point D at fraction t of BC; normalize B to endpoint of 60-leg (interchanging B,C does not change sou… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1998-exam-en.pdf#page=2) | ✓ |
+| [COMC1998A8](../LeanMathProofs/Batch22/COMC1998A8.lean) | Batch22 | 竞赛与公开题单 | Cubical box side32, eight corner spheres radius r (0<r<16) and one large sphere radius15. Four exact sphere-contact squared-distance constraints force big center to (16,16,16) and … | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1998-exam-en.pdf#page=2) | ✓ |
+| [COMC1998B2](../LeanMathProofs/Batch22/COMC1998B2.lean) | Batch22 | 竞赛与公开题单 | Rectangle dimensions w,h, X=(x,h), Y=(w,y), ordered h>0,x<w. Three corner triangle areas 5,4,3 yield xh=10,(w−x)(h−y)=8,wy=6. Remaining triangle area wh−12=2√21, selecting the vali… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1998-exam-en.pdf#page=2) | ✓ |
+| [COMC1999A6](../LeanMathProofs/Batch22/COMC1999A6.lean) | Batch22 | 竞赛与公开题单 | Right trapezoid circumscribed around radius2 circle; top base3, height4, bottom b, slant s. Equal tangent lengths and right triangle relation 3+b=4+s, s²=(b−3)²+16; conclude b=6 an… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1999-exam-en.pdf#page=2) | ✓ |
+| [COMC1999A7](../LeanMathProofs/Batch22/COMC1999A7.lean) | Batch22 | 竞赛与公开题单 | Sector radius r, arc length l, perimeter2r+l=12. Universal bound rl/2≤9 with equality iff r=3, explicit positive feasible pair (r,l)=(3,6). This corresponds to central angle2 radia… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1999-exam-en.pdf#page=2) | ✓ |
+| [COMC1999B3](../LeanMathProofs/Batch22/COMC1999B3.lean) | Batch22 | 竞赛与公开题单 | Right triangle hypotenuse trisection B=(0,0), P=(t,0), Q=(2t,0), C=(3t,0). AP=3, AQ=4. Right-angle and distance-square equations give AB²=12, AC²=33, BC²=45, hence exact positive s… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1999-exam-en.pdf#page=2) | ✓ |
 
 <a id='journal-proposition'></a>
 
-## 期刊与论文命题 / Journal propositions (15)
+## 期刊与论文命题 / Journal propositions (16)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -161,6 +171,7 @@
 | [WFNMNaboj2015P51](../LeanMathProofs/Batch18/WFNMNaboj2015P51.lean) | Batch18 | 期刊与论文命题 | For cubic x³−15√2 x²+m x−195√2 with positive right-triangle roots, Vieta identities and Pythagoras force m=281/2, attained by (6√2,5√2/2,13√2/2). Official Náboj 2015 Junior 51 / Se… | [Source](https://www.wfnmc.org/Journal%202021%201.pdf#page=55) | ✓ |
 | [JiangBenczeMedianBisectorBounds](../LeanMathProofs/Batch21/JiangBenczeMedianBisectorBounds.lean) | Batch21 | 期刊与论文命题 | Side-length parameters a,b,c positive satisfying all strict triangle inequalities; s=(a+b+c)/2, median sqrt((2b²+2c²−a²)/4), internal bisector sqrt(4bc s(s−a)/(b+c)²), Δ²=s(s−a)(s−… | [Source](https://files.ele-math.com/articles/jmi-05-32.pdf#page=3) | ✓ |
 | [ShiWuOrderedMedianProduct](../LeanMathProofs/Batch21/ShiWuOrderedMedianProduct.lean) | Batch21 | 期刊与论文命题 | Full ordered triangle a≥b≥c>0 and a<b+c (remaining triangle inequalities automatic), s semiperimeter, median side formulas, m₂=√(2a²+(b+c)²/4)/2 from p183. Prove (m₂+m_b)(m₂+m_c)≥s… | [Source](https://files.ele-math.com/articles/jmi-07-18.pdf#page=2) | ✓ |
+| [ThresholdImageChainBounds](../LeanMathProofs/Batch22/ThresholdImageChainBounds.lean) | Batch22 | 期刊与论文命题 | Analysis: diameter and diagonal-aware variance bounds for finite components, using graph-diameter length witnesses in a pseudometric color space. Sharpness classification not claim… | [Source](https://doi.org/10.3390/math14214000) | ✓ |
 
 <a id='axiom-study'></a>
 

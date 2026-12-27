@@ -1,10 +1,10 @@
 # 离散数学、组合与图论 / Discrete mathematics, combinatorics & graph theory
 
-[← All topics](README.md) · 205 modules
+[← All topics](README.md) · 214 modules
 
 <a id='competition-problem'></a>
 
-## 竞赛与公开题单 / Competition problems (61)
+## 竞赛与公开题单 / Competition problems (62)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -69,10 +69,11 @@
 | [Galois2007Q4c](../LeanMathProofs/Batch21/Galois2007Q4c.lean) | Batch21 | 竞赛与公开题单 | Green/pink/violet/red 3,4,8,9 cm; at least 81 each, total 2007 cm; subtract base 1944, extras 3a+4b+8c+9d=63. Exact finite list membership iff length constraint, no duplicate tuple… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2007/2007GaloisContest.pdf) | ✓ |
 | [Galois2008Q3c](../LeanMathProofs/Batch21/Galois2008Q3c.lean) | Batch21 | 竞赛与公开题单 | Three questions, 20 students, x≥y≥z and x+y+z≥40 with x≤20. Eight disjoint exact answer-pattern populations, natural counts sum 20. Prove lower bound x+y+z−40 and attainable by set… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2008/2008GaloisContest.pdf) | ✓ |
 | [Galois2008Q4b](../LeanMathProofs/Batch21/Galois2008Q4b.lean) | Batch21 | 竞赛与公开题单 | Initial 1..10, legal choice has a distinct remaining positive divisor, forced opponent removes all remaining divisors after choosing. Enumerate all possible legal choices and termi… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2008/2008GaloisContest.pdf) | ✓ |
+| [COMC2001B2](../LeanMathProofs/Batch22/COMC2001B2.lean) | Batch22 | 竞赛与公开题单 | Legal card game moves 1..floor(n/2) removed; 1 card to move loses. Verify losing positions {1,3,7,15,31}, alternating strategy for all 1..52 via inductive game-outcome derivations;… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc2001-exam-en.pdf#page=2) | ✓ |
 
 <a id='journal-proposition'></a>
 
-## 期刊与论文命题 / Journal propositions (97)
+## 期刊与论文命题 / Journal propositions (103)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -173,10 +174,16 @@
 | [ArithmeticProgressionRValue](../LeanMathProofs/Batch21/ArithmeticProgressionRValue.lean) | Batch21 | 期刊与论文命题 | s-term progression with initial x, difference a>0; r-value zero for a not dividing x, if x=γa then (s−γ)(s−γ+1)/2 using truncated subtraction. Explicit indexing bijection and trian… | [Source](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v21i1p21/pdf/) | ✓ |
 | [GapsetCanonicalPartition](../LeanMathProofs/Batch21/GapsetCanonicalPartition.lean) | Batch21 | 期刊与论文命题 | Nonempty finite positive gapset of multiplicity m, max f and c=f+1, q=ceil(c/m): no multiples of m, unique membership of layers im<x<(i+1)m for i<q, f witnesses last layer, success… | [Source](https://arxiv.org/pdf/1811.10295#page=7) | ✓ |
 | [TriangleFreeComplementDominating](../LeanMathProofs/Batch21/TriangleFreeComplementDominating.lean) | Batch21 | 期刊与论文命题 | Complement of finite connected triangle-free graph with ≥3 vertices (equivalent to ≥2 edges for connected simple graph) has no k-dominating independent set when k>1. Irreflexive sy… | [Source](https://arxiv.org/pdf/1504.03224#page=4) | ✓ |
+| [GraphProductFPolynomialOrder](../LeanMathProofs/Batch22/GraphProductFPolynomialOrder.lean) | Batch22 | 期刊与论文命题 | Graph analysis: degree-function formulation of the f-index and f-polynomial comparisons for Cartesian, lexicographic and Cartesian sum products in both increasing and decreasing ca… | [Source](https://doi.org/10.3390/sym13020292) | ✓ |
+| [ZhangLiuSongHyperbolicAlbertson](../LeanMathProofs/Batch22/ZhangLiuSongHyperbolicAlbertson.lean) | Batch22 | 期刊与论文命题 | Graph analysis: two hyperbolic Sombor bounds in terms of the Albertson index. | [Source](https://doi.org/10.3390/math14163023) | ✓ |
+| [ZhangLiuSongHyperbolicElliptic](../LeanMathProofs/Batch22/ZhangLiuSongHyperbolicElliptic.lean) | Batch22 | 期刊与论文命题 | Graph analysis: comparison to elliptic Sombor index. | [Source](https://doi.org/10.3390/math14163023) | ✓ |
+| [ZhangLiuSongHyperbolicForgotten](../LeanMathProofs/Batch22/ZhangLiuSongHyperbolicForgotten.lean) | Batch22 | 期刊与论文命题 | Graph analysis: comparison to forgotten Sombor index. | [Source](https://doi.org/10.3390/math14163023) | ✓ |
+| [ZhangLiuSongHyperbolicZagreb](../LeanMathProofs/Batch22/ZhangLiuSongHyperbolicZagreb.lean) | Batch22 | 期刊与论文命题 | Graph analysis: comparison to second Zagreb index. | [Source](https://doi.org/10.3390/math14163023) | ✓ |
+| [ZhangLiuSongVariableEulerSombor](../LeanMathProofs/Batch22/ZhangLiuSongVariableEulerSombor.lean) | Batch22 | 期刊与论文命题 | Graph analysis: for every nonnegative parameter, the HSO is bounded below and above by explicit multiples of the variable Euler–Sombor index; exact stated branch in ordered positiv… | [Source](https://doi.org/10.3390/math14163023) | ✓ |
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (45)
+## 专门公理体系专题 / Axiomatic framework studies (47)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -225,6 +232,8 @@
 | [DivisibleDifferenceSet](../LeanMathProofs/Batch19/DivisibleDifferenceSet.lean) | Batch19 | 专门公理体系专题 | Finite abelian group, subgroup encoded by subtraction-closed finite subset containing zero, distinct ordered pairs. Counts uniform within nonzero subgroup and outside with possibly… | [Source](https://doi.org/10.1016/S0378-3758(00) | ✓ |
 | [DegreeEquitableDomination](../LeanMathProofs/Batch20/DegreeEquitableDomination.lean) | Batch20 | 专门公理体系专题 | Equitable implies ordinary; exact equivalence on regular graphs; vertices with no equitable adjacent neighbor forced in; K1,3 ordinary center fails equitable domination. | [Source](https://imi.pmf.kg.ac.rs/kjm/pub/13087064440837_kjom35__1__-17.pdf) | ✓ |
 | [RestrainedDomination](../LeanMathProofs/Batch20/RestrainedDomination.lean) | Batch20 | 专门公理体系专题 | Outside degree ≥2; degree ≤1 forces membership; triangle singleton valid, 2-vertex edge singleton invalid. Distinct from signed total and degree-equitable domination. | [Source](https://doi.org/10.1016/S0012-365X(99) | ✓ |
+| [CahitCordialLabeling](../LeanMathProofs/Batch22/CahitCordialLabeling.lean) | Batch22 | 专门公理体系专题 | Binary labels on cycle vertices; edges use xor, both count balances within one; C3 and C4 witnesses and C6 obstruction by kernel decision. | [Source](https://www.academia.edu/54739299/Cordial_Graphs_A_Weaker_Version_of_Graceful_and_Harmonious_Graphs) | ✓ |
+| [NewmanGirvanModularity](../LeanMathProofs/Batch22/NewmanGirvanModularity.lean) | Batch22 | 专门公理体系专题 | Normalized symmetric two-group mixing table; modularity equals twice determinant, sharp signed half bounds and witnesses. | [Source](https://www.bebr.ufl.edu/sites/default/files/Newman%20e%20Girvan%20%282004%29%20Finding%20and%20evaluating%20community%20structure%20in%20networks.pdf#page=7) | ✓ |
 
 <a id='replacement'></a>
 
