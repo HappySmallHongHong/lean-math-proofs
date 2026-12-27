@@ -85,6 +85,8 @@ During formalization we sometimes encounter a precisely stated mathematical erro
 | [UKMT Maclaurin 2023 Q4](UKMT-Maclaurin-2023-Q4-Bead-Table.md) | Excluded table row printed (0,0,0) / 表格笔误 | Correct (0,0,30), still inadmissible; final solutions unchanged |
 | [UKMT Hamilton 2025 Q4](UKMT-Hamilton-2025-Q4-Prime-Factorization.md) | Incorrect optional prime factorization (1817 composite) / 官方解析局部错误 | 1817=23×79; actual factorization 9085=5×23×79; PIN answer unchanged |
 
+| [Coons, Ramsey & Strungaru (2025), Lemma 25](Coons-2025-Lemma25.md) | Display typo previously noticed by ATLAS; the source proof itself uses the corrected lower bound | Independently Lean-checked known counterexample and corrected bound; no discovery claim, uncounted |
+
 [Verification logs and SHA-256](VERIFICATION.txt). Several notes link already-counted modules (including Batch09 CausalSite and ReferentialSuccess). The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
 
 ```sh
