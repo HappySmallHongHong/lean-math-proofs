@@ -4,19 +4,21 @@ The machine-readable [CATALOG.csv](CATALOG.csv) is the master register of all ma
 
 ## Current verified baseline / 当前基线
 
-Batch 01–16: **922** actual main modules, **920** qualifying candidates under bounded public prior-formalization screening, **2** historical excluded records. All 922 source SHA-256 hashes agree with their recorded batch verification hashes; all 922 have primary-source links, and all are included in the aggregate import. Batch 16 contributes 60 main modules and 5 separate local corrections (4 standalone Lean companions, 1 main-module-linked). Cumulative correction index: 51 entries, 38 standalone companions. These are not counted twice.
+Batch 01–17: **982** actual main modules, **980** qualifying candidates under bounded public prior-formalization screening, **2** historical excluded records. All 982 source SHA-256 hashes agree with their recorded batch verification hashes; all 982 have primary-source links, and all are included in the aggregate import. Batch 17 contributes 60 main modules and 4 separate locally checked corrections (4 standalone Lean companions). Cumulative correction index: 55 entries, 42 standalone companions. These are not counted twice.
 
 | Category | Actual modules |
 |---|---:|
-| Competition / published problems | 320 |
-| Journal mathematical propositions | 300 |
-| Specialized axiomatic-system studies | 300 |
+| Competition / published problems | 340 |
+| Journal mathematical propositions | 320 |
+| Specialized axiomatic-system studies | 320 |
 | Replacement modules after stricter rescreen | 2 |
-| All main modules | 922 |
+| All main modules | 982 |
 
 The two replaced historical learning records are excluded from the qualifying count, so the two replacements do not double-count a target. The ordinary category counts include these historical checked files. See [previous recheck](Batch02/Batch01NoveltyRecheck.md) and [Batch 04 update](Batch04/PRIOR_ART_UPDATE.md).
 
 ## How the register is used / 用法
+
+Run `python3 search_catalog.py "source phrase"` to search both the register and historical source/exclusion documents. See the [contribution guide](CONTRIBUTING.md) and [release and recovery checklist](RELEASE_CHECKLIST.md).
 
 - Search module name, aliases, source links, source labels, mathematical target, batch and audited declaration names before selecting the next problem.
 - Inspect source-record links and each batch's public-screen/excluded documents, not only module names. A different name is not proof of a different mathematical statement.
@@ -34,7 +36,7 @@ The `--check` guard confirms that catalogue bytes match a deterministic regenera
 
 - [First-batch recheck](Batch02/Batch01NoveltyRecheck.md)
 - [Batch 04 prior-art update](Batch04/PRIOR_ART_UPDATE.md)
-- [Batch 02](Batch02/excluded.md), [Batch 03](Batch03/axiom-excluded.md), [Batch 04](Batch04/axiom-excluded.md), [Batch 05](Batch05/axiom-excluded.md), [Batch 06](Batch06/axiom-excluded.md), [Batch 08](Batch08/axiom-excluded.md), [Batch 09](Batch09/axiom-excluded.md), [Batch 10](Batch10/axiom-excluded.md), [Batch 11](Batch11/axiom-excluded.md), [Batch 12](Batch12/axiom-excluded.md), [Batch 13](Batch13/axiom-excluded.md), [Batch 14](Batch14/axiom-excluded.md), [Batch 15 source index](Batch15/README.md) and [Batch 16 source index](Batch16/README.md) retain relevant exclusion records, with additional exclusions in group-specific source/screening docs.
-- [All independently checked local source corrections](Errata/README.md), separate from the 920.
+- [Batch 02](Batch02/excluded.md), [Batch 03](Batch03/axiom-excluded.md), [Batch 04](Batch04/axiom-excluded.md), [Batch 05](Batch05/axiom-excluded.md), [Batch 06](Batch06/axiom-excluded.md), [Batch 08](Batch08/axiom-excluded.md), [Batch 09](Batch09/axiom-excluded.md), [Batch 10](Batch10/axiom-excluded.md), [Batch 11](Batch11/axiom-excluded.md), [Batch 12](Batch12/axiom-excluded.md), [Batch 13](Batch13/axiom-excluded.md), [Batch 14](Batch14/axiom-excluded.md), [Batch 15 source index](Batch15/README.md) [Batch 16 source index](Batch16/README.md), and [Batch 17 source index](Batch17/README.md) retain relevant exclusion records, with additional exclusions in group-specific source/screening docs.
+- [All independently checked local source corrections](Errata/README.md), separate from the 980.
 
 For each subsequent batch, regenerate this index and catalogue, add new exclusions with identifier/alias and rationale, and keep the proof/source/verification record immutable for earlier checked versions. Bounded public searches are not a universal guarantee of no duplicate or proof of priority. Private repositories are not searched.
