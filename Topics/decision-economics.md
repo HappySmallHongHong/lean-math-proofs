@@ -1,6 +1,6 @@
 # 决策、经济与社会数学 / Decision, economics & social mathematics
 
-[← All topics](README.md) · 77 modules
+[← All topics](README.md) · 84 modules
 
 <a id='journal-proposition'></a>
 
@@ -13,7 +13,7 @@
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (75)
+## 专门公理体系专题 / Axiomatic framework studies (82)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -92,4 +92,11 @@
 | [LaibsonPresentBias](../LeanMathProofs/Batch22/LaibsonPresentBias.lean) | Batch22 | 专门公理体系专题 | Quasi-hyperbolic two-reward preference reversal interval; exponential weights cannot reverse; sample reversal. | [Source](https://econweb.ucsd.edu/~jandreon/Econ264/papers/Laibson%20QJE%201997.pdf#page=8) | ✓ |
 | [StoneGearyDemand](../LeanMathProofs/Batch22/StoneGearyDemand.lean) | Batch22 | 专门公理体系专题 | Two commodities, positive prices and equal above-subsistence budget shares; maximize surplus product over budget-feasible closure, explicit optimal allocation; applies to positive … | [Source](https://lpvageojs02.it.purdue.edu/ojs/index.php/jgea/article/download/95/194/827#page=6) | ✓ |
 | [TijsTauValue](../LeanMathProofs/Batch22/TijsTauValue.lean) | Batch22 | 专门公理体系专题 | Three-player TU game, all coalition values, minimal rights and utopia endpoints; efficient uniquely weighted convex combination and coordinate bounds under quasi-balanced condition… | [Source](https://research.tilburguniversity.edu/en/publications/bounds-for-the-core-of-a-game-and-the-t-value/) | ✓ |
+| [BPRTravelCostPolynomial](../LeanMathProofs/Batch23/BPRTravelCostPolynomial.lean) | Batch23 | 专门公理体系专题 | With normalized traffic x=q/c, nonnegative parameters and fourth-power curve, exact fifth-degree total cost increment minus its first-order term has a nonnegative factorization; ma… | [Source](https://www.bts.gov/archive/publications/journal_of_transportation_and_statistics/volume_04_number_01/paper_06/index) | ✓ |
+| [CamererHoExperienceAttraction](../LeanMathProofs/Batch23/CamererHoExperienceAttraction.lean) | Batch23 | 专门公理体系专题 | One-step chosen/foregone attraction update with separate experience and attraction discount parameters and hypothetical payoff weight. Exact attraction gap, strict discounted-payof… | [Source](https://christosaioannou.com/Camerer_Ho_1999.pdf#page=5) | ✓ |
+| [DeffuantBoundedPair](../LeanMathProofs/Batch23/DeffuantBoundedPair.lean) | Batch23 | 专门公理体系专题 | Deterministic single pair with inclusive confidence threshold, symmetric compromise μ. Mean invariant, no interaction outside bound, exact gap reduction and forward preservation in… | [Source](https://doi.org/10.1142/S0219525900000078) | ✓ |
+| [EisenbergNoeTwoNodeClearing](../LeanMathProofs/Batch23/EisenbergNoeTwoNodeClearing.lean) | Batch23 | 专门公理体系专题 | Two mutually indebted nodes, all liabilities owed to other; nonnegative external assets, nonnegative liabilities in financial interpretation. Explicit clearing payments, existence … | [Source](https://math.mcmaster.ca/tom/Research%20Papers/EiseNoe01.pdf#page=6) | ✓ |
+| [FriedkinJohnsenTwoAgent](../LeanMathProofs/Batch23/FriedkinJohnsenTwoAgent.lean) | Batch23 | 专门公理体系专题 | Two-agent mutual-attention matrix, symmetric susceptibility 0≤s<1 and fixed initial anchors. Closed-form unique equilibrium and disagreement iff differing anchors; example. This fi… | [Source](https://doi.org/10.1080/0022250X.1990.9990069) | ✓ |
+| [HallTidemanConcentration](../LeanMathProofs/Batch23/HallTidemanConcentration.lean) | Batch23 | 专门公理体系专题 | Two sorted shares x and 1−x, x≥1/2, ordinary rank-weighted index. Sharp bounds and exact factorization of difference from HHI, interior example. No market advice. Prior diversity i… | [Source](https://doi.org/10.1080/01621459.1967.10482897) | ✓ |
+| [RothErevReinforcement](../LeanMathProofs/Batch23/RothErevReinforcement.lean) | Batch23 | 专门公理体系专题 | Two positive propensities, nonnegative rewards added only to chosen action, normalized probability. Repeated constant rewards exact closed form, positive reward strictly increases … | [Source](https://econweb.ucsd.edu/~jandreoni/Econ264/papers/Roth%20Erev%20GEB%201995.pdf#page=12) | ✓ |
 

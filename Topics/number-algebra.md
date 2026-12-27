@@ -1,10 +1,10 @@
 # 数论与初等代数 / Number theory & elementary algebra
 
-[← All topics](README.md) · 273 modules
+[← All topics](README.md) · 296 modules
 
 <a id='competition-problem'></a>
 
-## 竞赛与公开题单 / Competition problems (207)
+## 竞赛与公开题单 / Competition problems (216)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -215,10 +215,19 @@
 | [COMC1997B2](../LeanMathProofs/Batch22/COMC1997B2.lean) | Batch22 | 竞赛与公开题单 | Ten nonzero terms ar through ar^10 with sum18, reciprocal sum6. Opposite-index product a²r^11 is exactly3, total product243. | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1997-exam-en.pdf#page=2) | ✓ |
 | [COMC2002A8](../LeanMathProofs/Batch22/COMC2002A8.lean) | Batch22 | 竞赛与公开题单 | Exactly 10 divisors from integers 1..1000 (probability1/100); global maximum of integer M≤1000 is 976 (exact witness and exclusion of all 977..1000). Negative integers cannot excee… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc2002-exam-en.pdf#page=3) | ✓ |
 | [COMC2002B2a](../LeanMathProofs/Batch22/COMC2002B2a.lean) | Batch22 | 竞赛与公开题单 | Decimal digits A,B∈0..9, divisibility 36 | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc2002-exam-en.pdf#page=3) | ✓ |
+| [Cayley2023Q1](../LeanMathProofs/Batch23/Cayley2023Q1.lean) | Batch23 | 竞赛与公开题单 | Exactly six 4-digit values, finite digits exhaustively checked by kernel. All decimal digits have only ten possibilities. The model uses four-variable primality-free divisibility a… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Cayley_2023_Paper.pdf#page=3) | ✓ |
+| [Hamilton2023Q1](../LeanMathProofs/Batch23/Hamilton2023Q1.lean) | Batch23 | 竞赛与公开题单 | Classifies 19 admissible positive moduli exactly. n≥44; the quotient identity gives n*(2023/n)=1980. Enumerate quotient 1..45, use the linear equalities to classify; kernel evaluat… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Hamilton_2023_Paper.pdf#page=3) | ✓ |
+| [Hamilton2023Q2](../LeanMathProofs/Batch23/Hamilton2023Q2.lean) | Batch23 | 竞赛与公开题单 | Four exact pairs (5,2),(5,3),(6,1),(6,5). Percentages give a*b*(a−b)=30; b(a−b)≥a−1 since (b−1)(a−b−1)≥0, hence a(a−1)≤30 and a≤6. Enumerate the small remaining integer pairs. | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Hamilton_2023_Paper.pdf#page=3) | ✓ |
+| [Hamilton2024Q1](../LeanMathProofs/Batch23/Hamilton2024Q1.lean) | Batch23 | 竞赛与公开题单 | Unique v=9 km/h, t=6 h, d=54 km. Subtract the distance equations to eliminate d and vt. The two resulting linear equations fix both speed and predicted time. | [Source](https://ukmt.org.uk/wp-content/uploads/2024/03/Hamilton-Mathematical-Olympiad-2024-Question-Paper-1.pdf#page=3) | ✓ |
+| [Hamilton2024Q3](../LeanMathProofs/Batch23/Hamilton2024Q3.lean) | Batch23 | 竞赛与公开题单 | All counts are (19k,3k,5k); number of groups multiple of 27. Cross-multiply both means with the correct denominators. The linear equations force a:b:c=19:3:5. | [Source](https://ukmt.org.uk/wp-content/uploads/2024/03/Hamilton-Mathematical-Olympiad-2024-Question-Paper-1.pdf#page=3) | ✓ |
+| [Hamilton2024Q5](../LeanMathProofs/Batch23/Hamilton2024Q5.lean) | Batch23 | 竞赛与公开题单 | Exact disjoint covering by 50 legal coefficient pairs; root characterization includes repeated root for pair (2,1). Every adjacent pair (2k,2k−1) gives (x+1)(x+2k−1). The unique pa… | [Source](https://ukmt.org.uk/wp-content/uploads/2024/03/Hamilton-Mathematical-Olympiad-2024-Question-Paper-1.pdf#page=3) | ✓ |
+| [Maclaurin2022Q1](../LeanMathProofs/Batch23/Maclaurin2022Q1.lean) | Batch23 | 竞赛与公开题单 | Unique physical initial water percent 80. Dry mass is unchanged. Equate residual water and dry matter, factor the quadratic and reject the branch outside the physical interval. | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Maclaurin_2022_paper.pdf#page=3) | ✓ |
+| [Maclaurin2023Q4](../LeanMathProofs/Batch23/Maclaurin2023Q4.lean) | Batch23 | 竞赛与公开题单 | Exact red/yellow/blue triples (2,8,32),(10,20,40),(24,36,54),(98,112,128), including converse witnesses. Rearrange the geometric progression equation as (r+15−y)(r+15+y)=225. Enume… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Maclaurin_2023_Paper-3.pdf#page=3) | ✓ |
+| [Maclaurin2023Q6](../LeanMathProofs/Batch23/Maclaurin2023Q6.lean) | Batch23 | 竞赛与公开题单 | The set of positive integer solution triples is infinite, with arbitrarily large x. Take x=t^m+1, y=x^n*t, z=x^m for positive t. Both terms sum to x^(mn)(t^m+1); x grows without bo… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Maclaurin_2023_Paper-3.pdf#page=3) | ✓ |
 
 <a id='journal-proposition'></a>
 
-## 期刊与论文命题 / Journal propositions (66)
+## 期刊与论文命题 / Journal propositions (80)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -288,4 +297,18 @@
 | [WFNMTown2020Pandigital](../LeanMathProofs/Batch19/WFNMTown2020Pandigital.lean) | Batch19 | 期刊与论文命题 | Positive multiple of2020 with each of ten decimal digits equally repeated exists; stronger result for every positive common multiplicity. Repeated pandigital word, ofDigits divisib… | [Source](https://www.wfnmc.org/Journal%202021%201.pdf#page=107) | ✓ |
 | [TrevinoBalancedCongruence](../LeanMathProofs/Batch20/TrevinoBalancedCongruence.lean) | Batch20 | 期刊与论文命题 | Every two elements of a finite integer set whose nonempty subsets have integral arithmetic means are congruent modulo lcm(1,…, | [Source](https://campus.lakeforest.edu/trevino/OnSetsWithIntegerMean.pdf#page=3) | ✓ |
 | [AperyPseudoFrobenius](../LeanMathProofs/Batch21/AperyPseudoFrobenius.lean) | Batch21 | 期刊与论文命题 | f pseudo-Frobenius iff f+m is Apéry maximal in the semigroup order, relative to positive m in S. Full Apéry set formulation, agrees with nonzero maxima of nontrivial numerical semi… | [Source](https://arxiv.org/pdf/1111.1863#page=3) | ✓ |
+| [AbbadFibonacciPartialSum](../LeanMathProofs/Batch23/AbbadFibonacciPartialSum.lean) | Batch23 | 期刊与论文命题 | Multiply the identity by 1−x−y. Induct on n; the integration-free recurrence reduces it to shifting a finite window of r terms, with U(k)=0 for nonpositive k. | [Source](https://math.colgate.edu/~integers/z38/z38.pdf#page=11) | ✓ |
+| [AyadBouchennaReverseDivisibility](../LeanMathProofs/Batch23/AyadBouchennaReverseDivisibility.lean) | Batch23 | 期刊与论文命题 | For 3 and 9, decimal powers are 1 modulo divisors; reversal preserves digit sum. For 11, powers alternate; reversal changes only a factor ±1. Combine coprime components to obtain a… | [Source](https://math.colgate.edu/~integers/z37/z37.pdf#page=2) | ✓ |
+| [BelkhirLeonardoFibonacci](../LeanMathProofs/Batch23/BelkhirLeonardoFibonacci.lean) | Batch23 | 期刊与论文命题 | Use strong induction; the initial p+1 terms agree, and expanding both recurrences preserves L(n)=(p+1)F(n+1)−p. | [Source](https://math.colgate.edu/~integers/z57/z57.pdf#page=6) | ✓ |
+| [BelkhirLeonardoPartialSum](../LeanMathProofs/Batch23/BelkhirLeonardoPartialSum.lean) | Batch23 | 期刊与论文命题 | Rearrange the inhomogeneous recurrence into a difference of shifted Leonardo terms; induction telescopes to the source partial sum. | [Source](https://math.colgate.edu/~integers/z57/z57.pdf#page=6) | ✓ |
+| [BradfordEgyptianTypeII](../LeanMathProofs/Batch23/BradfordEgyptianTypeII.lean) | Batch23 | 期刊与论文命题 | Substitute the two positive rational denominator formulas, cross-multiply, and simplify; x≤p/2 and d≤x yield ordering. Does not prove integer divisibility or the conjecture. | [Source](https://math.colgate.edu/~integers/z54/z54.pdf#page=2) | ✓ |
+| [ChanCyclotomicThree](../LeanMathProofs/Batch23/ChanCyclotomicThree.lean) | Batch23 | 期刊与论文命题 | Substitute x=3k+1 or 3k+2; expansion is 3 modulo 9. | [Source](https://math.colgate.edu/~integers/z7/z7.pdf#page=2) | ✓ |
+| [ChanQuarticMordellMap](../LeanMathProofs/Batch23/ChanQuarticMordellMap.lean) | Batch23 | 期刊与论文命题 | Set X=a x² and Y=a x y. Multiply the quartic by a²x² and expand. | [Source](https://math.colgate.edu/~integers/z7/z7.pdf#page=2) | ✓ |
+| [DingPairedPowerSums](../LeanMathProofs/Batch23/DingPairedPowerSums.lean) | Batch23 | 期刊与论文命题 | For even n=2s pair i+1 with 2s−i, each pair is the trace of a diagonal matrix power. Reflect finite indices; odd n appends one last term. | [Source](https://math.colgate.edu/~integers/z98/z98.pdf#page=4) | ✓ |
+| [KomatsuConsecutiveStarGCD](../LeanMathProofs/Batch23/KomatsuConsecutiveStarGCD.lean) | Batch23 | 期刊与论文命题 | A common divisor of neighboring star numbers divides their linear combination 2, but both stars are odd; hence it equals 1. The triple gcd follows. | [Source](https://math.colgate.edu/~integers/z106/z106.pdf#page=4) | ✓ |
+| [KomatsuStarCongruenceLocal](../LeanMathProofs/Batch23/KomatsuStarCongruenceLocal.lean) | Batch23 | 期刊与论文命题 | Subtract proposed solution; rearrange into a single integer parameter q; bounded y,z force q=0. This is only the local equation, not the global p-Frobenius theorem. | [Source](https://math.colgate.edu/~integers/z106/z106.pdf#page=6) | ✓ |
+| [LouwsmaMartinoOddGreedyFirst](../LeanMathProofs/Batch23/LouwsmaMartinoOddGreedyFirst.lean) | Batch23 | 期刊与论文命题 | The greedily selected x is the least odd positive integer with nx≥d. Its previous odd integer is x−2, giving the strict upper bound. Conversely every smaller positive odd integer i… | [Source](https://math.colgate.edu/~integers/z46/z46.pdf#page=3) | ✓ |
+| [LouwsmaMartinoOddUnitFractions](../LeanMathProofs/Batch23/LouwsmaMartinoOddUnitFractions.lean) | Batch23 | 期刊与论文命题 | An inductively formed common denominator of odd fractions stays odd; the numerator parity equals the number of summands. Cross multiplication with another representation yields eve… | [Source](https://math.colgate.edu/~integers/z46/z46.pdf#page=3) | ✓ |
+| [SheCubeGap](../LeanMathProofs/Batch23/SheCubeGap.lean) | Batch23 | 期刊与论文命题 | Factor the positive cube gap as (u−v)(u²+uv+v²). Positivity and the small gap bound force ¦u¦,¦v¦≤1; check the finite integer cases by kernel tactics. | [Source](https://math.colgate.edu/~integers/z103/z103.pdf#page=3) | ✓ |
+| [SheCyclotomicGCD](../LeanMathProofs/Batch23/SheCyclotomicGCD.lean) | Batch23 | 期刊与论文命题 | Subtract (x−1)(x+2) from x²+x+1, or (x+1)(x−2) from x²−x+1; remainder 3 gives the gcd identities. | [Source](https://math.colgate.edu/~integers/z103/z103.pdf#page=3) | ✓ |
 
