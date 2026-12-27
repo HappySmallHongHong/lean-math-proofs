@@ -1,0 +1,1 @@
+-- Batch 18 staging; exact verified source follows.
