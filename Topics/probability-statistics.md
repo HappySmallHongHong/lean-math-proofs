@@ -1,10 +1,10 @@
 # 概率、统计与不确定性 / Probability, statistics & uncertainty
 
-[← All topics](README.md) · 100 modules
+[← All topics](README.md) · 112 modules
 
 <a id='competition-problem'></a>
 
-## 竞赛与公开题单 / Competition problems (19)
+## 竞赛与公开题单 / Competition problems (20)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -27,6 +27,7 @@
 | [Euclid2009Q6a](../LeanMathProofs/Batch14/Euclid2009Q6a.lean) | Batch14 | 竞赛与公开题单 | Uniform integer n from 100 to 999 inclusive: probability of decimal digit sum 24 is 1/90. Establish full decimal encoding correspondence with triples from 6 through 9 of sum 24, in… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2009/2009EuclidContest.pdf#page=3) | ✓ |
 | [Hypatia2023Q4b](../LeanMathProofs/Batch14/Hypatia2023Q4b.lean) | Batch14 | 竞赛与公开题单 | Four independent draws in 1..9 with repeated digit values allowed, as specified by the random generator; every ordered four-tuple is enumerated exactly once. Product divisibility b… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2023/2023HypatiaContest.html) | ✓ |
 | [COMC2015B4](../LeanMathProofs/Batch15/COMC2015B4.lean) | Batch15 | 竞赛与公开题单 | Two barn populations summing to n, chance cross-barn pair exactly 1/2, n in ⟦2000,2100⟧; iff 2025, via integer square and witness. | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc2015-official-solutions-en.pdf#page=4) | ✓ |
+| [COMC1998A7](../LeanMathProofs/Batch22/COMC1998A7.lean) | Batch22 | 竞赛与公开题单 | Random remaining three out of 10 distinct envelopes with 5 A, 3 B, 2 C. Sorted triples represent each 3-subset once; exact counts 120 and 30 one-per-type successes, probability1/4. | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1998-exam-en.pdf#page=2) | ✓ |
 
 <a id='journal-proposition'></a>
 
@@ -52,7 +53,7 @@
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (66)
+## 专门公理体系专题 / Axiomatic framework studies (77)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -122,4 +123,15 @@
 | [MantelHaenszelPooling](../LeanMathProofs/Batch21/MantelHaenszelPooling.lean) | Batch21 | 专门公理体系专题 | Common stratum odds ratio exactly recovered; pooled estimator lies between stratum ratios; unequal model gives strict inequalities. Earlier Edwards odds association is a single-tab… | [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC3596394/pdf/#page=2) | ✓ |
 | [MoranPathAutocorrelation](../LeanMathProofs/Batch21/MoranPathAutocorrelation.lean) | Batch21 | 专门公理体系专题 | I=−(3/2)b²/(a²+b²+c²), sharp range ⟦−1,0⟧, witnesses ⟦−1,2,−1⟧ and ⟦−1,0,1⟧. Not a distributional significance test. | [Source](https://doi.org/10.1093/biomet/37.1-2.17) | ✓ |
 | [RousseeuwSilhouetteWidth](../LeanMathProofs/Batch21/RousseeuwSilhouetteWidth.lean) | Batch21 | 专门公理体系专题 | Width in ⟦−1,1⟧, positive iff a<b, swapped aggregates negate width, concrete positive example. Does not prove clustering algorithm or previous axiomatic CQM. | [Source](https://wis.kuleuven.be/statdatascience/robust/papers/publications-1987/rousseeuw-silhouettes-jcam-sciencedirectopenarchiv.pdf/%40%40download/file/Rousseeuw_Silhouettes_JCAM_ScienceDirectOpenArchive_1987.pdf#page=4) | ✓ |
+| [ChapmanAbundance](../LeanMathProofs/Batch22/ChapmanAbundance.lean) | Batch22 | 专门公理体系专题 | Two capture samples and valid overlap; difference from union is product of nonoverlaps divided by overlap plus one; lower bound, equality criterion, witness. | [Source](https://repository.si.edu/server/api/core/bitstreams/e4a336b1-88fd-46f8-b534-23a87ecd6279/content#page=7) | ✓ |
+| [DavidsonTiedComparison](../LeanMathProofs/Batch22/DavidsonTiedComparison.lean) | Batch22 | 专门公理体系专题 | Positive square-root strengths; normalized outcome probabilities and sharp tie bound, equality iff equal strengths for positive tie parameter. | [Source](https://doi.org/10.1080/01621459.1970.10481082) | ✓ |
+| [DerSimonianLaird](../LeanMathProofs/Batch22/DerSimonianLaird.lean) | Batch22 | 专门公理体系专题 | Two-study positive weights, heterogeneity Q and C; exact reduced variance estimator and truncation; numeric example. | [Source](https://doi.org/10.1016/0197-2456(86) | ✓ |
+| [HodrickPrescottThreePoint](../LeanMathProofs/Batch22/HodrickPrescottThreePoint.lean) | Batch22 | 专门公理体系专题 | Exactly three observations with second-difference penalty; curvature shrinkage by factor 1/(1+6λ), objective gap and unique minimizing trend; example. | [Source](https://business.columbia.edu/sites/default/files-efs/pubfiles/205/post-war.pdf#page=4) | ✓ |
+| [HoltLinearForecast](../LeanMathProofs/Batch22/HoltLinearForecast.lean) | Batch22 | 专门公理体系专题 | Discrete level and trend updates; forecast error formula, exact affine input preservation and impulse bound. | [Source](https://doi.org/10.1016/j.ijforecast.2003.09.015) | ✓ |
+| [LewontinDPrime](../LeanMathProofs/Batch22/LewontinDPrime.lean) | Batch22 | 专门公理体系专题 | Two by two probability table, sign-dependent normalization of linkage D; sharp probability bounds, normalized bounds, both endpoint examples. | [Source](https://cs.brown.edu/courses/csci2951-n/resources/AACB2014-Lewontin-D.pdf) | ✓ |
+| [McNemarStatistic](../LeanMathProofs/Batch22/McNemarStatistic.lean) | Batch22 | 专门公理体系专题 | Uncorrected discordant-count statistic, positive total; exact sharp range, equality and permutation invariant; witness, no distributional claim. | [Source](https://doi.org/10.1007/BF02295996) | ✓ |
+| [NeymanAllocation](../LeanMathProofs/Batch22/NeymanAllocation.lean) | Batch22 | 专门公理体系专题 | Two strata equal cost, positive continuous sizes; exact objective gap, unique optimal proportional allocation, example; no rounding claim. | [Source](https://doi.org/10.1111/j.2397-2335.1934.tb04184.x) | ✓ |
+| [RubinPoolingVariance](../LeanMathProofs/Batch22/RubinPoolingVariance.lean) | Batch22 | 专门公理体系专题 | Scalar two-imputation pooling variance; squared disagreement penalty, zero criterion and location/scale laws; example. | [Source](https://www150.statcan.gc.ca/n1/en/pub/12-001-x/1986001/article/14439-eng.pdf#page=8) | ✓ |
+| [SomersOrdinalD](../LeanMathProofs/Batch22/SomersOrdinalD.lean) | Batch22 | 专门公理体系专题 | Two by two ordinal counts, row-conditioned and column-conditioned denominators; range, order reversal and asymmetry witness. | [Source](https://doi.org/10.2307/2090408) | ✓ |
+| [WrightFixationIndex](../LeanMathProofs/Batch22/WrightFixationIndex.lean) | Batch22 | 专门公理体系专题 | Biallelic equal-weight two-population model; heterozygosity difference equals squared frequency difference divided by two; index sharp range and zero criterion. | [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC3206961/) | ✓ |
 

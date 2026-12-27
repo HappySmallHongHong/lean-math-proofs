@@ -1,6 +1,6 @@
 # 决策、经济与社会数学 / Decision, economics & social mathematics
 
-[← All topics](README.md) · 71 modules
+[← All topics](README.md) · 77 modules
 
 <a id='journal-proposition'></a>
 
@@ -13,7 +13,7 @@
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (69)
+## 专门公理体系专题 / Axiomatic framework studies (75)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -86,4 +86,10 @@
 | [OgryczakMeanSemideviation](../LeanMathProofs/Batch21/OgryczakMeanSemideviation.lean) | Batch21 | 专门公理体系专题 | Exact semideviation (high-low)/4 and sharp k≤2 criterion for monotonicity of mean−k*semideviation under both ordered outcomes increasing, k≥0. Not general stochastic dominance char… | [Source](https://doi.org/10.1016/S0377-2217(98) | ✓ |
 | [SelfConfirmingSequentialGame](../LeanMathProofs/Batch21/SelfConfirmingSequentialGame.lean) | Batch21 | 专门公理体系专题 | Nash implies self-confirming; if entry occurs then belief must equal actual move, giving Nash; off-path incorrect beliefs give strict counterexample to reverse implication. Restric… | [Source](https://economics.mit.edu/sites/default/files/inline-files/sce.pdf#page=2) | ✓ |
 | [WeightedSurplusDivision](../LeanMathProofs/Batch21/WeightedSurplusDivision.lean) | Batch21 | 专门公理体系专题 | Efficiency plus equal weight-adjusted complaint iff each receives stand-alone payoff plus weight times surplus; unique solution; model 3,6. | [Source](https://www.mdpi.com/2073-8994/11/9/1169) | ✓ |
+| [BassDiffusionPeak](../LeanMathProofs/Batch22/BassDiffusionPeak.lean) | Batch22 | 专门公理体系专题 | Normalized share growth rate; complete square, unique peak under positive imitation and smaller nonnegative innovation parameters; numerical witness. | [Source](https://pdodds.w3.uvm.edu/files/papers/others/1969/bass1969a.pdf#page=6) | ✓ |
+| [DeGrootConsensus](../LeanMathProofs/Batch22/DeGrootConsensus.lean) | Batch22 | 专门公理体系专题 | Two-agent fixed row stochastic weights; invariant weighted sum and exact iterated disagreement decay factor; witness. | [Source](https://www.cse.cuhk.edu.hk/~cslui/CMSC5734/DeGroot-Reaching_a_concensus.pdf#page=2) | ✓ |
+| [HamiltonLargestRemainder](../LeanMathProofs/Batch22/HamiltonLargestRemainder.lean) | Batch22 | 专门公理体系专题 | Three states with populations 5,3,1; exact unique four-seat and five-seat largest remainder allocations, explicit failure of house monotonicity. | [Source](https://people.math.wisc.edu/~jwrobbin/141dir/balinski-young.pdf#page=6) | ✓ |
+| [LaibsonPresentBias](../LeanMathProofs/Batch22/LaibsonPresentBias.lean) | Batch22 | 专门公理体系专题 | Quasi-hyperbolic two-reward preference reversal interval; exponential weights cannot reverse; sample reversal. | [Source](https://econweb.ucsd.edu/~jandreon/Econ264/papers/Laibson%20QJE%201997.pdf#page=8) | ✓ |
+| [StoneGearyDemand](../LeanMathProofs/Batch22/StoneGearyDemand.lean) | Batch22 | 专门公理体系专题 | Two commodities, positive prices and equal above-subsistence budget shares; maximize surplus product over budget-feasible closure, explicit optimal allocation; applies to positive … | [Source](https://lpvageojs02.it.purdue.edu/ojs/index.php/jgea/article/download/95/194/827#page=6) | ✓ |
+| [TijsTauValue](../LeanMathProofs/Batch22/TijsTauValue.lean) | Batch22 | 专门公理体系专题 | Three-player TU game, all coalition values, minimal rights and utopia endpoints; efficient uniquely weighted convex combination and coordinate bounds under quasi-balanced condition… | [Source](https://research.tilburguniversity.edu/en/publications/bounds-for-the-core-of-a-game-and-the-t-value/) | ✓ |
 

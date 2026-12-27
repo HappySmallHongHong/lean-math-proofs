@@ -1,10 +1,10 @@
 # 数论与初等代数 / Number theory & elementary algebra
 
-[← All topics](README.md) · 266 modules
+[← All topics](README.md) · 273 modules
 
 <a id='competition-problem'></a>
 
-## 竞赛与公开题单 / Competition problems (200)
+## 竞赛与公开题单 / Competition problems (207)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -208,6 +208,13 @@
 | [Fryer2006Q4c](../LeanMathProofs/Batch21/Fryer2006Q4c.lean) | Batch21 | 竞赛与公开题单 | Enumerate exactly n∈⟦0,2006⟧ with all four decimal places different from 7. Zero contributes zero and leading padding zeros cannot introduce 7. Exact sum 1426337, by proof-producin… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2006/2006FryerContest.pdf) | ✓ |
 | [Fryer2009Q4c](../LeanMathProofs/Batch21/Fryer2009Q4c.lean) | Batch21 | 竞赛与公开题单 | Define rep recursively (k repetitions of digit2), sum rep(1)..rep(101), prove sum has 101 digits then exact centered digit 3. Both arithmetic claims kernel-decided. | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2009/2009FryerContest.pdf) | ✓ |
 | [Galois2006Q4c](../LeanMathProofs/Batch21/Galois2006Q4c.lean) | Batch21 | 竞赛与公开题单 | Four-digit N with nondecreasing digits 1≤a≤b≤c≤d≤9, difference P = reverse(N)−N, four-place reversal Q of P allowing leading zero. Prove possible sums 0,10890,10989 and concrete wi… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2006/2006GaloisContest.pdf) | ✓ |
+| [COMC1996A4](../LeanMathProofs/Batch22/COMC1996A4.lean) | Batch22 | 竞赛与公开题单 | Minimum positive n with n³+2n² an odd square, lower bound n≥7 by finite bounded refutation and witness n=7,m=21. Natural square root witness covers integer squares up to sign. | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1996-exam-en.pdf#page=2) | ✓ |
+| [COMC1996A8](../LeanMathProofs/Batch22/COMC1996A8.lean) | Batch22 | 竞赛与公开题单 | All integer x,y satisfying 6x²−3xy−13x+5y=−11 iff (1,−2) or (2,9); exact algebraic factorization into factors multiplying to 6 supplies global bound. | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1996-exam-en.pdf#page=3) | ✓ |
+| [COMC1996B1](../LeanMathProofs/Batch22/COMC1996B1.lean) | Batch22 | 竞赛与公开题单 | Arithmetic triple x,x+11,x+22; transformed triple x−6,x+10,2(x+22) has shared ratio r. Exact solution pairs (x,r)=(14,3) or (−26,1/2), hence APs (14,25,36) and (−26,−15,−4). | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1996-exam-en.pdf#page=3) | ✓ |
+| [COMC1997A4](../LeanMathProofs/Batch22/COMC1997A4.lean) | Batch22 | 竞赛与公开题单 | Three sorted distinct positive decimal digits a<b<c≤9. Six ordered two-digit values total484 iff digit sets are {5,8,9} or {6,7,9}. Nonzero digits are forced by every arrangement h… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1997-exam-en.pdf#page=1) | ✓ |
+| [COMC1997B2](../LeanMathProofs/Batch22/COMC1997B2.lean) | Batch22 | 竞赛与公开题单 | Ten nonzero terms ar through ar^10 with sum18, reciprocal sum6. Opposite-index product a²r^11 is exactly3, total product243. | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1997-exam-en.pdf#page=2) | ✓ |
+| [COMC2002A8](../LeanMathProofs/Batch22/COMC2002A8.lean) | Batch22 | 竞赛与公开题单 | Exactly 10 divisors from integers 1..1000 (probability1/100); global maximum of integer M≤1000 is 976 (exact witness and exclusion of all 977..1000). Negative integers cannot excee… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc2002-exam-en.pdf#page=3) | ✓ |
+| [COMC2002B2a](../LeanMathProofs/Batch22/COMC2002B2a.lean) | Batch22 | 竞赛与公开题单 | Decimal digits A,B∈0..9, divisibility 36 | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc2002-exam-en.pdf#page=3) | ✓ |
 
 <a id='journal-proposition'></a>
 

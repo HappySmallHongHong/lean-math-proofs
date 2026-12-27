@@ -1,6 +1,6 @@
 # 数学分析与不等式 / Analysis & inequalities
 
-[← All topics](README.md) · 204 modules
+[← All topics](README.md) · 208 modules
 
 <a id='competition-problem'></a>
 
@@ -20,7 +20,7 @@
 
 <a id='journal-proposition'></a>
 
-## 期刊与论文命题 / Journal propositions (188)
+## 期刊与论文命题 / Journal propositions (191)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -212,10 +212,13 @@
 | [GaoHouRadiusParameterExtrema](../LeanMathProofs/Batch21/GaoHouRadiusParameterExtrema.lean) | Batch21 | 期刊与论文命题 | With self-adjoint norm and λ>0, F(s)=v_(s,λ−s)(X) is convex and continuous on ⟦0,λ⟧, minimum at λ/2 and equal maxima at endpoints. General complex normed space with isometric conju… | [Source](https://files.ele-math.com/articles/oam-19-03.pdf#page=8) | ✓ |
 | [GaoHouWeightedRadiusNorm](../LeanMathProofs/Batch21/GaoHouWeightedRadiusNorm.lean) | Batch21 | 期刊与论文命题 | For s,t≥0, s+t>0, the source radius v(X)=sup of ‖s z X+t conj(z) star(X)‖ for unit complex z, is a norm, and max{s‖X‖,t‖star(X)‖}≤v(X)≤(s+t)max{‖X‖,‖star(X)‖}. Complete norm axioms… | [Source](https://files.ele-math.com/articles/oam-19-03.pdf#page=5) | ✓ |
 | [Liu2014SixPolynomialSigns](../LeanMathProofs/Batch21/Liu2014SixPolynomialSigns.lean) | Batch21 | 期刊与论文命题 | Six exact homogeneous polynomials M1–M6 of degrees4,6,5,4,7,5 and published integer coefficients. All six strictly positive for z>0,m≥0; the source includes n≥0 unused in definitio… | [Source](https://files.ele-math.com/articles/jmi-08-44.pdf#page=2) | ✓ |
+| [ResponseCurveConstantEnvelope](../LeanMathProofs/Batch22/ResponseCurveConstantEnvelope.lean) | Batch22 | 期刊与论文命题 | Analysis: constant profile exists for arbitrary finitely many sampled residuals with positive coefficients. | [Source](https://doi.org/10.3390/math14122209) | ✓ |
+| [ResponseCurveEmpiricalEnvelope](../LeanMathProofs/Batch22/ResponseCurveEmpiricalEnvelope.lean) | Batch22 | 期刊与论文命题 | Analysis: row-max square-root profile guarantees all normalized finite symmetric residual constraints. | [Source](https://doi.org/10.3390/math14122209) | ✓ |
+| [ResponseCurveResidualStability](../LeanMathProofs/Batch22/ResponseCurveResidualStability.lean) | Batch22 | 期刊与论文命题 | Analysis: positive-part supremum violation changes by at most twice the pointwise uniform difference; bounded nonempty residual ranges model the continuous compact-domain case. | [Source](https://doi.org/10.3390/math14122209) | ✓ |
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (7)
+## 专门公理体系专题 / Axiomatic framework studies (8)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -226,4 +229,5 @@
 | [PathEvaluationFunction](../LeanMathProofs/Batch12/PathEvaluationFunction.lean) | Batch12 | 专门公理体系专题 | Midpoint identity and decomposition into singleton scores; arbitrary convex-combination model, concrete weight list. Not claiming full affine uniqueness proof. | [Source](https://ijcai.org/Proceedings/2018/0536.pdf#page=3) | ✓ |
 | [ChepoiS3Convexity](../LeanMathProofs/Batch13/ChepoiS3Convexity.lean) | Batch13 | 专门公理体系专题 | L27: theorem exists_semispace {C : Finset (Finset α)} {A : Finset α} {x : α} (ha : A ∈ C) (hx : x ∉ A) : ∃ S, Semispace C x S ∧ A ⊆ S ; L40: theorem s3_iff_semispaces (C : Finset (… | [Source](https://arxiv.org/pdf/2405.07512) | ✓ |
 | [SimulationFunction](../LeanMathProofs/Batch13/SimulationFunction.lean) | Batch13 | 专门公理体系专题 | Nonnegative simulation score implies decrease for positive inputs; common positive distance limit impossible, unique fixed point under Z-contraction; model z(t,s)=s/2−t. | [Source](https://www.pmf.ni.ac.rs/filomat-content/2015/29%20-%206/29-6-04%20-%20498.pdf) | ✓ |
+| [HollingResponseComparison](../LeanMathProofs/Batch22/HollingResponseComparison.lean) | Batch22 | 专门公理体系专题 | Exact rational type II and III response curves on nonnegative availability, comparison for positive availability, scale and half-saturation; overrepresentation for positive availab… | [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC8422736/) | ✓ |
 
