@@ -1,10 +1,18 @@
 # 抽象代数、序与格 / Abstract algebra, orders & lattices
 
-[← All topics](README.md) · 124 modules
+[← All topics](README.md) · 135 modules
+
+<a id='competition-problem'></a>
+
+## 竞赛与公开题单 / Competition problems (1)
+
+| Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
+|---|---|---|---|---|---|
+| [COMC1999B2](../LeanMathProofs/Batch22/COMC1999B2.lean) | Batch22 | 竞赛与公开题单 | Odd bd+cd excludes a factorization x³+bx²+cx+d=(x+r)(x²+px+q) with integer coefficients. Coefficient identities reduce in ZMod 2; also direct functional-factorization theorem. | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1999-exam-en.pdf#page=2) | ✓ |
 
 <a id='journal-proposition'></a>
 
-## 期刊与论文命题 / Journal propositions (17)
+## 期刊与论文命题 / Journal propositions (27)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -25,6 +33,16 @@
 | [OrderedLeftGroupRegular](../LeanMathProofs/Batch21/OrderedLeftGroupRegular.lean) | Batch21 | 期刊与论文命题 | Partial ordered semigroup with left multiplicative monotonicity: left group (left simple and order-reflecting right cancellation) iff regular and right cancellative. Explicit inequ… | [Source](https://www.emis.de/ft/48787#page=6) | ✓ |
 | [UniUnitSemiprimeReduced](../LeanMathProofs/Batch21/UniUnitSemiprimeReduced.lean) | Batch21 | 期刊与论文命题 | Reduced iff unit-semiprime (aUa=0 implies a=0) and UNI (units commute with nilpotents). No hypothesis of pairwise unit commutation. | [Source](https://www.math.ubbcluj.ro/~mathjour/fulltext/2018-2/calugareanu.pdf#page=7) | ✓ |
 | [UnitStableRangeOneTwoGood](../LeanMathProofs/Batch21/UnitStableRangeOneTwoGood.lean) | Batch21 | 期刊与论文命题 | Identity unit stable range one iff ring is 2-good (each element sum of two units); equivalent to every unit having unit stable range one. Exact source equivalent unitizer expressio… | [Source](https://math.ubbcluj.ro/~calu/usr-c1.pdf#page=4) | ✓ |
+| [SaadZailaeeAxisCentralIdempotents](../LeanMathProofs/Batch22/SaadZailaeeAxisCentralIdempotents.lean) | Batch22 | 期刊与论文命题 | Algebra: axis-reversibility forces every idempotent central. | [Source](https://doi.org/10.3390/math14030492) | ✓ |
+| [SaadZailaeeAxisSemiReversible](../LeanMathProofs/Batch22/SaadZailaeeAxisSemiReversible.lean) | Batch22 | 期刊与论文命题 | Algebra: reversibility iff semi- and axis-reversibility. | [Source](https://doi.org/10.3390/math14030492) | ✓ |
+| [SaadZailaeeAxisWeakSemicommutative](../LeanMathProofs/Batch22/SaadZailaeeAxisWeakSemicommutative.lean) | Batch22 | 期刊与论文命题 | Algebra: axis-reversibility implies weak semicommutativity, square-zero witness. | [Source](https://doi.org/10.3390/math14030492) | ✓ |
+| [SaadZailaeeDomainInnerInverse](../LeanMathProofs/Batch22/SaadZailaeeDomainInnerInverse.lean) | Batch22 | 期刊与论文命题 | Algebra: zero-divisor-free characterization by inner inverses for all idempotent products, including zero. | [Source](https://doi.org/10.3390/math14111837) | ✓ |
+| [SaadZailaeeIdempotentCornerSemicommutativity](../LeanMathProofs/Batch22/SaadZailaeeIdempotentCornerSemicommutativity.lean) | Batch22 | 期刊与论文命题 | Algebra: idempotent corner semicommutativity. | [Source](https://doi.org/10.3390/math14111837) | ✓ |
+| [SaadZailaeeIdempotentReduction](../LeanMathProofs/Batch22/SaadZailaeeIdempotentReduction.lean) | Batch22 | 期刊与论文命题 | Algebra: i-reduced implies i-reversible, formalized for unital Lean rings; source also permits rings without identity. | [Source](https://doi.org/10.3390/math14111837) | ✓ |
+| [SaadZailaeePrimeIdempotentDomain](../LeanMathProofs/Batch22/SaadZailaeePrimeIdempotentDomain.lean) | Batch22 | 期刊与论文命题 | Algebra: prime i-semicommutative rings satisfy the i-domain condition. | [Source](https://doi.org/10.3390/math14111837) | ✓ |
+| [SaadZailaeeSemiprimeIdempotentReduction](../LeanMathProofs/Batch22/SaadZailaeeSemiprimeIdempotentReduction.lean) | Batch22 | 期刊与论文命题 | Algebra: semiprime i-semicommutative rings are i-reduced. | [Source](https://doi.org/10.3390/math14111837) | ✓ |
+| [SalimMahmoodAliInvolutionProduct](../LeanMathProofs/Batch22/SalimMahmoodAliInvolutionProduct.lean) | Batch22 | 期刊与论文命题 | Algebra: product of a weakly two-involution clean ring and a two-involution clean ring is weakly two-involution clean. | [Source](https://doi.org/10.1155/ijmm/3682352) | ✓ |
+| [SalimMahmoodAliStrongWeakTripotent](../LeanMathProofs/Batch22/SalimMahmoodAliStrongWeakTripotent.lean) | Batch22 | 期刊与论文命题 | Algebra: characteristic-three commuting weakly 2-invo-clean decomposition yields tripotence. | [Source](https://doi.org/10.1155/ijmm/3682352) | ✓ |
 
 <a id='axiom-study'></a>
 
