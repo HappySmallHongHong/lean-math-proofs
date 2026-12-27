@@ -81,6 +81,8 @@ During formalization we sometimes encounter a precisely stated mathematical erro
 | [Gao–Hou (2025), Cor.2.16](GaoHou-Corollary216.md) | Non-strict radial monotonicity does not imply the pointwise converse | Exact zero-element counterexample and valid forward implication under convexity and symmetry |
 
 | [Raţiu–Minculete (2020), Theorem 7 Eq.27](Aczel2020VarianceEndpointCorrection.md) | Endpoint observations wrongly included in nonzero gap factors / 极端点不当代入 | Counterexample (1,2), corrected weighted endpoint-excluded bound and gap identity |
+| [UKMT Hamilton 2024 Q3](UKMT-Hamilton-2024-Q3-Respondent-Count.md) | Local printed respondent count 2x+6y+10z / 解析文字笔误 | Correct count 2x+5y+11z; nonempty solution witnesses mismatch; final result unchanged |
+| [UKMT Maclaurin 2023 Q4](UKMT-Maclaurin-2023-Q4-Bead-Table.md) | Excluded table row printed (0,0,0) / 表格笔误 | Correct (0,0,30), still inadmissible; final solutions unchanged |
 
 [Verification logs and SHA-256](VERIFICATION.txt). Several notes link already-counted modules (including Batch09 CausalSite and ReferentialSuccess). The standalone companions under this directory are verified separately and not added to the repository's batch-module totals. The MA288 correction is already part of the corresponding Batch06 main module and is not counted twice. Reproduce standalone companions from the root with:
 

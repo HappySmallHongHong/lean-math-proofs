@@ -1,10 +1,10 @@
 # 离散数学、组合与图论 / Discrete mathematics, combinatorics & graph theory
 
-[← All topics](README.md) · 214 modules
+[← All topics](README.md) · 227 modules
 
 <a id='competition-problem'></a>
 
-## 竞赛与公开题单 / Competition problems (62)
+## 竞赛与公开题单 / Competition problems (66)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -70,10 +70,14 @@
 | [Galois2008Q3c](../LeanMathProofs/Batch21/Galois2008Q3c.lean) | Batch21 | 竞赛与公开题单 | Three questions, 20 students, x≥y≥z and x+y+z≥40 with x≤20. Eight disjoint exact answer-pattern populations, natural counts sum 20. Prove lower bound x+y+z−40 and attainable by set… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2008/2008GaloisContest.pdf) | ✓ |
 | [Galois2008Q4b](../LeanMathProofs/Batch21/Galois2008Q4b.lean) | Batch21 | 竞赛与公开题单 | Initial 1..10, legal choice has a distinct remaining positive divisor, forced opponent removes all remaining divisors after choosing. Enumerate all possible legal choices and termi… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2008/2008GaloisContest.pdf) | ✓ |
 | [COMC2001B2](../LeanMathProofs/Batch22/COMC2001B2.lean) | Batch22 | 竞赛与公开题单 | Legal card game moves 1..floor(n/2) removed; 1 card to move loses. Verify losing positions {1,3,7,15,31}, alternating strategy for all 1..52 via inductive game-outcome derivations;… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc2001-exam-en.pdf#page=2) | ✓ |
+| [Cayley2022Q6](../LeanMathProofs/Batch23/Cayley2022Q6.lean) | Batch23 | 竞赛与公开题单 | Exact 216 distinct ordered non-set towers, finite original state space. Each of the nine stones is a unique colour-label pair. The filter enforces no repeats and excludes both forb… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Cayley_2022_Paper-1.pdf#page=3) | ✓ |
+| [Cayley2023Q6](../LeanMathProofs/Batch23/Cayley2023Q6.lean) | Batch23 | 竞赛与公开题单 | All reachable monochromatic terminal states are blue; explicit legal trace reaches (0,13,0). No almost-sure termination claim. Each changing move flips all parities. Red and yellow… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Cayley_2023_Paper.pdf#page=3) | ✓ |
+| [Hamilton2022Q6](../LeanMathProofs/Batch23/Hamilton2022Q6.lean) | Batch23 | 竞赛与公开题单 | The set of reachable move counts is infinite iff the target is odd; exact reachable range at each positive length. The first move makes the position odd; subsequent moves are even.… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Hamilton_2022_Paper.pdf#page=3) | ✓ |
+| [Maclaurin2023Q5](../LeanMathProofs/Batch23/Maclaurin2023Q5.lean) | Batch23 | 竞赛与公开题单 | Every colour occurs exactly once in four outer corners, all distinct. For each colour, take alternating summed counts across the nine adjacent blocks. All non-corner indicators can… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Maclaurin_2023_Paper-3.pdf#page=3) | ✓ |
 
 <a id='journal-proposition'></a>
 
-## 期刊与论文命题 / Journal propositions (103)
+## 期刊与论文命题 / Journal propositions (107)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -180,10 +184,14 @@
 | [ZhangLiuSongHyperbolicForgotten](../LeanMathProofs/Batch22/ZhangLiuSongHyperbolicForgotten.lean) | Batch22 | 期刊与论文命题 | Graph analysis: comparison to forgotten Sombor index. | [Source](https://doi.org/10.3390/math14163023) | ✓ |
 | [ZhangLiuSongHyperbolicZagreb](../LeanMathProofs/Batch22/ZhangLiuSongHyperbolicZagreb.lean) | Batch22 | 期刊与论文命题 | Graph analysis: comparison to second Zagreb index. | [Source](https://doi.org/10.3390/math14163023) | ✓ |
 | [ZhangLiuSongVariableEulerSombor](../LeanMathProofs/Batch22/ZhangLiuSongVariableEulerSombor.lean) | Batch22 | 期刊与论文命题 | Graph analysis: for every nonnegative parameter, the HSO is bounded below and above by explicit multiples of the variable Euler–Sombor index; exact stated branch in ordered positiv… | [Source](https://doi.org/10.3390/math14163023) | ✓ |
+| [AlbalahiComplementaryDiminished](../LeanMathProofs/Batch23/AlbalahiComplementaryDiminished.lean) | Batch23 | 期刊与论文命题 | For 1≤a≤b≤Δ compare squares of sqrt(a²+b²)/b to 1+1/Δ² and 2; sum. Finite edge table, no structural equality claim. | [Source](https://www.dmlett.com/archive/v16/DML25_v16_pp108-115.pdf#page=6) | ✓ |
+| [AlbalahiHyperbolicSombor](../LeanMathProofs/Batch23/AlbalahiHyperbolicSombor.lean) | Batch23 | 期刊与论文命题 | For sorted positive endpoint degrees a≤b, sqrt(a²+b²)/a≥sqrt(2); equality iff a=b. Sum the inequalities; nonnegative sum of slacks zero iff every slack zero. | [Source](https://www.dmlett.com/archive/v16/DML25_v16_pp108-115.pdf#page=2) | ✓ |
+| [AlbalahiSomborDegreeBounds](../LeanMathProofs/Batch23/AlbalahiSomborDegreeBounds.lean) | Batch23 | 期刊与论文命题 | Each edge minimum lies between δ and Δ, so dividing its nonnegative Sombor contribution by Δ/a/δ gives the ordered three terms. Sum and factor constant denominators. Distinct relat… | [Source](https://www.dmlett.com/archive/v16/DML25_v16_pp108-115.pdf#page=2) | ✓ |
+| [AzariMultiplicativeSomborBounds](../LeanMathProofs/Batch23/AzariMultiplicativeSomborBounds.lean) | Batch23 | 期刊与论文命题 | Every edge term lies between sqrt(2)δ and sqrt(2)Δ by monotonicity of sqrt; product preserves bounds for nonnegative factors. Finite edge-weight table, not connected graph equality… | [Source](https://files.ele-math.com/articles/jmi-20-26.pdf#page=6) | ✓ |
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (47)
+## 专门公理体系专题 / Axiomatic framework studies (52)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -234,6 +242,11 @@
 | [RestrainedDomination](../LeanMathProofs/Batch20/RestrainedDomination.lean) | Batch20 | 专门公理体系专题 | Outside degree ≥2; degree ≤1 forces membership; triangle singleton valid, 2-vertex edge singleton invalid. Distinct from signed total and degree-equitable domination. | [Source](https://doi.org/10.1016/S0012-365X(99) | ✓ |
 | [CahitCordialLabeling](../LeanMathProofs/Batch22/CahitCordialLabeling.lean) | Batch22 | 专门公理体系专题 | Binary labels on cycle vertices; edges use xor, both count balances within one; C3 and C4 witnesses and C6 obstruction by kernel decision. | [Source](https://www.academia.edu/54739299/Cordial_Graphs_A_Weaker_Version_of_Graceful_and_Harmonious_Graphs) | ✓ |
 | [NewmanGirvanModularity](../LeanMathProofs/Batch22/NewmanGirvanModularity.lean) | Batch22 | 专门公理体系专题 | Normalized symmetric two-group mixing table; modularity equals twice determinant, sharp signed half bounds and witnesses. | [Source](https://www.bebr.ufl.edu/sites/default/files/Newman%20e%20Girvan%20%282004%29%20Finding%20and%20evaluating%20community%20structure%20in%20networks.pdf#page=7) | ✓ |
+| [DistanceMagicCycle](../LeanMathProofs/Batch23/DistanceMagicCycle.lean) | Batch23 | 专门公理体系专题 | Periodic natural label function on n-cycle, labels 1..n and injection (bijection by equal cardinality), equal sum of neighbor labels. Actual symbolic classification n=4 for n≥3, wi… | [Source](https://link.springer.com/article/10.1007/s00373-014-1455-8) | ✓ |
+| [EdgeIrregularPath](../LeanMathProofs/Batch23/EdgeIrregularPath.lean) | Batch23 | 专门公理体系专题 | Positive vertex labels 1..k, distinct sums across path edges. General n edges implies n≤2k−1 via injection, exact P4 and P5 models and obstruction. | [Source](https://doi.org/10.1016/j.amc.2014.06.028) | ✓ |
+| [GriggsYehPathLabeling](../LeanMathProofs/Batch23/GriggsYehPathLabeling.lean) | Batch23 | 专门公理体系专题 | Integral L(2,1) on finite paths, normalized labels in 0..k; exact minimum spans P4=3 and P5=4 by explicit labels and symbolic obstruction. | [Source](https://people.math.sc.edu/griggs/griggsyeh92.pdf#page=1) | ✓ |
+| [HarmoniousCycleColoring](../LeanMathProofs/Batch23/HarmoniousCycleColoring.lean) | Batch23 | 专门公理体系专题 | Proper coloring with unique unordered edge color pairs. All cycles using three colors have at most three edges (injective code), hence C4/C5 obstruction and concrete C3/C4 examples… | [Source](https://epubs.siam.org/doi/10.1137/0604032) | ✓ |
+| [IrvingManloveBColoring](../LeanMathProofs/Batch23/IrvingManloveBColoring.lean) | Batch23 | 专门公理体系专题 | Proper coloring and representative of each color adjacent to every other color; P4 uses two but cannot use three, C5 uses three but cannot use four, symbolic degree obstructions wi… | [Source](https://eprints.gla.ac.uk/12/) | ✓ |
 
 <a id='replacement'></a>
 

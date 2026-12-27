@@ -1,0 +1,8 @@
+Replacement screen: AlbalahiSomborDegreeBounds and precise Sombor vocabulary, 140214 canonical Workbook records.
+Workbook hits: 0 []
+mathlib 6305 files: 0 hits []
+compfiles 683 files: 0 hits []
+miniF2F 492 files: 0 hits []
+ProofNet 131 files: 0 hits []
+formal-science 2 files: 0 hits []
+baseline 1282 files: 2 hits [('Batch22/ZhangLiuSongHyperbolicElliptic.lean', 'g, Mathematics 2026, 3023.\nComparison to elliptic Sombor index in ordered edge coordinates. -/\ntheorem bounds {ι : Type*} (s :'), ('Batch22/ZhangLiuSongHyperbolicForgotten.lean', 'g–Liu–Song, Mathematics 2026, 3023.\nThe forgotten-Sombor sum is bounded by hyperbolic Sombor with positive endpoints. -/\ntheor')]

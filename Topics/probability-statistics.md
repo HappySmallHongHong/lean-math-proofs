@@ -1,10 +1,10 @@
 # 概率、统计与不确定性 / Probability, statistics & uncertainty
 
-[← All topics](README.md) · 112 modules
+[← All topics](README.md) · 119 modules
 
 <a id='competition-problem'></a>
 
-## 竞赛与公开题单 / Competition problems (20)
+## 竞赛与公开题单 / Competition problems (21)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -28,6 +28,7 @@
 | [Hypatia2023Q4b](../LeanMathProofs/Batch14/Hypatia2023Q4b.lean) | Batch14 | 竞赛与公开题单 | Four independent draws in 1..9 with repeated digit values allowed, as specified by the random generator; every ordered four-tuple is enumerated exactly once. Product divisibility b… | [Source](https://cemc.uwaterloo.ca/sites/default/files/documents/2023/2023HypatiaContest.html) | ✓ |
 | [COMC2015B4](../LeanMathProofs/Batch15/COMC2015B4.lean) | Batch15 | 竞赛与公开题单 | Two barn populations summing to n, chance cross-barn pair exactly 1/2, n in ⟦2000,2100⟧; iff 2025, via integer square and witness. | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc2015-official-solutions-en.pdf#page=4) | ✓ |
 | [COMC1998A7](../LeanMathProofs/Batch22/COMC1998A7.lean) | Batch22 | 竞赛与公开题单 | Random remaining three out of 10 distinct envelopes with 5 A, 3 B, 2 C. Sorted triples represent each 3-subset once; exact counts 120 and 30 one-per-type successes, probability1/4. | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1998-exam-en.pdf#page=2) | ✓ |
+| [Hamilton2022Q4](../LeanMathProofs/Batch23/Hamilton2022Q4.lean) | Batch23 | 竞赛与公开题单 | No sorted even-size marks with given exact mean, median, range. Median implies upper half ≥80, and range implies every mark ≥40, so total ≥120n, contradicting mean58 and total116n. | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Hamilton_2022_Paper.pdf#page=3) | ✓ |
 
 <a id='journal-proposition'></a>
 
@@ -53,7 +54,7 @@
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (77)
+## 专门公理体系专题 / Axiomatic framework studies (83)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -134,4 +135,10 @@
 | [RubinPoolingVariance](../LeanMathProofs/Batch22/RubinPoolingVariance.lean) | Batch22 | 专门公理体系专题 | Scalar two-imputation pooling variance; squared disagreement penalty, zero criterion and location/scale laws; example. | [Source](https://www150.statcan.gc.ca/n1/en/pub/12-001-x/1986001/article/14439-eng.pdf#page=8) | ✓ |
 | [SomersOrdinalD](../LeanMathProofs/Batch22/SomersOrdinalD.lean) | Batch22 | 专门公理体系专题 | Two by two ordinal counts, row-conditioned and column-conditioned denominators; range, order reversal and asymmetry witness. | [Source](https://doi.org/10.2307/2090408) | ✓ |
 | [WrightFixationIndex](../LeanMathProofs/Batch22/WrightFixationIndex.lean) | Batch22 | 专门公理体系专题 | Biallelic equal-weight two-population model; heterozygosity difference equals squared frequency difference divided by two; index sharp range and zero criterion. | [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC3206961/) | ✓ |
+| [ForecastSymmetricMAPE](../LeanMathProofs/Batch23/ForecastSymmetricMAPE.lean) | Batch23 | 专门公理体系专题 | Positive single-observation error 2 abs(actual−forecast)/(actual+forecast), no ×100 percent scaling; interchange symmetry, range ⟦0,2), exact strict gap for equal additive over/und… | [Source](https://doi.org/10.1016/S0169-2070(99) | ✓ |
+| [GuptaNSEDecomposition](../LeanMathProofs/Batch23/GuptaNSEDecomposition.lean) | Batch23 | 专门公理体系专题 | Standardized correlation, SD ratio and mean bias divided by observed SD; exact gap from correlation squared, equality and upper bound, negative score despite perfect correlation. A… | [Source](https://ag.purdue.edu/hydrology/wiki/environmental-informatics/modeling-resources/attachments/47221569/51249899.pdf#page=2) | ✓ |
+| [HaldaneAnscombeContinuity](../LeanMathProofs/Batch23/HaldaneAnscombeContinuity.lean) | Batch23 | 专门公理体系专题 | Symmetric 2×2 table diagonal a/off-diagonal b, positive pseudocount h generalized from half. Strict shrinkage above one for a>b>0, null preservation and finite zero-cell example. P… | [Source](https://doi.org/10.1111/j.2041-210x.2012.00250.x) | ✓ |
+| [HaldaneKosambiComposition](../LeanMathProofs/Batch23/HaldaneKosambiComposition.lean) | Batch23 | 专门公理体系专题 | Nonnegative fractions below 1/2; Haldane and Kosambi composition laws closed, explicit positive difference and example. No experimental design or empirical claim. | [Source](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EE98E88EEF1C93AB8D17A2A2E463D830/S0016672398003371a.pdf/div-class-title-three-point-linkage-analysis-in-crosses-of-allogamous-plant-species-div.pdf#page=5) | ✓ |
+| [NagelkerkeRescaledLikelihood](../LeanMathProofs/Batch23/NagelkerkeRescaledLikelihood.lean) | Batch23 | 专门公理体系专题 | Transformed likelihoods p=L0^(2/n), q=L1^(2/n), 0<p≤q≤1 and p<1; exact gap to one, range, strictly increasing in fit q, endpoint witnesses. No regression fit evaluated. | [Source](https://doi.org/10.1093/biomet/78.3.691) | ✓ |
+| [WillmottRefinedAgreement](../LeanMathProofs/Batch23/WillmottRefinedAgreement.lean) | Batch23 | 专门公理体系专题 | Piecewise refined index c=2, nonnegative total absolute error and positive observed total absolute deviation. Range (−1,1⟧, exact sign threshold, strictly decreasing in error, exam… | [Source](https://doi.org/10.1002/joc.2419) | ✓ |
 

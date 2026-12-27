@@ -1,10 +1,10 @@
 # 几何、度量与拓扑 / Geometry, metric spaces & topology
 
-[← All topics](README.md) · 217 modules
+[← All topics](README.md) · 223 modules
 
 <a id='competition-problem'></a>
 
-## 竞赛与公开题单 / Competition problems (141)
+## 竞赛与公开题单 / Competition problems (147)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -149,6 +149,12 @@
 | [COMC1999A6](../LeanMathProofs/Batch22/COMC1999A6.lean) | Batch22 | 竞赛与公开题单 | Right trapezoid circumscribed around radius2 circle; top base3, height4, bottom b, slant s. Equal tangent lengths and right triangle relation 3+b=4+s, s²=(b−3)²+16; conclude b=6 an… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1999-exam-en.pdf#page=2) | ✓ |
 | [COMC1999A7](../LeanMathProofs/Batch22/COMC1999A7.lean) | Batch22 | 竞赛与公开题单 | Sector radius r, arc length l, perimeter2r+l=12. Universal bound rl/2≤9 with equality iff r=3, explicit positive feasible pair (r,l)=(3,6). This corresponds to central angle2 radia… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1999-exam-en.pdf#page=2) | ✓ |
 | [COMC1999B3](../LeanMathProofs/Batch22/COMC1999B3.lean) | Batch22 | 竞赛与公开题单 | Right triangle hypotenuse trisection B=(0,0), P=(t,0), Q=(2t,0), C=(3t,0). AP=3, AQ=4. Right-angle and distance-square equations give AB²=12, AC²=33, BC²=45, hence exact positive s… | [Source](https://cms.math.ca/wp-content/uploads/2024/06/comc1999-exam-en.pdf#page=2) | ✓ |
+| [Cayley2023Q4](../LeanMathProofs/Batch23/Cayley2023Q4.lean) | Batch23 | 竞赛与公开题单 | Area fraction 2/n−2/n² for every integer n>1 under explicit similarity equations. Triangle cross-sections shrink linearly. Width fixes height fraction 1−1/n; rectangle area divided… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Cayley_2023_Paper.pdf#page=3) | ✓ |
+| [Hamilton2021Q4](../LeanMathProofs/Batch23/Hamilton2021Q4.lean) | Batch23 | 竞赛与公开题单 | Exact area alternatives 2 ± √3 and attainability in normalized diagonal model. The corner side fractions agree by the diagonal. The combined area fixes a quadratic in t; selecting … | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Hamilton-2021-paper.pdf#page=3) | ✓ |
+| [Hamilton2022Q5](../LeanMathProofs/Batch23/Hamilton2022Q5.lean) | Batch23 | 竞赛与公开题单 | Radius 3−√5 from distances, positive feasible in coordinate model. Tangency to vertical and horizontal sides fixes center. Distance to the third line gives 4=(3+√5)r; rationalizing… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Hamilton_2022_Paper.pdf#page=3) | ✓ |
+| [Hamilton2023Q4](../LeanMathProofs/Batch23/Hamilton2023Q4.lean) | Batch23 | 竞赛与公开题单 | PQ/PR=(PD/PB)^2 in affine parameter model; both distances use same ray scaling. Q and R lie at ray parameters 1/(1−p) and 1/p from A, P at 1. The BD parameter gives PD/PB=p/(1−p). … | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Hamilton_2023_Paper.pdf#page=3) | ✓ |
+| [Maclaurin2023Q1](../LeanMathProofs/Batch23/Maclaurin2023Q1.lean) | Batch23 | 竞赛与公开题单 | Initial height 33 cm, horizontal distance 56 cm, plank length 65 cm. Subtract the three squared-length equations to solve the two linear equations; use positive length to select 65… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Maclaurin_2023_Paper-3.pdf#page=3) | ✓ |
+| [Maclaurin2023Q3](../LeanMathProofs/Batch23/Maclaurin2023Q3.lean) | Batch23 | 竞赛与公开题单 | AX/XD=1/3, using exact tangency and diameter condition. The midpoint center height is (s+x)/2, equal to radius √(s²+(s−x)²)/2. Cancelling gives x=s/4. | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Maclaurin_2023_Paper-3.pdf#page=3) | ✓ |
 
 <a id='journal-proposition'></a>
 
