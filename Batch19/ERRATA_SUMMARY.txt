@@ -1,0 +1,1 @@
+Batch 19 contributes 60 main modules and 7 separate locally checked corrections (6 standalone Lean companions, 1 linked main proof). Cumulative correction index: 64 entries, 50 standalone companions.
