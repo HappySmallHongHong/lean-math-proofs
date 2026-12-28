@@ -1,8 +1,13 @@
 Batch 25 — independent strict per-file root replays, exact source locks.
 Lean 4.19.0 commit 6caaee842e94; Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b.
 60/60 main and 1/1 separately counted-as-companion strict EXIT=0; 156 main and 4 separate axiom reports, standard Lean axioms only or none. No sorryAx, Lean.ofReduceBool, native_decide, user-added axioms, warning/error. Actual root raw log archive SHA256 ac6bc47c4f21593ebe5a7d8c96e10b7a6f3301a6c344ada1de47a2202374f51e; source paths normalized to repo-relative below without modifying proof output.
-WHOLE-SOURCE AGGREGATE AND STANDALONE ERRATA INTEGRATED CHECK: PENDING for B25; no claim of hosted B25 success or public publication.
-Historical baseline B24 exact archive SHA a10592729da0428c10cc58c841dfe6b81b4bf89da14c3dc3d6ffa9906b219831 has hosted use evidence run 52119984957; old Lean source bytes unchanged. QualityAudit companion will be overlaid separately after independently published evidence, not included here.
+WHOLE-SOURCE AGGREGATE AND STANDALONE ERRATA INTEGRATED CHECK: PASS on exact staging source commit 628cbbd50addb6405b9c5968af2fc484e57cbfae
+Hosted workflow 52135980121, job 161213575564: https://github.com/HappySmallHongHong/lean-math-proofs/actions/runs/52135980121
+Job log reference: https://github.com/HappySmallHongHong/lean-math-proofs/actions/runs/52135980121/job/161213575564
+8116 build jobs; [8115/8116] Built LeanMathProofs; Build completed successfully. Strict standalone errata step succeeded for all 61 companions. Optional hosted item-by-item full audit skipped as selected. Actual hosted log scan: 3559 standard-axiom reports + 423 no-axiom reports, zero warning/error/sorryAx/nonstandard dependencies; Coons companion four reports present. Actual independent incoming strict files: 61 exit 0 and 160 reports as below.
+Two attempted local whole-source builds were interrupted by execution-environment disconnects (the second reached 844/1462 main modules without observed warnings or errors). Neither attempt produced a successful cumulative build or completed standalone-check exit, so neither is claimed as a verification pass; the subsequent exact hosted run is the cumulative verification evidence.
+The five evidence documents only were updated after the exact source run; no statement of a later main-branch run.
+Historical baseline B24 exact archive SHA a10592729da0428c10cc58c841dfe6b81b4bf89da14c3dc3d6ffa9906b219831 has hosted use evidence run 52119984957; old Lean source bytes unchanged. The separately strict-checked QualityAudit auxiliary proof and its records were already preserved exactly in the staging branch from public main commit 280df86164e80e66fdbc79738bd735a07b2f70c1. They are outside the main and correction counts.
 
 6471a17083619b68515ca6664a2f5682bf6522a948db3ac5d4092e8656946b8e  LeanMathProofs/Batch25/AitkenDeltaSquared.lean
 'Batch25.AitkenDeltaSquared.geometric_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
