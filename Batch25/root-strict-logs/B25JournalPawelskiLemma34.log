@@ -1,0 +1,4 @@
+5b7b5b942779c5ab558c15701521a2a78d65510434641c7ae5bfc819dcf1508c  LeanMathProofs/Batch25/B25JournalPawelskiLemma34.lean
+'B25JournalPawelskiLemma34.insert_linked' depends on axioms: [propext, Quot.sound]
+'B25JournalPawelskiLemma34.maximal_linked_characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

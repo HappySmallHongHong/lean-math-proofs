@@ -1,0 +1,100 @@
+Lean 4.19.0; mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b. Actual lake env lean -DwarningAsError=true per exact file; LEAN_NUM_THREADS=1.
+20/20 EXIT0; 58 theorem audits.
+
+UKMTJMO2019B1 EXIT=0 SHA256 882a159d608512a204873f51c6eda6d10bb53a3c8029b76e0e3653b3cda75e31
+'UKMTJMO2019B1.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2019B1.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UKMTJMO2019B2 EXIT=0 SHA256 f48a86467f220c545db0a17e8a9f1e37e2e39a7d1bdce6ff8229ff5d344eb9b5
+'UKMTJMO2019B2.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2019B2.attainable' depends on axioms: [propext]
+'UKMTJMO2019B2.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UKMTJMO2019B5 EXIT=0 SHA256 fe6fc344793b79c58f442081e62f2b213f64f29ca66a45cd4566e61cd85c88ba
+'UKMTJMO2019B5.membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2019B5.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2019B5.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UKMTJMO2021B1 EXIT=0 SHA256 230a638f9c5641bccb720afaea9ac54a96f763417ee3bddcffae4bb1b17c8177
+'UKMTJMO2021B1.square2_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2021B1.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2021B1.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UKMTJMO2021B4 EXIT=0 SHA256 10fbdd777ee0051614b828530923a79154cd436d1aa500a633fb5d142875d426
+'UKMTJMO2021B4.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2021B4.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UKMTJMO2021B5 EXIT=0 SHA256 6766887fd5a1bee2a5b8fa33a693eb6855dd74e3735d9918f49f8d72bd5cee4d
+'UKMTJMO2021B5.eighth' depends on axioms: [propext, Quot.sound]
+'UKMTJMO2021B5.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2021B5.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2021B5.attained' does not depend on any axioms
+
+UKMTJMO2022B2 EXIT=0 SHA256 8006919a9d1230486cb7c0c4cbdf0ffa943703b648745269d6a45521a3d07f97
+'UKMTJMO2022B2.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2022B2.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UKMTJMO2023B5 EXIT=0 SHA256 f91b83d194270abe8c90c9d9e6000a1f1b834de43f110bc0886b7cfc7ccf438f
+'UKMTJMO2023B5.finite_classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2023B5.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2023B5.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UKMTJMO2023B6 EXIT=0 SHA256 ce6bc2890945d2b8b12d97309b01faa3b352ee289c623d5f0bbea3cfaf2c0620
+'UKMTJMO2023B6.membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2023B6.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2023B6.sanity' depends on axioms: [propext]
+
+UKMTJMO2024B3 EXIT=0 SHA256 03d01822e47c04578ef72513ec83abb7a82747d0e96d2b585fc3b1aca58cb752
+'UKMTJMO2024B3.min_bound' depends on axioms: [propext, Quot.sound]
+'UKMTJMO2024B3.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UKMTJMO2024B4 EXIT=0 SHA256 547f4ce3b302b572bc2ae667645666d78b77dd62b4fcd64fdca244e7e2246db0
+'UKMTJMO2024B4.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2024B4.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2024B4.attained' does not depend on any axioms
+
+UKMTJMO2024B6 EXIT=0 SHA256 c33f9e2df0068271e6949a0c3bf7bb05a30174907daecf27b229cf097facadec
+'UKMTJMO2024B6.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2024B6.mirror_good' depends on axioms: [propext, Quot.sound]
+'UKMTJMO2024B6.block_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2024B6.block_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2024B6.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UKMTJMO2025Q1 EXIT=0 SHA256 886ba47be1712e50a86ac58dec663238629b2264d18c9f7cebcbcd3a803679f7
+'UKMTJMO2025Q1.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2025Q1.sanity' does not depend on any axioms
+
+UKMTJMO2025Q2 EXIT=0 SHA256 1dd75cf1a0f5f3049f374884c98bb8f5c9298e48419be83a457a6a7ad5edde7d
+'UKMTJMO2025Q2.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2025Q2.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UKMTJMO2025Q4 EXIT=0 SHA256 d8b1e8b4e9dff296302611ab6d013157f0d08b2b918b1b6c3ff4b909202ef7e8
+'UKMTJMO2025Q4.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2025Q4.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UKMTJMO2025Q6 EXIT=0 SHA256 f6c847bf87c382d9b915a595034519234281e4af205c7dbe6b13c6acb6a7cecb
+'UKMTJMO2025Q6.finite_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2025Q6.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2025Q6.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UKMTJMO2026Q1 EXIT=0 SHA256 89ba9e5680f869b247a427043c69e035cc3a04652876b6289ead72582745b7fb
+'UKMTJMO2026Q1.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2026Q1.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UKMTJMO2026Q3 EXIT=0 SHA256 7712d27a24c62746a0096015ca2b158123f634a3f667125f6d8577e2eeda61ef
+'UKMTJMO2026Q3.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2026Q3.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2026Q3.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UKMTJMO2026Q4 EXIT=0 SHA256 bbdb5e7563b39e65bb3213d49e5a60d6a852d25090b6890e9c44f788ddc2463a
+'UKMTJMO2026Q4.membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2026Q4.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2026Q4.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UKMTJMO2026Q6 EXIT=0 SHA256 71dc492e5ecf6abe36ac28f79f36c38bbe341f1a59e7417c0fd83ecbf89460e4
+'UKMTJMO2026Q6.pattern_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2026Q6.two_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2026Q6.first_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2026Q6.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2026Q6.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2026Q6.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]

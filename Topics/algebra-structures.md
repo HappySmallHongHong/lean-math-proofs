@@ -1,6 +1,6 @@
 # 抽象代数、序与格 / Abstract algebra, orders & lattices
 
-[← All topics](README.md) · 138 modules
+[← All topics](README.md) · 140 modules
 
 <a id='competition-problem'></a>
 
@@ -12,7 +12,7 @@
 
 <a id='journal-proposition'></a>
 
-## 期刊与论文命题 / Journal propositions (30)
+## 期刊与论文命题 / Journal propositions (32)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -46,6 +46,8 @@
 | [AffineFixedDivisorInvolution](../LeanMathProofs/Batch24/AffineFixedDivisorInvolution.lean) | Batch24 | 期刊与论文命题 | Write n=d e; the condition n ∣ (a−1)d becomes e ∣ a−1 by cancellation. Complementary divisors are positive, divide n, and taking the complement twice recovers d. This supplies the … | [Source](https://math.colgate.edu/~integers/aa143/aa143.pdf#page=7) | ✓ |
 | [ArithmeticProgressionPolynomial](../LeanMathProofs/Batch24/ArithmeticProgressionPolynomial.lean) | Batch24 | 期刊与论文命题 | Use Horner recursion A_(m+1)=x A_m + a+(m+1)d. Multiplication by (x−1)² cancels interior second differences and leaves four endpoint terms. If A_m(z)=0 or z=1, factor z^(m+1) and d… | [Source](https://math.colgate.edu/~integers/aa92/aa92.pdf#page=3) | ✓ |
 | [MaxMinGeneralizedEigenspace](../LeanMathProofs/Batch24/MaxMinGeneralizedEigenspace.lean) | Batch24 | 期刊与论文命题 | Since max(s_i,s_j)+min(s_i,s_j)=s_i+s_j, each row sum applied to v is s_i Σv_j+Σs_j v_j. Two distinct s_i force both sums zero; the converse is immediate. Exact characterization of… | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Tossavainen/tossa12.pdf#page=3) | ✓ |
+| [B25JournalPawelskiLemma34](../LeanMathProofs/Batch25/B25JournalPawelskiLemma34.lean) | Batch25 | 期刊与论文命题 | Lemmas 3 and 4 jointly: maximal linked iff upset with exactly one of complementary pair. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Pawelski/pawelski22.pdf#page=4) | ✓ |
+| [B25JournalTaProp22](../LeanMathProofs/Batch25/B25JournalTaProp22.lean) | Batch25 | 期刊与论文命题 | Conjugacy-orbit criterion in affine semidirect product, via unit scaling and multiple of 1−u. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Ta/ta3.pdf#page=7) | ✓ |
 
 <a id='axiom-study'></a>
 

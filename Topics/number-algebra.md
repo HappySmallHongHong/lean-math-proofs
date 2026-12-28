@@ -1,10 +1,10 @@
 # 数论与初等代数 / Number theory & elementary algebra
 
-[← All topics](README.md) · 318 modules
+[← All topics](README.md) · 342 modules
 
 <a id='competition-problem'></a>
 
-## 竞赛与公开题单 / Competition problems (225)
+## 竞赛与公开题单 / Competition problems (237)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -233,10 +233,22 @@
 | [Hamilton2026Q5](../LeanMathProofs/Batch24/Hamilton2026Q5.lean) | Batch24 | 竞赛与公开题单 | Only x=20,a=25,b=24; fractions are 4/5 and 6/5. Cross-multiply, subtract equations to get a=x+5 and ab=x(x+10); hence a(a−b)=25. Since a>5, a=25 then solve. | [Source](https://ukmt.org.uk/wp-content/uploads/2026/03/Hamilton_Paper_2026.pdf#page=3) | ✓ |
 | [Maclaurin2024Q1](../LeanMathProofs/Batch24/Maclaurin2024Q1.lean) | Batch24 | 竞赛与公开题单 | t=12 minutes, remaining distance d=4 km. Cross-multiply predictions, eliminate d using the fact t>0 and t+36>0, factor into (t−12)²=0. | [Source](https://ukmt.org.uk/wp-content/uploads/2024/03/Maclaurin-Mathematical-Olympiad-2024-Question-Paper-1.pdf#page=3) | ✓ |
 | [Maclaurin2025Q5](../LeanMathProofs/Batch24/Maclaurin2025Q5.lean) | Batch24 | 竞赛与公开题单 | Maximum m+n=115 at (45,70). Write n+20=pm, m+25=qn with p,q≥1; then 45=(p−1)m+(q−1)n. If both ≥2, m+n≤45; otherwise one factor equal 1 gives bound and witness. | [Source](https://ukmt.org.uk/wp-content/uploads/2025/03/Maclaurin_2025_Paper.pdf#page=3) | ✓ |
+| [UKMTJMO2019B1](../LeanMathProofs/Batch25/UKMTJMO2019B1.lean) | Batch25 | 竞赛与公开题单 | Four distinct decimal digits J,M,O,I, with J,I nonzero, and JMO added three times equals IMO. Result: Exact digit quadruples (1,5,0,4) and (2,5,0,7).. Mathematical model as stated;… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/jmo-2019-q.pdf#page=3) | ✓ |
+| [UKMTJMO2019B2](../LeanMathProofs/Batch25/UKMTJMO2019B2.lean) | Batch25 | 竞赛与公开题单 | Positive integer K such that 8000K is a perfect square. Result: Minimum K=5, with square 200².. Mathematical model as stated; ordinary geometry interpretation where applicable. All… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/jmo-2019-q.pdf#page=3) | ✓ |
+| [UKMTJMO2021B1](../LeanMathProofs/Batch25/UKMTJMO2021B1.lean) | Batch25 | 竞赛与公开题单 | 2×2 crossnumber: across top is a two-digit prime, other three across/down readings are two-digit perfect squares. No reading has leading zero. Result: Unique grid 83 over 16 (down … | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/JMO_2021-question-paper-1.pdf#page=3) | ✓ |
+| [UKMTJMO2021B4](../LeanMathProofs/Batch25/UKMTJMO2021B4.lean) | Batch25 | 竞赛与公开题单 | Different nonzero digits A,B,C satisfy ABC+BCA+CAB=ABBC. Result: Unique digits (1,9,8), corresponding to 198+981+819=1998.. Mathematical model as stated; ordinary geometry interpre… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/JMO_2021-question-paper-1.pdf#page=3) | ✓ |
+| [UKMTJMO2021B5](../LeanMathProofs/Batch25/UKMTJMO2021B5.lean) | Batch25 | 竞赛与公开题单 | Positive integer Fibonacci-type sequence with first two terms a,b; eighth term 400. Result: Exactly (a,b)=(11,24),(24,16),(37,8); smallest third term 35.. Mathematical model as sta… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/JMO_2021-question-paper-1.pdf#page=3) | ✓ |
+| [UKMTJMO2023B5](../LeanMathProofs/Batch25/UKMTJMO2023B5.lean) | Batch25 | 竞赛与公开题单 | Decimal eleven-digit number A123456789B with A 1..9, B 0..9. Exactly eight divisibility tests by integers 1..9 succeed. Result: Unique outer digit pair A=3,B=6, number 31234567896.… | [Source](https://ukmt.org.uk/wp-content/uploads/2023/08/Junior-Mathematical-Olympiad-2023-Paper-2.pdf#page=3) | ✓ |
+| [UKMTJMO2024B4](../LeanMathProofs/Batch25/UKMTJMO2024B4.lean) | Batch25 | 竞赛与公开题单 | Piggy bank with x pound coins and y pennies, at least one coin; swapping counts halves the total value. Result: All solutions x=199k,y=98k for integer k≥1; least amount 19998 pence… | [Source](https://ukmt.org.uk/wp-content/uploads/2024/06/JMO-2024-Questions.pdf#page=3) | ✓ |
+| [UKMTJMO2025Q2](../LeanMathProofs/Batch25/UKMTJMO2025Q2.lean) | Batch25 | 竞赛与公开题单 | Four nonzero decimal digits a,b,c,d. a=2c and d=3b; the numeral is divisible by9. Result: Unique code 4329, digits 4,3,2,9.. Mathematical model as stated; ordinary geometry interpr… | [Source](https://ukmt.org.uk/wp-content/uploads/2025/06/JMO-2025-Paper.pdf#page=2) | ✓ |
+| [UKMTJMO2025Q4](../LeanMathProofs/Batch25/UKMTJMO2025Q4.lean) | Batch25 | 竞赛与公开题单 | Five positive integers a,a+6,a+12,a+18,a+24 all prime. Result: Exactly a=5.. Mathematical model as stated; ordinary geometry interpretation where applicable. All bounds/witnesses c… | [Source](https://ukmt.org.uk/wp-content/uploads/2025/06/JMO-2025-Paper.pdf#page=2) | ✓ |
+| [UKMTJMO2025Q6](../LeanMathProofs/Batch25/UKMTJMO2025Q6.lean) | Batch25 | 竞赛与公开题单 | Sum of positive divisors of n, with n>2025; find the first odd divisor sum. Result: Minimum n=2048, whose positive divisors sum to4095.. Mathematical model as stated; ordinary geom… | [Source](https://ukmt.org.uk/wp-content/uploads/2025/06/JMO-2025-Paper.pdf#page=3) | ✓ |
+| [UKMTJMO2026Q1](../LeanMathProofs/Batch25/UKMTJMO2026Q1.lean) | Batch25 | 竞赛与公开题单 | Displayed word-sum YUMS+YUM=2026, all four letters decimal digits (source does not require distinctness). Result: Unique digits (1,8,4,2).. Mathematical model as stated; ordinary g… | [Source](https://ukmt.org.uk/wp-content/uploads/2026/06/JMO_Paper_2026-2.pdf#page=2) | ✓ |
+| [UKMTJMO2026Q3](../LeanMathProofs/Batch25/UKMTJMO2026Q3.lean) | Batch25 | 竞赛与公开题单 | Two piles x,y of coins; first transfer3 from y to x then half of x to y; reverse roles next night; exact integral half transfers and final original counts. Result: All admissible i… | [Source](https://ukmt.org.uk/wp-content/uploads/2026/06/JMO_Paper_2026-2.pdf#page=2) | ✓ |
 
 <a id='journal-proposition'></a>
 
-## 期刊与论文命题 / Journal propositions (93)
+## 期刊与论文命题 / Journal propositions (105)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -333,4 +345,16 @@
 | [ThirdOrderNullDivisors](../LeanMathProofs/Batch24/ThirdOrderNullDivisors.lean) | Batch24 | 期刊与论文命题 | Assume p divides P₂,P₃ but not T₁ or P₁T₂. Modulo p the recurrence reduces to T_(k+3)≡P₁T_(k+2). If p divides a later term, primality forces division of P₁ or previous term, contra… | [Source](https://math.colgate.edu/~integers/aa130/aa130.pdf#page=4) | ✓ |
 | [ValuationOneLiftUnique](../LeanMathProofs/Batch24/ValuationOneLiftUnique.lean) | Batch24 | 期刊与论文命题 | Prove exact polynomial Taylor expansion g(r+h)=g(r)+h g′(r)+h² q by polynomial induction. For h=p k with g(r) divisible by p, two lifts divisible by p² imply p divides (u−v)g′(r). … | [Source](https://math.colgate.edu/~integers/aa82/aa82.pdf#page=8) | ✓ |
 | [WeightedFibonacciLucasAddition](../LeanMathProofs/Batch24/WeightedFibonacciLucasAddition.lean) | Batch24 | 期刊与论文命题 | Expand two Binet powers to prove 2F_(m+n)=F_m L_n+L_m F_n. Reflect i↦n−i in the weighted sum with symmetric weights T. Add the equal reflected sum, apply the first identity pointwi… | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Perminova/perm3.pdf#page=6) | ✓ |
+| [B25JournalBradshawProp2](../LeanMathProofs/Batch25/B25JournalBradshawProp2.lean) | Batch25 | 期刊与论文命题 | Positive commuting argument is odd; arithmetic derivative characterized by Leibniz rule and prime values. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Bradshaw/bradshaw3.pdf#page=5) | ✓ |
+| [B25JournalBradshawProp8and10](../LeanMathProofs/Batch25/B25JournalBradshawProp8and10.lean) | Batch25 | 期刊与论文命题 | Full product and factor residue constraints from Propositions 8 and 10 (pages 9 and 10). | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Bradshaw/bradshaw3.pdf#page=9) | ✓ |
+| [B25JournalCoonsLemma39](../LeanMathProofs/Batch25/B25JournalCoonsLemma39.lean) | Batch25 | 期刊与论文命题 | Full integer-entry matrix characterization and both eigenvalues; characteristic roots exhausted. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Coons/coons6.pdf#page=19) | ✓ |
+| [B25JournalOrozTheorem5](../LeanMathProofs/Batch25/B25JournalOrozTheorem5.lean) | Batch25 | 期刊与论文命题 | Weighted sum of Lucas cubic terms equals squared Lucas triangular number; s≠0. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Orozco/oroz2.pdf#page=9) | ✓ |
+| [B25JournalParkLemma2](../LeanMathProofs/Batch25/B25JournalParkLemma2.lean) | Batch25 | 期刊与论文命题 | First 21 positive values in nonzero f(2) case, under exact multiplicativity and T2 additivity. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Park/park10.pdf#page=3) | ✓ |
+| [B25JournalPrunescuLemma7](../LeanMathProofs/Batch25/B25JournalPrunescuLemma7.lean) | Batch25 | 期刊与论文命题 | Two-case modular extraction lemma; B24 ArithmeticGCDRemainder was B≡1 special case from a different paper. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Prunescu/prunescu3.pdf#page=4) | ✓ |
+| [B25JournalSchwabCor11](../LeanMathProofs/Batch25/B25JournalSchwabCor11.lean) | Batch25 | 期刊与论文命题 | Full product identity for weighted even-indexed generalized Fibonacci sum. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Schwab/schwab3.pdf#page=12) | ✓ |
+| [B25JournalSchwabCor4](../LeanMathProofs/Batch25/B25JournalSchwabCor4.lean) | Batch25 | 期刊与论文命题 | Full discriminant identity for generalized Fibonacci and Lucas numbers. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Schwab/schwab3.pdf#page=7) | ✓ |
+| [B25JournalSchwabTheorem10a](../LeanMathProofs/Batch25/B25JournalSchwabTheorem10a.lean) | Batch25 | 期刊与论文命题 | Both identities of Theorem 10(a), cross-multiplied by nonzero discriminant. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Schwab/schwab3.pdf#page=11) | ✓ |
+| [B25JournalSchwabTheorem12](../LeanMathProofs/Batch25/B25JournalSchwabTheorem12.lean) | Batch25 | 期刊与论文命题 | Full geometric convolution identity; zero-based sum reindexes i=1..n. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Schwab/schwab3.pdf#page=13) | ✓ |
+| [B25JournalSchwabTheorem5a](../LeanMathProofs/Batch25/B25JournalSchwabTheorem5a.lean) | Batch25 | 期刊与论文命题 | Both identities of Theorem 5(a), odd and even weighted Lucas sums. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Schwab/schwab3.pdf#page=8) | ✓ |
+| [B25JournalShakovLemma5](../LeanMathProofs/Batch25/B25JournalShakovLemma5.lean) | Batch25 | 期刊与论文命题 | Full integer pair tree invariant under exact printed edges; positive first component, nonnegative second, divisibility. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Shakov/shakov5.pdf#page=3) | ✓ |
 

@@ -1,0 +1,7 @@
+c33f9e2df0068271e6949a0c3bf7bb05a30174907daecf27b229cf097facadec  LeanMathProofs/Batch25/UKMTJMO2024B6.lean
+'UKMTJMO2024B6.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2024B6.mirror_good' depends on axioms: [propext, Quot.sound]
+'UKMTJMO2024B6.block_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2024B6.block_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2024B6.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

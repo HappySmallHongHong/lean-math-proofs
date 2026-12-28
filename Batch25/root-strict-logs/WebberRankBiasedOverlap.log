@@ -1,0 +1,6 @@
+b07f08346e46e3a25bd915c7e3489f63c978309cd87f1c8588f74190cf3a78d6  LeanMathProofs/Batch25/WebberRankBiasedOverlap.lean
+'Batch25.WebberRankBiasedOverlap.valid_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.WebberRankBiasedOverlap.nested_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.WebberRankBiasedOverlap.exact_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.WebberRankBiasedOverlap.nondegenerate_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

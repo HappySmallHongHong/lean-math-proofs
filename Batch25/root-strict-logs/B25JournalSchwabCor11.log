@@ -1,0 +1,5 @@
+b13e38b1ed9a86e456fd0b1d0c6289e3648be3fcdbbfc406ac55e6e1bb5d166a  LeanMathProofs/Batch25/B25JournalSchwabCor11.lean
+'B25JournalSchwabCor11.addition_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B25JournalSchwabCor11.wsum_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B25JournalSchwabCor11.weighted_fibonacci_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

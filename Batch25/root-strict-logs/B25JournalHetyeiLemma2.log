@@ -1,0 +1,3 @@
+5d7b5e4a4b9ac02bc096cc01e266ba8f60dcc3101a3ce9d4161c4d29ff2cda2e  LeanMathProofs/Batch25/B25JournalHetyeiLemma2.lean
+'B25JournalHetyeiLemma2.reduced_unicellular_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

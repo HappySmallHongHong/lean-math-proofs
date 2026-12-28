@@ -1,0 +1,5 @@
+065f940d5e641e0a92fe7f5b55f28b22fb4e06c46ef6164e3561edd44b9bec4e  LeanMathProofs/Batch25/HuntingtonHillPriority.lean
+'Batch25.HuntingtonHillPriority.priority_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.HuntingtonHillPriority.strict_priority_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.HuntingtonHillPriority.seat_reversal_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,2 @@
+'Batch25.AitkenDeltaSquared.geometric_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.AitkenDeltaSquared.non_geometric_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]

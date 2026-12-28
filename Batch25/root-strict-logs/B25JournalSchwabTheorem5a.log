@@ -1,0 +1,5 @@
+54cde91b5ad9e089af95491270903c1efe9f9d71c511b8482ea47abd654fe690  LeanMathProofs/Batch25/B25JournalSchwabTheorem5a.lean
+'B25JournalSchwabTheorem5a.lucas_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B25JournalSchwabTheorem5a.wsum_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B25JournalSchwabTheorem5a.weighted_lucas_even_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

@@ -1,0 +1,6 @@
+6766887fd5a1bee2a5b8fa33a693eb6855dd74e3735d9918f49f8d72bd5cee4d  LeanMathProofs/Batch25/UKMTJMO2021B5.lean
+'UKMTJMO2021B5.eighth' depends on axioms: [propext, Quot.sound]
+'UKMTJMO2021B5.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2021B5.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2021B5.attained' does not depend on any axioms
+EXIT=0

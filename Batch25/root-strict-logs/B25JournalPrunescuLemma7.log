@@ -1,0 +1,3 @@
+243ffe3ad1741647bd3678ba5b28e13c1ffe516b55ee690e98cf2bbffbdd448c  LeanMathProofs/Batch25/B25JournalPrunescuLemma7.lean
+'B25JournalPrunescuLemma7.modular_remainder_extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

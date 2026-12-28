@@ -1,10 +1,18 @@
 # 逻辑、信息与计算 / Logic, information & computation
 
-[← All topics](README.md) · 46 modules
+[← All topics](README.md) · 48 modules
+
+<a id='journal-proposition'></a>
+
+## 期刊与论文命题 / Journal propositions (1)
+
+| Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
+|---|---|---|---|---|---|
+| [B25JournalPawelskiLemma17](../LeanMathProofs/Batch25/B25JournalPawelskiLemma17.lean) | Batch25 | 期刊与论文命题 | For odd n, invariant self-dual monotone Boolean function for every permutation; subset representation and majority witness. | [Source](https://cs.uwaterloo.ca/journals/JIS/VOL28/Pawelski/pawelski22.pdf#page=14) | ✓ |
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (46)
+## 专门公理体系专题 / Axiomatic framework studies (47)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -54,4 +62,5 @@
 | [AIFSKnowledgeMeasure](../LeanMathProofs/Batch16/AIFSKnowledgeMeasure.lean) | Batch16 | 专门公理体系专题 | `canonicalFeatures`, `determinedByFeatures`, `canonicalScore` prove feature factorization and canonical representative for every such measure. `model` uses max membership/nonmember… | [Source](https://www.mdpi.com/1099-4300/20/12/981) | ✓ |
 | [FalmagneSurmiseSystem](../LeanMathProofs/Batch16/FalmagneSurmiseSystem.lean) | Batch16 | 专门公理体系专题 | `emptyState`, `unionState`, `univState`, `clauseState`, `recover` show induced knowledge space and recover every clause exactly as minimal state containing its question. Model with… | [Source](https://www.stat.cmu.edu/~brian/nynke/726-2021/project%20HCI%20Prereqs%20%28Elaine%2C%20Smeet%20%26%20Zhou%29/2021-02-23/Falmagne90.pdf#page=7) | ✓ |
 | [VariablePrecisionRoughSets](../LeanMathProofs/Batch21/VariablePrecisionRoughSets.lean) | Batch21 | 专门公理体系专题 | Lower⊆upper, increasing beta expands lower and contracts upper; lower need not lie in the original target (one three-object granule, two also in target). Unlike earlier exact cover… | [Source](https://doi.org/10.1016/0022-0000(93) | ✓ |
+| [WebberRankBiasedOverlap](../LeanMathProofs/Batch25/WebberRankBiasedOverlap.lean) | Batch25 | 专门公理体系专题 | Zero-index shift of geometric weighted sum with agreement values ⟦0,1⟧. Source infinite RBO uses 0<p<1; p=0/1 in Lean are finite-prefix arithmetic extensions only, p=1 is not a nor… | [Source](https://codalism.com/research/papers/wmz10_tois.pdf#page=16) | ✓ |
 

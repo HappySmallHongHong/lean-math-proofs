@@ -1,0 +1,3 @@
+17ecb26f13e620d934e472c2aa870534fc097d11adc4c7c9dff6fd1cd709a7b9  LeanMathProofs/Batch25/B25JournalTaProp22.lean
+'B25JournalTaProp22.affine_conjugacy_orbit' depends on axioms: [propext, Quot.sound]
+EXIT=0

@@ -1,0 +1,3 @@
+'B25JournalSchwabTheorem5a.lucas_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B25JournalSchwabTheorem5a.wsum_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B25JournalSchwabTheorem5a.weighted_lucas_even_odd' depends on axioms: [propext, Classical.choice, Quot.sound]

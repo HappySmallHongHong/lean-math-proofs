@@ -2,17 +2,17 @@
 
 The machine-readable [CATALOG.csv](CATALOG.csv) is the master register of all main Lean modules. It contains one row per actual file, not one row per helper theorem. Historical checked modules with an overlapping public prior statement remain documented and excluded from the stricter count. Separately checked corrections are indexed in [Errata](Errata/README.md).
 
-## Current verified baseline / 当前已核验基线
+## Current verified source baseline / 当前已验证源码基线
 
-Batch 01–24: **1402** actual main modules, **1400** qualifying candidates under bounded public prior-formalization screening, **2** historical excluded records. All 1402 source SHA-256 hashes agree with their recorded batch verification hashes; all 1402 have specific primary-source records and formal targets, and all are included in the aggregate import. Batch 24 contributes 60 strict individually checked main modules and 1 separate independently checked local correction; Batch 24 exact-source whole integration and strict standalone errata passed [run 52119984957](https://github.com/HappySmallHongHong/lean-math-proofs/actions/runs/52119984957); Batch 23 final evidence incorporated and public main CI passed [run 52115895237](https://github.com/HappySmallHongHong/lean-math-proofs/actions/runs/52115895237). Cumulative correction index: 74 entries, 60 standalone companions. These are not counted twice.
+Batch 01–25: **1462** actual individually checked main modules, **1460** qualifying candidates under bounded public prior-formalization screening, **2** historical excluded records. All 1462 source SHA-256 hashes agree with batch verification records, all 1462 have specific primary-source records and formal targets, and all are included in the aggregate import. Batch 25's 60 main modules plus 1 known correction companion separately passed exact root strict verification. **Batch 25 exact-source whole integrated verification passed** [hosted run 52135980121](https://github.com/HappySmallHongHong/lean-math-proofs/actions/runs/52135980121) at `628cbbd50addb6405b9c5968af2fc484e57cbfae` (8116 build jobs and all 61 standalone errata). The final archive changes only verification evidence documents after that run; this does not assert a later main-branch check. Prior Batch 24 exact-source whole integration and all 60 old standalone errata passed [run 52119984957](https://github.com/HappySmallHongHong/lean-math-proofs/actions/runs/52119984957); old Lean bytes unchanged; the separate QualityAudit proof and records remain outside the main and correction counts. Cumulative correction index: 75 entries, 61 standalone companions (including one known Coons typo previously noticed in source proof/ATLAS); none counted twice.
 
 | Category | Actual modules |
 |---|---:|
-| Competition / published problems | 480 |
-| Journal mathematical propositions | 460 |
-| Specialized axiomatic-system studies | 460 |
+| Competition / published problems | 500 |
+| Journal mathematical propositions | 480 |
+| Specialized axiomatic-system studies / mathematical frameworks | 480 |
 | Replacement modules after stricter rescreen | 2 |
-| All main modules | 1402 |
+| All main modules | 1462 |
 
 The two replaced historical learning records are excluded from the qualifying count, so the two replacements do not double-count a target. The ordinary category counts include these historical checked files. See [previous recheck](Batch02/Batch01NoveltyRecheck.md) and [Batch 04 update](Batch04/PRIOR_ART_UPDATE.md).
 

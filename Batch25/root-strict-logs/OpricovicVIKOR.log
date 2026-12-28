@@ -1,0 +1,4 @@
+2c00bf32655328f416f9b3aaa3e104e98e5a6cc6df9eb866af0b05e80884523a  LeanMathProofs/Batch25/OpricovicVIKOR.lean
+'Batch25.OpricovicVIKOR.rank_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch25.OpricovicVIKOR.normalized_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

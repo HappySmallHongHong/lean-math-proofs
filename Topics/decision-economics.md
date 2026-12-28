@@ -1,6 +1,6 @@
 # 决策、经济与社会数学 / Decision, economics & social mathematics
 
-[← All topics](README.md) · 89 modules
+[← All topics](README.md) · 93 modules
 
 <a id='journal-proposition'></a>
 
@@ -13,7 +13,7 @@
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (87)
+## 专门公理体系专题 / Axiomatic framework studies (91)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -104,4 +104,8 @@
 | [SamuelsonMultiplierAccelerator](../LeanMathProofs/Batch24/SamuelsonMultiplierAccelerator.lean) | Batch24 | 专门公理体系专题 | Constant autonomous expenditure, lagged consumption and accelerator on consumption changes. Stationary level, exact homogeneous recentering, characteristic-root geometric mode and … | [Source](https://doi.org/10.2307/1927758) | ✓ |
 | [ToneSlackBasedScore](../LeanMathProofs/Batch24/ToneSlackBasedScore.lean) | Batch24 | 专门公理体系专题 | Non-oriented SBM score with two normalized input and output slacks. Range ⟦0,1⟧, unity iff all slacks zero, strict monotonicity in one input slack and in output slack when numerato… | [Source](https://doi.org/10.1016/S0377-2217(99) | ✓ |
 | [ZengaThreeIncomeCurve](../LeanMathProofs/Batch24/ZengaThreeIncomeCurve.lean) | Batch24 | 专门公理体系专题 | Three ordered equally weighted nonnegative observations with positive maximum. Both interior rank-split curve ordinates, range ⟦0,1⟧, exact decline under positive common translatio… | [Source](https://boa.unimib.it/handle/10281/4119) | ✓ |
+| [GatelyDisruption](../LeanMathProofs/Batch25/GatelyDisruption.lean) | Batch25 | 专门公理体系专题 | Three-player real payoff model: singleton worth s_i, marginal gap g_i=M_i−s_i>0, total V>Σs_i, t=(V−Σs_i)/Σg_i. Formula yields efficiency, equal two propensities (the symmetric for… | [Source](https://arxiv.org/pdf/1901.01485#page=4) | ✓ |
+| [HuntingtonHillPriority](../LeanMathProofs/Batch25/HuntingtonHillPriority.lean) | Batch25 | 专门公理体系专题 | Squared priority p²/(n(n+1)) uses current seat count n>0, comparison by cross multiplication and strict decay for p>0. Positive population witness priority reversal after increasin… | [Source](https://www.census.gov/topics/public-sector/congressional-apportionment/about/computing.html) | ✓ |
+| [JainFairness](../LeanMathProofs/Batch25/JainFairness.lean) | Batch25 | 专门公理体系专题 | Three nonnegative allocations with positive squared sum. Sharp range ⟦1/3,1⟧, equality max iff all allocations equal; boundary, equal and unequal witnesses. Not fairness guarantee … | [Source](https://www.cs.wustl.edu/~jain/papers/ftp/fairness.pdf#page=2) | ✓ |
+| [OpricovicVIKOR](../LeanMathProofs/Batch25/OpricovicVIKOR.lean) | Batch25 | 专门公理体系专题 | Already normalized S and R components (denominators assumed nonzero in normalization). Two alternatives with S_A<S_B, R_A>R_B; exact threshold in strategy weight v, examples v=1/4 … | [Source](https://www.sciencedirect.com/science/article/pii/S0377221703000201) | ✓ |
 

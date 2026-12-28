@@ -28,3 +28,4 @@
 | Batch22 | 60 | 60 | [Index](../Batch22/README.md) | [Verification](../Batch22/VERIFICATION.txt) |
 | Batch23 | 60 | 60 | [Index](../Batch23/README.md) | [Verification](../Batch23/VERIFICATION.txt) |
 | Batch24 | 60 | 60 | [Index](../Batch24/README.md) | [Verification](../Batch24/VERIFICATION.txt) |
+| Batch25 | 60 | 60 | [Index](../Batch25/README.md) | [Verification](../Batch25/VERIFICATION.txt) |

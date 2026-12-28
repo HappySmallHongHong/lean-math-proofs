@@ -1,0 +1,5 @@
+230a638f9c5641bccb720afaea9ac54a96f763417ee3bddcffae4bb1b17c8177  LeanMathProofs/Batch25/UKMTJMO2021B1.lean
+'UKMTJMO2021B1.square2_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2021B1.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UKMTJMO2021B1.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

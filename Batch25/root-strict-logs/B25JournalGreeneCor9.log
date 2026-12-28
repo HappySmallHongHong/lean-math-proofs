@@ -1,0 +1,4 @@
+f4b9bf22c84b28b125e51d824dbbcf537944d69d42edfd457c6dec35395fb1a9  LeanMathProofs/Batch25/B25JournalGreeneCor9.lean
+'B25JournalGreeneCor9.coverage_append' depends on axioms: [propext, Quot.sound]
+'B25JournalGreeneCor9.alternating_cover_multiplicity' depends on axioms: [propext, Quot.sound]
+EXIT=0

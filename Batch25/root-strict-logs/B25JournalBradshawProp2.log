@@ -1,0 +1,3 @@
+0081d92858fd61538c65130af9415fb9d5dccedcecc35360a2a4ed3eff173a64  LeanMathProofs/Batch25/B25JournalBradshawProp2.lean
+'B25JournalBradshawProp2.commuting_input_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

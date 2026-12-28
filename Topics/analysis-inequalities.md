@@ -1,6 +1,6 @@
 # 数学分析与不等式 / Analysis & inequalities
 
-[← All topics](README.md) · 214 modules
+[← All topics](README.md) · 216 modules
 
 <a id='competition-problem'></a>
 
@@ -222,7 +222,7 @@
 
 <a id='axiom-study'></a>
 
-## 专门公理体系专题 / Axiomatic framework studies (10)
+## 专门公理体系专题 / Axiomatic framework studies (12)
 
 | Module / 模块 | Batch | Type / 类型 | Verified scope / 证明范围摘要 | Source | Counted |
 |---|---|---|---|---|---|
@@ -236,4 +236,6 @@
 | [HollingResponseComparison](../LeanMathProofs/Batch22/HollingResponseComparison.lean) | Batch22 | 专门公理体系专题 | Exact rational type II and III response curves on nonnegative availability, comparison for positive availability, scale and half-saturation; overrepresentation for positive availab… | [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC8422736/) | ✓ |
 | [HassellPopulationEquilibrium](../LeanMathProofs/Batch23/HassellPopulationEquilibrium.lean) | Batch23 | 专门公理体系专题 | Exponent 2, growth s²; characterization of any positive fixed point (existence requires s>1), increase threshold, numerical witness. No stability or empirical claim. | [Source](https://sites.ifi.unicamp.br/aguiar/files/2014/10/Hassell-1975.pdf#page=7) | ✓ |
 | [RickerPositiveEquilibrium](../LeanMathProofs/Batch23/RickerPositiveEquilibrium.lean) | Batch23 | 专门公理体系专题 | Positive growth and carrying parameters for x exp(r(1−x/k)); exact positive fixed point x=k and growth iff x<k, zero fixed point. No long-term stability or empirical claim. | [Source](https://doi.org/10.1139/f54-039) | ✓ |
+| [AitkenDeltaSquared](../LeanMathProofs/Batch25/AitkenDeltaSquared.lean) | Batch25 | 专门公理体系专题 | Three adjacent samples L+a,L+ar,L+ar², a≠0,r≠1, nonzero denominator. Exact transform L and non-geometric contrast. No asymptotic convergence claims. | [Source](https://www.cambridge.org/core/journals/proceedings-of-the-royal-society-of-edinburgh/article/abs/xxvon-bernoullis-numerical-solution-of-algebraic-equations/64D4A7C56F1EFEC696AF68D7870DB451) | ✓ |
+| [BevertonHoltRecurrence](../LeanMathProofs/Batch25/BevertonHoltRecurrence.lean) | Batch25 | 专门公理体系专题 | Abstract positive real recurrence rKx/(K+(r−1)x), r>1,K,x>0. Unique positive fixed point K, reciprocal affine linearization. No application to biological systems or global converge… | [Source](https://www.tandfonline.com/doi/abs/10.1080/1023619021000053980#page=1) | ✓ |
 
