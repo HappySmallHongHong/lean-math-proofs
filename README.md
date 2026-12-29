@@ -1,5 +1,7 @@
 # Lean Math Proofs
 
+[**数学编号目录 / Numbered index**](编号目录.md) · [下载编号文件夹](编号文件夹.zip) · 1-50 · 51-100 · …
+
 **A student-led learning experiment in formal mathematics ｜ 一个学生的数学形式化学习尝试**
 
 This is a personal learning project initiated by an undergraduate student. The project explores independently encoded, publicly sourced mathematics problems, journal propositions and specialized axiomatic systems using Lean 4 with Mathlib. The formalization and debugging are AI-assisted; the repository documents the actual machine checks and the sources of the mathematical problems.
