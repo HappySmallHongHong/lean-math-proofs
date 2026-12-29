@@ -10,3 +10,5 @@ The numbered source guides link exact numbered proof identities to the preserved
 - [Current bounded screening, rejected candidates and hashes](Records/R0313.md)
 
 Third-party source documents remain private; indexed-only formula checks are explicitly distinguished from exact raw source hashes.
+
+- [N1526 portability correction and prior hosted failure receipt](Records/R0314.md)
