@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1601_1650.N1626.upper_bound_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1626.absence_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]

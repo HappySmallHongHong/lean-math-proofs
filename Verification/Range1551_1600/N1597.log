@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1551_1600.N1597.direct_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1597.lower' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1597.witness' does not depend on any axioms

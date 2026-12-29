@@ -1,23 +1,27 @@
 {
-  "passed": 1645,
+  "passed": 1705,
   "failed": 0,
   "blocked": [],
   "failures": {},
-  "reports": 4276,
-  "standard": 3849,
-  "axiom_free": 427,
-  "lean_version": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)",
+  "reports": 4420,
+  "standard": 3987,
+  "axiom_free": 433,
+  "lean_version": "Lean 4.19.0 (new direct logs x86_64 Linux; inherited exact old receipts as recorded; full aggregate arm64 macOS)",
   "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
   "aggregate": {
     "exit": 0,
-    "source_sha": "45d0636f3f02c764dd0c132531192421721d07d08be68aa3a2ae7bc0b0110806",
+    "source_sha": "f917ca8d66348c8e3c41f7a5d61e3be754f0243d26766c164b12e1605c7a1f44",
     "log_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "olean_sha": "d43004691ee5d650aed5296706c0241479398a4ee182e6dfc380cf40f7996395"
+    "olean_sha": "66bb63a0f84751239fd5c170076ab384b2d0e3f2cfa0b92d23bb452596307cd5"
   },
   "all_pass": true,
   "new_fresh_files": 60,
-  "inherited_previously_fresh_files_exact_source_log_olean_hashes": 1585,
-  "portability_fix": {
+  "inherited_previously_verified_files_exact_source_log_olean_hashes": 1645,
+  "new_linux_stack_kib": 1024,
+  "new_mac_strict_exit0": 60,
+  "inherited_old_hosted_main": "fbec0bbb761c61e5e8dc59fdaa2f8b887bd4f349",
+  "inherited_old_hosted_run": 52492589255,
+  "portable_previous_fix": {
     "module": "N1526",
     "prior_failed_hosted_run": 52486093622,
     "cause": "stack overflow, Lean exit 134",
@@ -27,6 +31,8 @@
     "source_sha": "1563037d57838c6e640a8f0b6f6a725d2fc58954e8df19f438eea16f823a6ec3",
     "log_sha": "9d42e191477836484422666f5ce00c91273f6548922b94273aa87b6d998d8456",
     "olean_sha": "312443fe911379f883cc9df611fc6c034dfe5f18b24bfd801fa89a303d6a8c41",
-    "hosted_rerun_status": "separate gate"
-  }
+    "hosted_rerun_status": "SUCCESS on prior accepted main fbec0bbb761c61e5e8dc59fdaa2f8b887bd4f349; run 52492589255 job 162394190367"
+  },
+  "hosted_ci_status": "separate gate for current candidate",
+  "actual_mac_receipt_archive_sha256": "c6fc88777f545da690219227d5c58d991b7f86722f20104d65f6ab8d11465c51"
 }

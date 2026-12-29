@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1601_1650.N1619.offset_bound' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1619.cross_maximum_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1619.antipodal_offset' depends on axioms: [propext, Quot.sound]

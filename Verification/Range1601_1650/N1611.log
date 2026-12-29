@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1601_1650.N1611.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1611.triple_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1611.extrema' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1611.even_spider_parameters' depends on axioms: [propext, Quot.sound]

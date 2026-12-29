@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1601_1650.N1641.penalty_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1641.positive_complexity_penalty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1601_1650.N1641.selection_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

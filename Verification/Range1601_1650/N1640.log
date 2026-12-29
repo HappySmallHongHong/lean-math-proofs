@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1601_1650.N1640.canonical_score_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1601_1650.N1640.unique_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1640.interior_and_score_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

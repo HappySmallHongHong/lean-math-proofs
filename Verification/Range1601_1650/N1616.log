@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1601_1650.N1616.digon_circular_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1616.digon_four_color_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
