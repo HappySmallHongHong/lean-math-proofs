@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1651_1700.N1683.minimizer_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1683.complete_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1683.unique_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]

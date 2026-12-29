@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1651_1700.N1699.threshold_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1699.threshold_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1699.rank_threshold_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1699.zero_threshold_rank' depends on axioms: [propext, Classical.choice, Quot.sound]

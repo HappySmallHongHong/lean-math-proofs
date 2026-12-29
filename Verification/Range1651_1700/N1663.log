@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1651_1700.N1663.dominant_edges_equivalent' depends on axioms: [propext]
+'LeanMathProofs.Range1651_1700.N1663.equivalent_edge_resolution' depends on axioms: [propext, Quot.sound]

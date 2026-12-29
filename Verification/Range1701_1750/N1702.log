@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1701_1750.N1702.gen_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1702.tnorm_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1702.generator_additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1702.generator_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1702.tnorm_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1702.tnorm_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -8,7 +8,7 @@
 |---:|---|---|---|---|---|
 | 1414 | [B25JournalPawelskiLemma17](../LeanMathProofs/Range1401_1450/N1414.lean) | For odd n, invariant self-dual monotone Boolean function for every permutation; subset representation and majority witness. | [source](../Sources/Range1401_1450.md#n1414) | [log](../Verification/Range1401_1450/N1414.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (50)
+## 专门公理体系专题 / Axiomatic studies (52)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -62,3 +62,5 @@
 | 1505 | [LinFocalLossGammaTwo](../LeanMathProofs/Range1501_1550/N1505.lean) | Gamma-two focal comparison to cross entropy at hard/easy boundary | [source](../Sources/Range1501_1550.md#n1505) | [log](../Verification/Range1501_1550/N1505.log) | ✓ |
 | 1507 | [OptiongraphFirstIso](../LeanMathProofs/Range1501_1550/N1507.lean) | Option-preserving kernel quotient image isomorphism | [source](../Sources/Range1501_1550.md#n1507) | [log](../Verification/Range1501_1550/N1507.log) | ✓ |
 | 1521 | [XGBoostLeafOptimum](../LeanMathProofs/Range1501_1550/N1521.lean) | Optimal regularized second-order tree leaf weight, exact excess objective and uniqueness for positive curvature. | [source](../Sources/Range1501_1550.md#n1521) | [log](../Verification/Range1501_1550/N1521.log) | ✓ |
+| 1691 | [ExpectedReciprocalRank](../LeanMathProofs/Range1651_1700/N1691.lean) | survival_step (r : ℕ → ℝ) (n : ℕ) : survival r (n+1) = survival r n*(1-r n); cascade_mass (r : ℕ → ℝ) (n : ℕ) : ∑ i ∈ Finset.range n,survival r i*r i = 1-survival r n; survival_non | [source](../Sources/Range1651_1700.md#n1691) | [log](../Verification/Range1651_1700/N1691.log) | ✓ |
+| 1692 | [ReciprocalRankFusion](../LeanMathProofs/Range1651_1700/N1692.lean) | adjacent_gain (k : ℝ) (r : ℕ) (hk : 0<k) : part k r-part k (r+1) = 1/((k+r)*(k+r+1)); monotone_rank (k : ℝ) (r t : ℕ) (hk : 0<k) (h : r≤t) : part k t ≤ part k r; dominance {ι : Typ | [source](../Sources/Range1651_1700.md#n1692) | [log](../Verification/Range1651_1700/N1692.log) | ✓ |

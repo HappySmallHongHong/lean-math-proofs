@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1651_1700.N1688.border_independent_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1651_1700.N1688.same_order_every_border' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1688.dominance_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1688.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -8,7 +8,7 @@
 |---:|---|---|---|---|---|
 | 1239 | [COMC1999B2](../LeanMathProofs/Range1201_1250/N1239.lean) | Odd bd+cd excludes a factorization x³+bx²+cx+d=(x+r)(x²+px+q) with integer coefficients. Coefficient identities reduce in ZMod 2; also direct functional-factorization theorem. | [source](../Sources/Range1201_1250.md#n1239) | [log](../Verification/Range1201_1250/N1239.log) | ✓ |
 
-## 期刊与论文命题 / Journal propositions (34)
+## 期刊与论文命题 / Journal propositions (37)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -46,8 +46,11 @@
 | 1423 | [B25JournalTaProp22](../LeanMathProofs/Range1401_1450/N1423.lean) | Conjugacy-orbit criterion in affine semidirect product, via unit scaling and multiple of 1−u. | [source](../Sources/Range1401_1450.md#n1423) | [log](../Verification/Range1401_1450/N1423.log) | ✓ |
 | 1513 | [RamaneHammingConditionalNegative](../LeanMathProofs/Range1501_1550/N1513.lean) | Exact quadratic form identity and conditional nonpositivity of finite Hamming distance kernel on arbitrary binary vectors with zero-sum weights; source spectral consequence not inc | [source](../Sources/Range1501_1550.md#n1513) | [log](../Verification/Range1501_1550/N1513.log) | ✓ |
 | 1518 | [TreebyGalileoPolynomialDilation](../LeanMathProofs/Range1501_1550/N1518.lean) | Exact monomial classification given polynomial dilation identity in ℝ⟦X⟧, positive scale factor as specified in code. | [source](../Sources/Range1501_1550.md#n1518) | [log](../Verification/Range1501_1550/N1518.log) | ✓ |
+| 1675 | [PirzadaThreeBlockCharacteristic](../LeanMathProofs/Range1651_1700/N1675.lean) | Exact 3×3 signed equitable quotient characteristic determinant; no eigenvalue multiplicity or graph realization. | [source](../Sources/Range1651_1700.md#n1675) | [log](../Verification/Range1651_1700/N1675.log) | ✓ |
+| 1676 | [PirzadaNetLaplacianQuotientVectors](../LeanMathProofs/Range1651_1700/N1676.lean) | Four-block net Laplacian block-constant quotient: displayed constant zero vector, two contrast eigenvectors at n−2(a+b+c), outer-block vector at n. Exact multiplication, no multipl | [source](../Sources/Range1651_1700.md#n1676) | [log](../Verification/Range1651_1700/N1676.log) | ✓ |
+| 1680 | [PirzadaFourBlockCharacteristic](../LeanMathProofs/Range1651_1700/N1680.lean) | Exact ordinary signed four-block quotient characteristic determinant with printed C1/C0, including −4b²c. No spectrum multiplicity or graph existence assertion; final theorem formu | [source](../Sources/Range1651_1700.md#n1680) | [log](../Verification/Range1651_1700/N1680.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (107)
+## 专门公理体系专题 / Axiomatic studies (108)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -158,3 +161,4 @@
 | 1153 | [QuasiKNormalRing](../LeanMathProofs/Range1151_1200/N1153.lean) | Complete iff (eR(1-e^{k-1})Re=0); all commutative rings satisfy, with integer k=3 example. Different from earlier Wei-Li weakly normal ring, k-potent arbitrary. | [source](../Sources/Range1151_1200.md#n1153) | [log](../Verification/Range1151_1200/N1153.log) | ✓ |
 | 1160 | [WeaklyPresimplifiableRing](../LeanMathProofs/Range1151_1200/N1160.lean) | Exact criterion for nonregular b: 1−b regular. No nontrivial idempotents; domains and Z/4 model; ℤ×ℤ fails. | [source](../Sources/Range1151_1200.md#n1160) | [log](../Verification/Range1151_1200/N1160.log) | ✓ |
 | 1161 | [WehrungWeaklyDistributiveHom](../LeanMathProofs/Range1151_1200/N1161.lean) | Composition closed using monotonicity from join hom; Bool×Bool projection satisfies; diagonal Bool→Bool×Bool fails. | [source](../Sources/Range1151_1200.md#n1161) | [log](../Verification/Range1151_1200/N1161.log) | ✓ |
+| 1702 | [DombiTNorm](../LeanMathProofs/Range1701_1750/N1702.lean) | gen_pos (b x : ℝ) (hx : 0<x) (hx' : x<1) : 0 < gen b x; tnorm_interior (b x y : ℝ) (hx : 0<x) (hx' : x<1) (hy : 0<y) (hy' : y<1) : 0<tnorm b x y ∧ tnorm b x y<1; generator_additive | [source](../Sources/Range1701_1750.md#n1702) | [log](../Verification/Range1701_1750/N1702.log) | ✓ |

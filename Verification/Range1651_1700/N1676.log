@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1651_1700.N1676.constant_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1676.contrast_eigenvectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1676.outer_block_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]

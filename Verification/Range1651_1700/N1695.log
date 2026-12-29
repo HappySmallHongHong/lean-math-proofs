@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1651_1700.N1695.below_naive_benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1695.meanAbs_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1695.mase_affine_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1695.affine_naive_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1695.mase_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1695.mase_unit_example' depends on axioms: [propext, Classical.choice, Quot.sound]

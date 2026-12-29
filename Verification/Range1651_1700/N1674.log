@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1651_1700.N1674.truncated_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1674.regular_truncated_order' depends on axioms: [propext, Quot.sound]

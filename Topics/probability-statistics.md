@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Numbered directory](../编号目录.md)
 
-## 竞赛与公开题单 / Competition problems (25)
+## 竞赛与公开题单 / Competition problems (27)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -31,6 +31,8 @@
 | 1523 | [CIMC2026A3AgeMode](../LeanMathProofs/Range1501_1550/N1523.lean) | Sort five positive integral ages, median 13, unique mode 15, mean 12.4; possible minimum ages exactly 7, 8, 9. Uses sorted model, unique mode by list frequencies, all three witness | [source](../Sources/Range1501_1550.md#n1523) | [log](../Verification/Range1501_1550/N1523.log) | ✓ |
 | 1595 | [Pascal2026Q22](../LeanMathProofs/Range1551_1600/N1595.lean) | L9: theorem possibilities (x : ℤ) : (x≠8 ∧ x≠11 ∧ x≠16 ∧ x≠17 ∧ x+16+8+17+11=5*median x) ↔ (x=3 ∨ x=13 ∨ x=28); L15: theorem sum_possible : (3:ℤ)+13+28=44 | [source](../Sources/Range1551_1600.md#n1595) | [log](../Verification/Range1551_1600/N1595.log) | ✓ |
 | 1601 | [Gauss2026G8Q23](../LeanMathProofs/Range1601_1650/N1601.lean) | L13: theorem outcome_count : (∑ a : Fin 6, ∑ b : Fin 6, if changed a b=2 then (1:ℕ) else 0)=10; L16: theorem probability : ((∑ a : Fin 6, ∑ b : Fin 6, if changed a b=2 then (1:ℕ) e | [source](../Sources/Range1601_1650.md#n1601) | [log](../Verification/Range1601_1650/N1601.log) | ✓ |
+| 1645 | [CLMC2026B4EvenRowProducts](../LeanMathProofs/Range1601_1650/N1645.lean) | L14: theorem counts : rows.card=20 ∧ (rows.filter good).card=18; L15: theorem probability : ((rows.filter good).card:ℚ)/rows.card=9/10; L18: theorem parity_bridge : ∀ s ∈ rows, goo | [source](../Sources/Range1601_1650.md#n1645) | [log](../Verification/Range1601_1650/N1645.log) | ✓ |
+| 1660 | [CLMC2024Q13CoinScore](../LeanMathProofs/Range1651_1700/N1660.lean) | L14: theorem count : (strings 6).length=64 ∧ ((strings 6).filter (fun xs => 2024<score xs)).length=40; L15: theorem probability : (((strings 6).filter (fun xs => 2024<score xs)).le | [source](../Sources/Range1651_1700.md#n1660) | [log](../Verification/Range1651_1700/N1660.log) | ✓ |
 
 ## 期刊与论文命题 / Journal propositions (15)
 
@@ -52,7 +54,7 @@
 | 1215 | [SharmaKurtosisVarianceBound](../LeanMathProofs/Range1201_1250/N1215.lean) | Finite real weighted distributions supported ⟦a,b⟧, 3V²≤M. Exact chain V≤(b−a)√((m−a)(b−m)/6)≤(b−a)²/(2√6), independent of the subset-variance theorem. | [source](../Sources/Range1201_1250.md#n1215) | [log](../Verification/Range1201_1250/N1215.log) | ✓ |
 | 1216 | [SharmaSubsetVarianceBound](../LeanMathProofs/Range1201_1250/N1216.lean) | For any nonempty finite subset S of n indexed observations with r=card S, norm squared of difference of its mean and overall mean ≤ (n−r)/r times overall mean squared deviation. In | [source](../Sources/Range1201_1250.md#n1216) | [log](../Verification/Range1201_1250/N1216.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (150)
+## 专门公理体系专题 / Axiomatic studies (157)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -206,3 +208,10 @@
 | 1640 | [FirthBernoulliPenalty](../LeanMathProofs/Range1601_1650/N1640.lean) | theorem unique_stationary (s n p : ℝ) (hn : 0≤n) : score s n p=0 ↔ p=adjustedRate s n ; theorem interior_and_score_direction (s n p : ℝ) (hs : 0≤s) (hsn : s≤n) : 0<adjustedRate s n | [source](../Sources/Range1601_1650.md#n1640) | [log](../Verification/Range1601_1650/N1640.log) | ✓ |
 | 1641 | [HannanQuinnPenalty](../LeanMathProofs/Range1601_1650/N1641.lean) | theorem penalty_increment (n c k d v : ℝ) : hq n c (k+d) v-hq n c k v=2*c*d*Real.log (Real.log n) ; theorem positive_complexity_penalty (n c k d v : ℝ) (hn : Real.exp 1<n) (hc : 0< | [source](../Sources/Range1601_1650.md#n1641) | [log](../Verification/Range1601_1650/N1641.log) | ✓ |
 | 1642 | [PraisWinstenTransformation](../LeanMathProofs/Range1601_1650/N1642.lean) | theorem two_row_whitening (r v : ℝ) (hr : r^2<1) : (scale r)^2*marginal r v=v ∧ scale r*((-r)*marginal r v+r*marginal r v)=0 ∧ (r^2-2*r*r+1)*marginal r v=v | [source](../Sources/Range1601_1650.md#n1642) | [log](../Verification/Range1601_1650/N1642.log) | ✓ |
+| 1695 | [MASEScale](../LeanMathProofs/Range1651_1700/N1695.lean) | meanAbs_scaled {I : Type*} ⟦Fintype I⟧ (f : I → ℝ) (a : ℝ) : meanAbs (fun i => a*f i) = \|a\| * meanAbs f; mase_affine_scale {I J : Type*} ⟦Fintype I⟧ ⟦Fintype J⟧ (e : I → ℝ) (d :  | [source](../Sources/Range1651_1700.md#n1695) | [log](../Verification/Range1651_1700/N1695.log) | ✓ |
+| 1696 | [MAAPEBounded](../LeanMathProofs/Range1651_1700/N1696.lean) | aape_bounds (a f : ℝ) : 0 ≤ aape a f ∧ aape a f < Real.pi/2; aape_scale (a f s : ℝ) (ha : a≠0) (hs : s≠0) : aape (s*a) (s*f) = aape a f; aape_zero (a f : ℝ) (ha : a≠0) : aape a f=0 | [source](../Sources/Range1651_1700.md#n1696) | [log](../Verification/Range1651_1700/N1696.log) | ✓ |
+| 1697 | [MoorsOctile](../LeanMathProofs/Range1651_1700/N1697.lean) | moors_nonnegative (q1 q2 q3 q5 q6 q7 : ℝ) (h13 : q1≤q3) (h57 : q5≤q7) (h26 : q2<q6) : 0 ≤ moors q1 q2 q3 q5 q6 q7; moors_zero (q1 q2 q3 q5 q6 q7 : ℝ) (h13 : q1≤q3) (h57 : q5≤q7) (h | [source](../Sources/Range1651_1700.md#n1697) | [log](../Verification/Range1651_1700/N1697.log) | ✓ |
+| 1698 | [GroeneveldMeedenSkew](../LeanMathProofs/Range1651_1700/N1698.lean) | skew_bounds {I : Type*} ⟦Fintype I⟧ (d : I → ℝ) (h : 0 < ∑ i, \|d i\|) : -1 ≤ skew d ∧ skew d ≤ 1; skew_upper_equality {I : Type*} ⟦Fintype I⟧ (d : I → ℝ) (h : 0 < ∑ i, \|d i\|) :  | [source](../Sources/Range1651_1700.md#n1698) | [log](../Verification/Range1651_1700/N1698.log) | ✓ |
+| 1699 | [CrouxPairDistanceScale](../LeanMathProofs/Range1651_1700/N1699.lean) | threshold_affine {n : ℕ} (x : Fin n → ℝ) (a b t : ℝ) (ha : a≠0) : below (fun i => a*x i+b) (\|a\| * t) = below x t; threshold_zero {n : ℕ} (x : Fin n → ℝ) : below x 0 = coincident  | [source](../Sources/Range1651_1700.md#n1699) | [log](../Verification/Range1651_1700/N1699.log) | ✓ |
+| 1700 | [HarrellDavisWeights](../LeanMathProofs/Range1651_1700/N1700.lean) | total_weight (B : ℕ → ℝ) (n : ℕ) : ∑ i ∈ range n, weight B i = B n-B 0; estimate_bounds (B x : ℕ → ℝ) (n : ℕ) (lo hi : ℝ) (h0 : B 0=0) (hn : B n=1) (hB : ∀ i<n, B i≤B (i+1)) (hx :  | [source](../Sources/Range1651_1700.md#n1700) | [log](../Verification/Range1651_1700/N1700.log) | ✓ |
+| 1701 | [BarronRobustLoss](../LeanMathProofs/Range1701_1750/N1701.lean) | alpha_neg_two (z : ℝ) : loss (-2) z=geman z; alpha_one (z : ℝ) : loss 1 z=charbonnier z; geman_bounds (z : ℝ) : 0≤geman z ∧ geman z<2; geman_comparison (z : ℝ) : geman z ≤ charbonn | [source](../Sources/Range1701_1750.md#n1701) | [log](../Verification/Range1701_1750/N1701.log) | ✓ |

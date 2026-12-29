@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1651_1700.N1697.moors_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1697.moors_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1697.moors_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1697.moors_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]

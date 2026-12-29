@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Numbered directory](../编号目录.md)
 
-## 竞赛与公开题单 / Competition problems (266)
+## 竞赛与公开题单 / Competition problems (276)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -272,6 +272,16 @@
 | 1597 | [Gauss2026G7Q23](../LeanMathProofs/Range1551_1600/N1597.lean) | L12: theorem direct_counts (b1 r1 b2 r2 : ℕ) (hb1 : 0<b1) (_hr1 : 0<r1) (hb2 : 0<b2) (_hr2 : 0<r2) (h1 : 7*b1=3*r1) (h2 : 5*b2=2*r2) (hr : r1+r2=89) : 36 ≤ b1+b2; L6: theorem lower | [source](../Sources/Range1551_1600.md#n1597) | [log](../Verification/Range1551_1600/N1597.log) | ✓ |
 | 1598 | [Gauss2026G7Q24](../LeanMathProofs/Range1551_1600/N1598.lean) | L13: theorem bounds (a b c d e : ℕ) (h : sorrol a b c d e) : 12583 ≤ num a b c d e ∧ num a b c d e ≤ 97561; L22: theorem attained : sorrol 1 2 5 8 3 ∧ sorrol 9 7 5 6 1 ∧ num 9 7 5  | [source](../Sources/Range1551_1600.md#n1598) | [log](../Verification/Range1551_1600/N1598.log) | ✓ |
 | 1600 | [Gauss2026G8Q20](../LeanMathProofs/Range1551_1600/N1600.lean) | L5: theorem unique (a b c : ℕ) (ha : 0<a) (hb : 0<b) (hc : 0<c) (h : (a:ℚ)+1/((b:ℚ)+1/(c:ℚ))=90/11) : a=8 ∧ b=5 ∧ c=2; L39: theorem witness : (8:ℚ)+1/(5+1/2)=90/11 ∧ 8+5+2=15 | [source](../Sources/Range1551_1600.md#n1600) | [log](../Verification/Range1551_1600/N1600.log) | ✓ |
+| 1643 | [CLMC2026B2RpowEquation](../LeanMathProofs/Range1601_1650/N1643.lean) | L10: theorem answer (x : ℝ) (h : (4:ℝ)^x - (2:ℝ)^(x+2)=12) : (8:ℝ)^x=216 | [source](../Sources/Range1601_1650.md#n1643) | [log](../Verification/Range1601_1650/N1643.log) | ✓ |
+| 1647 | [CLMC2026C1QuadraticSumThreshold](../LeanMathProofs/Range1601_1650/N1647.lean) | L10: theorem coeffs (a b c : ℝ) (h1 : a+b+c=19) (h2 : 4*a+2*b+c=37) (h3 : 9*a+3*b+c=61) : a=3 ∧ b=9 ∧ c=7; L14: theorem closed (n : ℕ) : S n = n^3+6*n^2+12*n; L18: theorem first (n | [source](../Sources/Range1601_1650.md#n1647) | [log](../Verification/Range1601_1650/N1647.log) | ✓ |
+| 1648 | [CLMC2026C2LastTwoDigits](../LeanMathProofs/Range1601_1650/N1648.lean) | L10: theorem answer : ((2:ℕ)^2026+0^2026+2^2026+6^2026)%100=84 | [source](../Sources/Range1601_1650.md#n1648) | [log](../Verification/Range1601_1650/N1648.log) | ✓ |
+| 1650 | [CLMC2025B2ExponentialCrossover](../LeanMathProofs/Range1601_1650/N1650.lean) | L10: theorem threshold (n : ℕ) : (100:ℝ)*(9/5)^n > 100000*(9/10)^n ↔ 10≤n | [source](../Sources/Range1601_1650.md#n1650) | [log](../Verification/Range1601_1650/N1650.log) | ✓ |
+| 1651 | [CLMC2025B4SquareRootSequence](../LeanMathProofs/Range1651_1700/N1651.lean) | L14: theorem square_residue (n : ℕ) : n^2%3≠2; L17: theorem never (n : ℕ) : seq 125 n=125+3*n; L27: theorem others : seq 123 8 < 123 ∧ seq 124 16 < 124 ∧ seq 126 7 < 126 ∧ seq 127  | [source](../Sources/Range1651_1700.md#n1651) | [log](../Verification/Range1651_1700/N1651.log) | ✓ |
+| 1654 | [CLMC2025C2DivisorCount2025](../LeanMathProofs/Range1651_1700/N1654.lean) | L10: theorem divisor_equiv (n : ℕ) : n+45 ∣ n^2 ↔ n+45 ∣ 2025; L28: theorem bound (n : ℕ) (h : n+45 ∣ n^2) : n≤1980; L32: theorem solution_mem (n : ℕ) : n ∈ solutions ↔ 0<n ∧ n+45  | [source](../Sources/Range1651_1700.md#n1654) | [log](../Verification/Range1651_1700/N1654.log) | ✓ |
+| 1656 | [CLMC2024Q8DigitSumMultipleFive](../LeanMathProofs/Range1651_1700/N1656.lean) | L10: theorem count : ((Finset.Icc 10 99).filter (fun n : ℕ => (n/10+n%10)%5=0)).card=18 | [source](../Sources/Range1651_1700.md#n1656) | [log](../Verification/Range1651_1700/N1656.log) | ✓ |
+| 1657 | [CLMC2024Q9ZeroSumGrid](../LeanMathProofs/Range1651_1700/N1657.lean) | L10: theorem grid (a b c d e f g h i : ℤ) (hb : b = -4) (hf : f=2) (r1 : a+b+c=0) (r2 : d+e+f=0) (r3 : g+h+i=0) (c1 : a+d+g=0) (c2 : b+e+h=0) (_c3 : c+f+i=0) (d1 : a+e+i=0) (d2 : c | [source](../Sources/Range1651_1700.md#n1657) | [log](../Verification/Range1651_1700/N1657.log) | ✓ |
+| 1658 | [CLMC2024Q11MobiusIteration](../LeanMathProofs/Range1651_1700/N1658.lean) | L14: theorem period (n : ℕ) : iter (n+3)=iter n; L18: theorem reduce (n : ℕ) : iter (3*n+2)=iter 2; L22: theorem answer : -(5/2:ℚ) < iter 2024 ∧ iter 2024 < -(3/2:ℚ); L26: theorem  | [source](../Sources/Range1651_1700.md#n1658) | [log](../Verification/Range1651_1700/N1658.log) | ✓ |
+| 1659 | [CLMC2024Q12IncreasingFibonacciSequence](../LeanMathProofs/Range1651_1700/N1659.lean) | L14: theorem answer (x y : ℕ) (hx : 0<x) (hxy : x<y) (h : seq x y 6=184) : seq x y 11=2042 | [source](../Sources/Range1651_1700.md#n1659) | [log](../Verification/Range1651_1700/N1659.log) | ✓ |
 
 ## 期刊与论文命题 / Journal propositions (106)
 

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1651_1700.N1692.adjacent_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1692.monotone_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1692.dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1692.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

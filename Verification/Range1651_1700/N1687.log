@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1651_1700.N1687.simplified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1687.score_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1687.preserved_order' depends on axioms: [propext, Classical.choice, Quot.sound]

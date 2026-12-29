@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Numbered directory](../编号目录.md)
 
-## 竞赛与公开题单 / Competition problems (10)
+## 竞赛与公开题单 / Competition problems (12)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -16,6 +16,8 @@
 | 1109 | [COMC2006A7](../LeanMathProofs/Range1101_1150/N1109.lean) | Positive integer n, digit D 0..9, n/810=0.9D59D59D5…. Encode the actual infinite repeating block by a geometric series, prove its exact value (905+10D)/999, classify n=750,D=2. | [source](../Sources/Range1101_1150.md#n1109) | [log](../Verification/Range1101_1150/N1109.log) | ✓ |
 | 1169 | [COMC2004A7](../LeanMathProofs/Range1151_1200/N1169.lean) | All real a>1,b>0 with ab=a^b and a/b=a^(3b): a=4,b=1/2. Both directions with real rpow/log and sqrt. | [source](../Sources/Range1151_1200.md#n1169) | [log](../Verification/Range1151_1200/N1169.log) | ✓ |
 | 1525 | [CIMC2026A5LeakingTanks](../LeanMathProofs/Range1501_1550/N1525.lean) | Two 650 L tanks start 20 L and 0 L at time zero; fills and timed leaks give exactly 4, 55, 135 minutes of equal volumes. Piecewise volumes follow rates and shutoff; bounds over 0.. | [source](../Sources/Range1501_1550.md#n1525) | [log](../Verification/Range1501_1550/N1525.log) | ✓ |
+| 1646 | [CLMC2026B5QuarticMinimum](../LeanMathProofs/Range1601_1650/N1646.lean) | L11: theorem lower (x : ℝ) : -16 ≤ f x; L12: theorem attained : f (Real.sqrt 5) = -16 | [source](../Sources/Range1601_1650.md#n1646) | [log](../Verification/Range1601_1650/N1646.log) | ✓ |
+| 1653 | [CLMC2025C1TrigRatio](../LeanMathProofs/Range1651_1700/N1653.lean) | L10: theorem ratio (x : ℝ) (hx : 0<x) (hx2 : x<Real.pi/2) (h : (Real.sin x+1)/Real.cos x=4/3) : (Real.cos x+1)/Real.sin x=7 | [source](../Sources/Range1651_1700.md#n1653) | [log](../Verification/Range1651_1700/N1653.log) | ✓ |
 
 ## 期刊与论文命题 / Journal propositions (199)
 

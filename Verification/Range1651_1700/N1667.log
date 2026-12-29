@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1651_1700.N1667.slope_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1667.inversion_count' depends on axioms: [propext, Classical.choice, Quot.sound]

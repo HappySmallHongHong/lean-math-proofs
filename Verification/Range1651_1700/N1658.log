@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1651_1700.N1658.zero_hits_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1658.defined_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1658.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1658.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1658.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
