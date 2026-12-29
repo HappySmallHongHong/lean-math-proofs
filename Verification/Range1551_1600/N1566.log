@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1551_1600.N1566.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1566.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1566.identity' depends on axioms: [propext, Classical.choice, Quot.sound]

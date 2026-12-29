@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Numbered directory](../编号目录.md)
 
-## 竞赛与公开题单 / Competition problems (171)
+## 竞赛与公开题单 / Competition problems (173)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -177,6 +177,8 @@
 | 1483 | [COMC2008A4](../LeanMathProofs/Range1451_1500/N1483.lean) | x=1 or 4; positive side, similar-triangle ratio | [source](../Sources/Range1451_1500.md#n1483) | [log](../Verification/Range1451_1500/N1483.log) | ✓ |
 | 1484 | [COMC2008A6](../LeanMathProofs/Range1451_1500/N1484.lean) | EF=7; centered parallel chords and realizability | [source](../Sources/Range1451_1500.md#n1484) | [log](../Verification/Range1451_1500/N1484.log) | ✓ |
 | 1486 | [COMC2008B1](../LeanMathProofs/Range1451_1500/N1486.lean) | RQ=20, area 204, equal acute angles, SQ=√769; right triangle trigonometric model | [source](../Sources/Range1451_1500.md#n1486) | [log](../Verification/Range1451_1500/N1486.log) | ✓ |
+| 1538 | [Galois2026Q4bMidpointCount](../LeanMathProofs/Range1501_1550/N1538.lean) | Twenty points (n,n+2), n=1..20, generate 37 distinct pairwise midpoints. Doubled midpoint coordinates preserve equality; feasible sum interval 3..39 and finite set cardinality. | [source](../Sources/Range1501_1550.md#n1538) | [log](../Verification/Range1501_1550/N1538.log) | ✓ |
+| 1541 | [Hypatia2026Q3cTangentRadius](../LeanMathProofs/Range1501_1550/N1541.lean) | Large circle radius 18, small radius 5, internal/external tangencies in stated configuration force medium radius 90/7. Formalizes squared center-distance equations derived from Fig | [source](../Sources/Range1501_1550.md#n1541) | [log](../Verification/Range1501_1550/N1541.log) | ✓ |
 
 ## 期刊与论文命题 / Journal propositions (16)
 

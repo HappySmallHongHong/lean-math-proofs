@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1501_1550.N1538.sum_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1538.midpoint_count' depends on axioms: [propext, Classical.choice, Quot.sound]

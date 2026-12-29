@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1551_1600.N1580.translogExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1580.timeReversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1580.priceRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1580.homogeneousShares' depends on axioms: [propext, Classical.choice, Quot.sound]

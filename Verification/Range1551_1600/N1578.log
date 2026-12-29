@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1551_1600.N1578.utilityBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1578.temptationAligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1578.temptationCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1578.strictTemptationContrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

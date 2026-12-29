@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1551_1600.N1560.decreasingBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1560.increasingBranch' depends on axioms: [propext, Classical.choice, Quot.sound]

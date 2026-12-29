@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1501_1550.N1533.power_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1533.bound53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1533.accepted_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1533.count_accepted' does not depend on any axioms

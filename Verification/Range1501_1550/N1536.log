@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1501_1550.N1536.cycle' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1536.characterize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1536.count_accepted' does not depend on any axioms
+'LeanMathProofs.Range1501_1550.N1536.accepted_member' depends on axioms: [propext, Classical.choice, Quot.sound]

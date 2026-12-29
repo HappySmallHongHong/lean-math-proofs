@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1501_1550.N1549.cycleNoTriangle' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1549.noThreeSameColor' depends on axioms: [propext, Classical.choice, Quot.sound]

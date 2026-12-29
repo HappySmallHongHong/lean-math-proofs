@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1551_1600.N1563.zeroDemandProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1563.zeroDemandForecast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1563.forecastNonnegativeAndDecay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

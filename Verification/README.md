@@ -1,15 +1,15 @@
-# Current fresh strict verification / 新编号实际核验
+# Current strict verification / 新编号实际核验
 
 - Exact Lean: Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release); Mathlib commit c44e0c8ee63ca166450922a373c7409c5d26b00b.
-- Fresh per-file compiler invocation: lean --root=repository -DwarningAsError=true -j1 -o isolated-module.olean source. Dependencies were built in topological order into a fresh isolated output tree using the pinned Mathlib cache.
-- Every numbered source was actually checked; exit 0. The full aggregate LeanMathProofs.lean was then freshly compiled against these exact numbered oleans, exit 0. This is the actual direct Lean check, not a claim that the hosted GitHub workflow already ran.
-- Exact, unedited compiler logs in this directory; [per-file hashes and axiom reports](MANIFEST.csv), [summary](SUMMARY.json), [aggregate output](aggregate.log).
-- Totals: 1585 distinct files checked; 4137 actual named reports, 3714 standard-only and 423 axiom-free. Only propext, Classical.choice, and Quot.sound (or a subset) were permitted; no sorryAx, Lean.ofReduceBool, warning or error in checked logs.
+- The previous numeric migration actually freshly compiled 1,585 source files. Their exact source, raw-log and olean hashes were verified unchanged here, not recompiled a second time.
+- All 60 new numbered modules were freshly compiled with lean --root=repository -DwarningAsError=true -j1 -o isolated-module.olean source. The full aggregate LeanMathProofs.lean was freshly compiled against the exact old and new oleans, exit 0. Hosted CI is a separate acceptance gate.
+- [Per-file hashes and axiom reports](MANIFEST.csv), [summary](SUMMARY.json), [aggregate output](aggregate.log). Raw logs unedited.
+- Totals: 1645 distinct files checked across these verified runs; 4276 named reports, 3847 standard-only, 429 axiom-free. Only propext, Classical.choice, and Quot.sound (or a subset) permitted, no warning/error/sorryAx/Lean.ofReduceBool.
 
 | Scope | Files | Reports | Standard-only | Axiom-free |
 |---|---:|---:|---:|---:|
-| main | 1522 | 3871 | 3458 | 413 |
+| main | 1582 | 4010 | 3591 | 419 |
 | correction | 62 | 265 | 255 | 10 |
 | quality | 1 | 1 | 1 | 0 |
 
-Main proof count excludes the correction and quality companions. Original pre-renumber compiler logs remain immutable in a private archival package; no historical raw output was modified or substituted.
+The main proof count excludes correction and quality companions. Old raw source/log files are immutable.

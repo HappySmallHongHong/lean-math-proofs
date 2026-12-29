@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1501_1550.N1537.left_cycle' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1537.pow_period' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1537.right_reduce' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1537.right_cycle' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1537.characterize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1537.count_accepted' does not depend on any axioms
+'LeanMathProofs.Range1501_1550.N1537.accepted_member' depends on axioms: [propext, Classical.choice, Quot.sound]

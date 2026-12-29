@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1551_1600.N1564.varianceGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1564.uniqueMinimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
