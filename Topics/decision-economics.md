@@ -11,7 +11,7 @@
 | 1490 | [DanaiVectorSubtractionPPositions](../LeanMathProofs/Range1451_1500/N1490.lean) | Exact residue-class P-position classification of the four permitted subtraction moves, with well-founded outcome uniqueness. | [source](../Sources/Range1451_1500.md#n1490) | [log](../Verification/Range1451_1500/N1490.log) | ✓ |
 | 1491 | [DanaiVersionBSmallPiles](../LeanMathProofs/Range1451_1500/N1491.lean) | Version B, at most three tokens per pile: count-vector classification including empty terminal, unioption and alloption transitions and unique outcome recurrence. Distinct game fro | [source](../Sources/Range1451_1500.md#n1491) | [log](../Verification/Range1451_1500/N1491.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (92)
+## 专门公理体系专题 / Axiomatic studies (99)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -107,3 +107,10 @@
 | 1435 | [JainFairness](../LeanMathProofs/Range1401_1450/N1435.lean) | Three nonnegative allocations with positive squared sum. Sharp range ⟦1/3,1⟧, equality max iff all allocations equal; boundary, equal and unequal witnesses. Not fairness guarantee  | [source](../Sources/Range1401_1450.md#n1435) | [log](../Verification/Range1401_1450/N1435.log) | ✓ |
 | 1439 | [OpricovicVIKOR](../LeanMathProofs/Range1401_1450/N1439.lean) | Already normalized S and R components (denominators assumed nonzero in normalization). Two alternatives with S_A<S_B, R_A>R_B; exact threshold in strategy weight v, examples v=1/4  | [source](../Sources/Range1401_1450.md#n1439) | [log](../Verification/Range1401_1450/N1439.log) | ✓ |
 | 1510 | [PattonFZZeroScore](../LeanMathProofs/Range1501_1550/N1510.lean) | Joint FZ0 score: indicator identity, scale shift and homogeneous loss differences, finite two-point expected-score minimizer. | [source](../Sources/Range1501_1550.md#n1510) | [log](../Verification/Range1501_1550/N1510.log) | ✓ |
+| 1567 | [BennetValueDifferenceDecomposition](../LeanMathProofs/Range1551_1600/N1567.lean) | Finite symmetric price-quantity decomposition, reversal and unchanged conditions. | [source](../Sources/Range1551_1600.md#n1567) | [log](../Verification/Range1551_1600/N1567.log) | ✓ |
+| 1574 | [PrelecCompoundInvariantWeight](../LeanMathProofs/Range1551_1600/N1574.lean) | Fixed point exp(-1), interior and compound identity under stated domains. | [source](../Sources/Range1551_1600.md#n1574) | [log](../Verification/Range1551_1600/N1574.log) | ✓ |
+| 1575 | [HawkinsSimonTwoSectorPositiveDemand](../LeanMathProofs/Range1551_1600/N1575.lean) | Two-sector Cramer positivity/uniqueness and converse with positive demands and nonpositive off-diagonals. | [source](../Sources/Range1551_1600.md#n1575) | [log](../Verification/Range1551_1600/N1575.log) | ✓ |
+| 1576 | [ColemanCollectivityInitiationPrevention](../LeanMathProofs/Range1551_1600/N1576.lean) | Abstract W,L,s ratio identities and comparison with common numerator, not swing-count equality proof. | [source](../Sources/Range1551_1600.md#n1576) | [log](../Verification/Range1551_1600/N1576.log) | ✓ |
+| 1577 | [HollerPublicGoodVersusDeeganPackel](../LeanMathProofs/Range1551_1600/N1577.lean) | Equal-size coalition index equality and unequal antichain witness PG=1/5, DP=1/4. | [source](../Sources/Range1551_1600.md#n1577) | [log](../Verification/Range1551_1600/N1577.log) | ✓ |
+| 1578 | [GulPesendorferTemptationMenuRepresentation](../LeanMathProofs/Range1551_1600/N1578.lean) | Two-option max(u+v)−max(v) bounds, aligned commitment, explicit temptation cost and witness; no representation theorem. | [source](../Sources/Range1551_1600.md#n1578) | [log](../Verification/Range1551_1600/N1578.log) | ✓ |
+| 1580 | [TornqvistTranslogExactness](../LeanMathProofs/Range1551_1600/N1580.lean) | Two log-price coordinates and given derived shares: exact quadratic difference, exp ratio, reversal, homogeneity share sum. | [source](../Sources/Range1551_1600.md#n1580) | [log](../Verification/Range1551_1600/N1580.log) | ✓ |

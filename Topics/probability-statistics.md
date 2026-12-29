@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Numbered directory](../编号目录.md)
 
-## 竞赛与公开题单 / Competition problems (22)
+## 竞赛与公开题单 / Competition problems (23)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -28,6 +28,7 @@
 | 1234 | [COMC1998A7](../LeanMathProofs/Range1201_1250/N1234.lean) | Random remaining three out of 10 distinct envelopes with 5 A, 3 B, 2 C. Sorted triples represent each 3-subset once; exact counts 120 and 30 one-per-type successes, probability1/4. | [source](../Sources/Range1201_1250.md#n1234) | [log](../Verification/Range1201_1250/N1234.log) | ✓ |
 | 1313 | [Hamilton2022Q4](../LeanMathProofs/Range1301_1350/N1313.lean) | No sorted even-size marks with given exact mean, median, range. Median implies upper half ≥80, and range implies every mark ≥40, so total ≥120n, contradicting mean58 and total116n. | [source](../Sources/Range1301_1350.md#n1313) | [log](../Verification/Range1301_1350/N1313.log) | ✓ |
 | 1485 | [COMC2008A7](../LeanMathProofs/Range1451_1500/N1485.lean) | probability 3/8; 6 of 16 four-step outcomes, endpoint timing and safe prefixes | [source](../Sources/Range1451_1500.md#n1485) | [log](../Verification/Range1451_1500/N1485.log) | ✓ |
+| 1523 | [CIMC2026A3AgeMode](../LeanMathProofs/Range1501_1550/N1523.lean) | Sort five positive integral ages, median 13, unique mode 15, mean 12.4; possible minimum ages exactly 7, 8, 9. Uses sorted model, unique mode by list frequencies, all three witness | [source](../Sources/Range1501_1550.md#n1523) | [log](../Verification/Range1501_1550/N1523.log) | ✓ |
 
 ## 期刊与论文命题 / Journal propositions (15)
 
@@ -49,7 +50,7 @@
 | 1215 | [SharmaKurtosisVarianceBound](../LeanMathProofs/Range1201_1250/N1215.lean) | Finite real weighted distributions supported ⟦a,b⟧, 3V²≤M. Exact chain V≤(b−a)√((m−a)(b−m)/6)≤(b−a)²/(2√6), independent of the subset-variance theorem. | [source](../Sources/Range1201_1250.md#n1215) | [log](../Verification/Range1201_1250/N1215.log) | ✓ |
 | 1216 | [SharmaSubsetVarianceBound](../LeanMathProofs/Range1201_1250/N1216.lean) | For any nonempty finite subset S of n indexed observations with r=card S, norm squared of difference of its mean and overall mean ≤ (n−r)/r times overall mean squared deviation. In | [source](../Sources/Range1201_1250.md#n1216) | [log](../Verification/Range1201_1250/N1216.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (117)
+## 专门公理体系专题 / Axiomatic studies (130)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -170,3 +171,16 @@
 | 1516 | [ThreePLFisherOptimum](../LeanMathProofs/Range1501_1550/N1516.lean) | Three-parameter logistic Fisher information maximizer in positive coordinate | [source](../Sources/Range1501_1550.md#n1516) | [log](../Verification/Range1501_1550/N1516.log) | ✓ |
 | 1519 | [VovkWeightedEMerging](../LeanMathProofs/Range1501_1550/N1519.lean) | Finite probability-space version of e-value weighted arithmetic merging under arbitrary dependence, including normalized bound. Probability-normalized mass. | [source](../Sources/Range1501_1550.md#n1519) | [log](../Verification/Range1501_1550/N1519.log) | ✓ |
 | 1520 | [WilsonScoreCenter](../LeanMathProofs/Range1501_1550/N1520.lean) | Inversion of binomial score inequality: completed square and exact interval characterization; not an actual coverage guarantee. | [source](../Sources/Range1501_1550.md#n1520) | [log](../Verification/Range1501_1550/N1520.log) | ✓ |
+| 1563 | [TeunterSyntetosBabaiZeroDemandDecay](../LeanMathProofs/Range1551_1600/N1563.lean) | Conditional geometric zero-demand recurrence and nonnegative/monotone forecast under smoothing, not statistical bias. | [source](../Sources/Range1551_1600.md#n1563) | [log](../Verification/Range1551_1600/N1563.log) | ✓ |
+| 1564 | [BatesGrangerForecastCombination](../LeanMathProofs/Range1551_1600/N1564.lean) | Unconstrained quadratic variance minimizer with positive denominator and exact gap; no stochastic covariance validity. | [source](../Sources/Range1551_1600.md#n1564) | [log](../Verification/Range1551_1600/N1564.log) | ✓ |
+| 1565 | [CressieReadPowerDivergenceEndpoints](../LeanMathProofs/Range1551_1600/N1565.lean) | Equal-sum positive masses, Pearson λ=1 and Neyman λ=−2 exact endpoint formulas and nonnegativity. | [source](../Sources/Range1551_1600.md#n1565) | [log](../Verification/Range1551_1600/N1565.log) | ✓ |
+| 1566 | [YeoJohnsonReflectionDuality](../LeanMathProofs/Range1551_1600/N1566.lean) | Reflection duality, zero, identity λ=1 across all real x. | [source](../Sources/Range1551_1600.md#n1566) | [log](../Verification/Range1551_1600/N1566.log) | ✓ |
+| 1568 | [GneitingRafteryTwoPointCRPS](../LeanMathProofs/Range1551_1600/N1568.lean) | Positive loss is negative of original reward-oriented score; two-point interior optimal gap and outside endpoint, not general distribution proper scoring. | [source](../Sources/Range1551_1600.md#n1568) | [log](../Verification/Range1551_1600/N1568.log) | ✓ |
+| 1569 | [TheilBliemelForecastAccuracy](../LeanMathProofs/Range1551_1600/N1569.lean) | Norm-based U_I≤1 and U_II>1 iff worse than no-change; for the comparison witness both ratios act on change vectors, and scalar ratio witness U_I<1 and U_II>1 does not derive vector | [source](../Sources/Range1551_1600.md#n1569) | [log](../Verification/Range1551_1600/N1569.log) | ✓ |
+| 1570 | [MorisitaDispersionPairCounts](../LeanMathProofs/Range1551_1600/N1570.lean) | Pair moment bounds, 0≤I≤q, single quadrat clump attains q; finite mathematical table. | [source](../Sources/Range1551_1600.md#n1570) | [log](../Verification/Range1551_1600/N1570.log) | ✓ |
+| 1571 | [HurlbertInterspecificEncounter](../LeanMathProofs/Range1551_1600/N1571.lean) | Finite N>1 moment identity and two-species bound, not a probability-measure or ecology inference. | [source](../Sources/Range1551_1600.md#n1571) | [log](../Verification/Range1551_1600/N1571.log) | ✓ |
+| 1572 | [WelchSatterthwaiteEffectiveDegreesBound](../LeanMathProofs/Range1551_1600/N1572.lean) | Algebraic lower min and upper sum, upper equality iff ae=bd; no coverage claim. | [source](../Sources/Range1551_1600.md#n1572) | [log](../Verification/Range1551_1600/N1572.log) | ✓ |
+| 1573 | [HochbergHolmRejectionInclusion](../LeanMathProofs/Range1551_1600/N1573.lean) | Deterministic ranked step-down to step-up rejection inclusion and two-test strict witness; no FWER proof. | [source](../Sources/Range1551_1600.md#n1573) | [log](../Verification/Range1551_1600/N1573.log) | ✓ |
+| 1579 | [KumaraswamyClosedFormQuantile](../LeanMathProofs/Range1551_1600/N1579.lean) | Interior quantile and CDF right-inverse p∈(0,1). | [source](../Sources/Range1551_1600.md#n1579) | [log](../Verification/Range1551_1600/N1579.log) | ✓ |
+| 1581 | [HansenHurwitzInverseProbabilityTotal](../LeanMathProofs/Range1551_1600/N1581.lean) | One-draw finite positive probabilities summing to one: unbiased total, exact variance and zero if proportional. | [source](../Sources/Range1551_1600.md#n1581) | [log](../Verification/Range1551_1600/N1581.log) | ✓ |
+| 1582 | [ByrtBiasPrevalenceKappaDecomposition](../LeanMathProofs/Range1551_1600/N1582.lean) | Normalized contingency table, chance and κ identity nonzero denominator; bias monotonicity at fixed P≤1, positive denominator; no clinical inference. | [source](../Sources/Range1551_1600.md#n1582) | [log](../Verification/Range1551_1600/N1582.log) | ✓ |

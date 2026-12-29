@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1551_1600.N1570.factorialMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1570.pairBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1570.dispersionBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1570.clumpedIndex' depends on axioms: [propext, Classical.choice, Quot.sound]

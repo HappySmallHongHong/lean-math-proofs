@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1551_1600.N1581.unbiasedTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1581.varianceFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1581.proportionalZeroVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

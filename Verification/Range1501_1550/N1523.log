@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1501_1550.N1523.youngest_ages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1523.witness_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1523.witness_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1523.witness_9' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Numbered directory](../编号目录.md)
 
-## 竞赛与公开题单 / Competition problems (74)
+## 竞赛与公开题单 / Competition problems (76)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -80,8 +80,10 @@
 | 1453 | [UKMTJMO2024B6](../LeanMathProofs/Range1451_1500/N1453.lean) | Pair each integer from 1 through 2n into n pairs, every pair sum divisible by 3. A fixed-point-free involution on Fin (2n) encodes pairing with label i+1. Result: Pairing exists if | [source](../Sources/Range1451_1500.md#n1453) | [log](../Verification/Range1451_1500/N1453.log) | ✓ |
 | 1460 | [UKMTJMO2026Q4](../LeanMathProofs/Range1451_1500/N1460.lean) | A cube vertex is encoded by three binary coordinates; select three distinct vertices, not all on a common face. Since labels are bijective, count independent of chosen labeling. Re | [source](../Sources/Range1451_1500.md#n1460) | [log](../Verification/Range1451_1500/N1460.log) | ✓ |
 | 1461 | [UKMTJMO2026Q6](../LeanMathProofs/Range1451_1500/N1461.lean) | 3×3 grid orthogonal walks beginning in center, 2n steps and back to center; all distinct walks counted, revisits allowed. Result: One empty walk, and exactly 4·8^(n−1) for positive | [source](../Sources/Range1451_1500.md#n1461) | [log](../Verification/Range1451_1500/N1461.log) | ✓ |
+| 1526 | [CIMC2026A6SubstitutionPositions](../LeanMathProofs/Range1501_1550/N1526.lean) | Replace A by AAB and B by A, starting AAB. First word of length ≥2026 has 99th and 350th Bs at 338 and 1194. Zero-based word sequence; list construction and positions with one-base | [source](../Sources/Range1501_1550.md#n1526) | [log](../Verification/Range1501_1550/N1526.log) | ✓ |
+| 1530 | [CSMC2026A5ProcopioTotal](../LeanMathProofs/Range1501_1550/N1530.lean) | Four distinct nonzero digits sorted, exactly two even, sum of all even permutations 48876; only (1,2,4,7) or (2,3,4,5). Permutations explicitly summed by fixed last digit; bounded  | [source](../Sources/Range1501_1550.md#n1530) | [log](../Verification/Range1501_1550/N1530.log) | ✓ |
 
-## 期刊与论文命题 / Journal propositions (127)
+## 期刊与论文命题 / Journal propositions (146)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -212,6 +214,25 @@
 | 1509 | [PainSignedDeterminantRecurrence](../LeanMathProofs/Range1501_1550/N1509.lean) | Closed form of the source determinant recurrence both x≠1 and x=1, with recurrence hypothesis; does not derive it from determinant expansion. | [source](../Sources/Range1501_1550.md#n1509) | [log](../Verification/Range1501_1550/N1509.log) | ✓ |
 | 1514 | [ShattuckQDerangementFiniteSum](../LeanMathProofs/Range1501_1550/N1514.lean) | Exact finite-sum identity telescoped from source q-derangement recurrence Eq.(5), not the infinite-series limit/floor conclusion. | [source](../Sources/Range1501_1550.md#n1514) | [log](../Verification/Range1501_1550/N1514.log) | ✓ |
 | 1517 | [TreebyGalileoLocalAndKTwo](../LeanMathProofs/Range1501_1550/N1517.lean) | Global Galileo partial sum equation iff local block recurrence, and monotone k=2 solution constant; not k=3 branch. | [source](../Sources/Range1501_1550.md#n1517) | [log](../Verification/Range1501_1550/N1517.log) | ✓ |
+| 1543 | [HasslerRunParameterBijection](../LeanMathProofs/Range1501_1550/N1543.lean) | Run parameter triple bijection with a remainder restriction; not composition-list cardinal formula. | [source](../Sources/Range1501_1550.md#n1543) | [log](../Verification/Range1501_1550/N1543.log) | ✓ |
+| 1544 | [BickleImbalanceTransfer](../LeanMathProofs/Range1501_1550/N1544.lean) | Scalar local imbalance gain strictly positive when u≥v,w; not full graph transformation. | [source](../Sources/Range1501_1550.md#n1544) | [log](../Verification/Range1501_1550/N1544.log) | ✓ |
+| 1545 | [GungorAlternatingPadovanSixStep](../LeanMathProofs/Range1501_1550/N1545.lean) | Conditional alternating recurrence yields six-step identity; not a tiling bijection. | [source](../Sources/Range1501_1550.md#n1545) | [log](../Verification/Range1501_1550/N1545.log) | ✓ |
+| 1546 | [CzapBipartiteFactorObstruction](../LeanMathProofs/Range1501_1550/N1546.lean) | Finite equal-incidence positive even degree tables of sizes 3k and 4k force a degree four; no additional graph bridge. | [source](../Sources/Range1501_1550.md#n1546) | [log](../Verification/Range1501_1550/N1546.log) | ✓ |
+| 1547 | [JiCollatzSinogowitzNecessaryBound](../LeanMathProofs/Range1501_1550/N1547.lean) | Conditional radical inequality implies c>1+(i+3)^2/4; no spectral or graph bridge. | [source](../Sources/Range1501_1550.md#n1547) | [log](../Verification/Range1501_1550/N1547.log) | ✓ |
+| 1548 | [SmirnovDefectRadicalComparisons](../LeanMathProofs/Range1501_1550/N1548.lean) | Three explicit radical-defect comparisons. | [source](../Sources/Range1501_1550.md#n1548) | [log](../Verification/Range1501_1550/N1548.log) | ✓ |
+| 1549 | [ZhangLiuCycleComplementNoThree](../LeanMathProofs/Range1501_1550/N1549.lean) | Modulo cycle adjacency has no triple pairwise adjacent when n≥4; complement proper color classes at most two. | [source](../Sources/Range1501_1550.md#n1549) | [log](../Verification/Range1501_1550/N1549.log) | ✓ |
+| 1550 | [HuangKhovanovaUnderDownElimination](../LeanMathProofs/Range1501_1550/N1550.lean) | Conditional elimination recurrence gives E(2^a(2r+1))=2^a(2r+1)-r; no physical shuffle simulator. | [source](../Sources/Range1501_1550.md#n1550) | [log](../Verification/Range1501_1550/N1550.log) | ✓ |
+| 1551 | [ShaoJahanbaniDRSOSomborUpper](../LeanMathProofs/Range1551_1600/N1551.lean) | Positive real edge table: DRSO ≤ SO/min degree; no connected graph bridge. | [source](../Sources/Range1551_1600.md#n1551) | [log](../Verification/Range1551_1600/N1551.log) | ✓ |
+| 1552 | [SmirnovSubcubicIncidenceBound](../LeanMathProofs/Range1551_1600/N1552.lean) | Conditional incidence-table bound β+2γ, without graph structural equality. | [source](../Sources/Range1551_1600.md#n1552) | [log](../Verification/Range1551_1600/N1552.log) | ✓ |
+| 1553 | [HoangCliqueSlideUnion](../LeanMathProofs/Range1551_1600/N1553.lean) | Finite symmetric clique slide union is a clique of size k+1; maximum clique isolated. | [source](../Sources/Range1551_1600.md#n1553) | [log](../Verification/Range1551_1600/N1553.log) | ✓ |
+| 1554 | [ShaoJahanbaniDRSODiminishedLower](../LeanMathProofs/Range1551_1600/N1554.lean) | Positive real edge table: 2 DSO≤DRSO; no upper or equality claim. | [source](../Sources/Range1551_1600.md#n1554) | [log](../Verification/Range1551_1600/N1554.log) | ✓ |
+| 1555 | [MessegueMiretRowBasisSupportBound](../LeanMathProofs/Range1551_1600/N1555.lean) | Finite nonnegative integer row table with row sum d and column coverage has m≤gd; not matrix rank extraction. | [source](../Sources/Range1551_1600.md#n1555) | [log](../Verification/Range1551_1600/N1555.log) | ✓ |
+| 1556 | [GungorPadovanOddWeighted](../LeanMathProofs/Range1551_1600/N1556.lean) | Conditional P1=0 and odd recurrence yields odd weighted sum; not tiling proof. | [source](../Sources/Range1551_1600.md#n1556) | [log](../Verification/Range1551_1600/N1556.log) | ✓ |
+| 1557 | [ChalebgwaOreLargeOrderEstimate](../LeanMathProofs/Range1551_1600/N1557.lean) | p≥3,q≥5,N≥105 imply (N+1)/2≤N(1−1/p)(1−1/q)−3; no graph bridge. | [source](../Sources/Range1551_1600.md#n1557) | [log](../Verification/Range1551_1600/N1557.log) | ✓ |
+| 1559 | [BickleNearStarEdgeClassFormula](../LeanMathProofs/Range1551_1600/N1559.lean) | Weighted four edge classes simplify to stated near-star polynomial for n≥k+c+1; not graph realization. | [source](../Sources/Range1551_1600.md#n1559) | [log](../Verification/Range1551_1600/N1559.log) | ✓ |
+| 1560 | [AlbalahiHyperbolicSomborMonotone](../LeanMathProofs/Range1551_1600/N1560.lean) | Hyperbolic Sombor radical strictly decreases below fixed y and increases above it; not majorization theorem. | [source](../Sources/Range1551_1600.md#n1560) | [log](../Verification/Range1551_1600/N1560.log) | ✓ |
+| 1561 | [JiCyclicLiftEigenvector](../LeanMathProofs/Range1551_1600/N1561.lean) | Repeated eigenvector under given row-aggregation preserves eigenvalue equation; no graph construction or radius claim. | [source](../Sources/Range1551_1600.md#n1561) | [log](../Verification/Range1551_1600/N1561.log) | ✓ |
+| 1562 | [SmirnovDefectMonotonicity](../LeanMathProofs/Range1551_1600/N1562.lean) | Fixed positive a, a≤b<c implies strict increasing diminished Sombor defect. | [source](../Sources/Range1551_1600.md#n1562) | [log](../Verification/Range1551_1600/N1562.log) | ✓ |
 
 ## 专门公理体系专题 / Axiomatic studies (60)
 

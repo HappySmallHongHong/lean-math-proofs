@@ -1,3 +1,12 @@
 # Source and public-screening provenance / 题源与查重证据
 
 The numbered source guides link exact numbered proof identities to the preserved source labels, original public URLs and bounded screening records. [Evidence register](RECORDS.csv) records original document SHA-256 for each migrated document. Original archived package retained privately; these updated historical records are not new search results or fresh compiler logs. [Current logs](../Verification/README.md).
+
+## Current N1523–N1582
+
+- [Contest source and solution correspondence](Records/R0310.md)
+- [Journal source correspondence](Records/R0311.md)
+- [Framework source correspondence](Records/R0312.md)
+- [Current bounded screening, rejected candidates and hashes](Records/R0313.md)
+
+Third-party source documents remain private; indexed-only formula checks are explicitly distinguished from exact raw source hashes.

@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Numbered directory](../编号目录.md)
 
-## 竞赛与公开题单 / Competition problems (9)
+## 竞赛与公开题单 / Competition problems (10)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -15,8 +15,9 @@
 | 1074 | [Hypatia2008Q4c](../LeanMathProofs/Range1051_1100/N1074.lean) | For 100 terms each2 or −1, let k be number of 2s. Pair classes give P=2k(k−1)+(100−k)(99−k)/2−2k(100−k). Factor 2P+198=9(k−33)(k−34), nonnegative for integer k; minimum −99 attaine | [source](../Sources/Range1051_1100.md#n1074) | [log](../Verification/Range1051_1100/N1074.log) | ✓ |
 | 1109 | [COMC2006A7](../LeanMathProofs/Range1101_1150/N1109.lean) | Positive integer n, digit D 0..9, n/810=0.9D59D59D5…. Encode the actual infinite repeating block by a geometric series, prove its exact value (905+10D)/999, classify n=750,D=2. | [source](../Sources/Range1101_1150.md#n1109) | [log](../Verification/Range1101_1150/N1109.log) | ✓ |
 | 1169 | [COMC2004A7](../LeanMathProofs/Range1151_1200/N1169.lean) | All real a>1,b>0 with ab=a^b and a/b=a^(3b): a=4,b=1/2. Both directions with real rpow/log and sqrt. | [source](../Sources/Range1151_1200.md#n1169) | [log](../Verification/Range1151_1200/N1169.log) | ✓ |
+| 1525 | [CIMC2026A5LeakingTanks](../LeanMathProofs/Range1501_1550/N1525.lean) | Two 650 L tanks start 20 L and 0 L at time zero; fills and timed leaks give exactly 4, 55, 135 minutes of equal volumes. Piecewise volumes follow rates and shutoff; bounds over 0.. | [source](../Sources/Range1501_1550.md#n1525) | [log](../Verification/Range1501_1550/N1525.log) | ✓ |
 
-## 期刊与论文命题 / Journal propositions (198)
+## 期刊与论文命题 / Journal propositions (199)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -218,6 +219,7 @@
 | 1497 | [GaoRandicAuxiliaryMonotone](../LeanMathProofs/Range1451_1500/N1497.lean) | Explicit radical auxiliary F3 strictly increasing on ⟦1,∞), including exact derivative and its strict positivity. | [source](../Sources/Range1451_1500.md#n1497) | [log](../Verification/Range1451_1500/N1497.log) | ✓ |
 | 1502 | [KowitzFibonacciLogBalanceCriterion](../LeanMathProofs/Range1501_1550/N1502.lean) | Exact local ratio-inequality criterion underlying log-balanced product, including signed Cassini factor modeled by eps∈⟦-1,1⟧ and its given ratio hypothesis; not a full Fibonacci s | [source](../Sources/Range1501_1550.md#n1502) | [log](../Verification/Range1501_1550/N1502.log) | ✓ |
 | 1522 | [XuWangChenPadeExponential](../LeanMathProofs/Range1501_1550/N1522.lean) | Exact rational Padé bounds on exp(y) for 0<y<1 with denominator positivity, derivatives and strict-log comparison. | [source](../Sources/Range1501_1550.md#n1522) | [log](../Verification/Range1501_1550/N1522.log) | ✓ |
+| 1558 | [OmarExplicit48thRootBound](../LeanMathProofs/Range1551_1600/N1558.lean) | Explicit c=17,t=48 candidate bound (48!)^(1/48)·15^(17/48)/17<72/25, not asymptotic infimum. | [source](../Sources/Range1551_1600.md#n1558) | [log](../Verification/Range1551_1600/N1558.log) | ✓ |
 
 ## 专门公理体系专题 / Axiomatic studies (14)
 
