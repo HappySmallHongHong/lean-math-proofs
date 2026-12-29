@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1601_1650.N1638.full_cdf_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1638.cdf_inverse_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1638.inverse_cdf_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]

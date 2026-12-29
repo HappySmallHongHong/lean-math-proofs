@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1601_1650.N1629.pair_count_source_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1601_1650.N1629.upper_and_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1629.swap_partitions' depends on axioms: [propext, Classical.choice, Quot.sound]

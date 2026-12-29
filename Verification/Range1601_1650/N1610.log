@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1601_1650.N1610.inner_diameter' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1610.augmented_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]

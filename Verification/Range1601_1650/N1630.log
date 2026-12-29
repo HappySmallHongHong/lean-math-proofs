@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1601_1650.N1630.loss_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1630.loss_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1630.loss_subadditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1630.triangle_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1630.relation_to_jaccard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1630.mismatch_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]

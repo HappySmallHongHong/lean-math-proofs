@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Numbered directory](../编号目录.md)
 
-## 竞赛与公开题单 / Competition problems (257)
+## 竞赛与公开题单 / Competition problems (266)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -263,8 +263,17 @@
 | 1539 | [Hypatia2026Q2bPeakInterval](../LeanMathProofs/Range1501_1550/N1539.lean) | Exactly nine increasing-digit palindromes ABCBA with 0<A<B<C<10 lie strictly between 36245 and 45932. Exact list membership, digit injection, finite count. | [source](../Sources/Range1501_1550.md#n1539) | [log](../Verification/Range1501_1550/N1539.log) | ✓ |
 | 1540 | [Hypatia2026Q2cPeakMultiple](../LeanMathProofs/Range1501_1550/N1540.lean) | Peak numbers divisible by 15 are exactly 56865 and 57975. Digit bounds and exhaustive kernel-checked equivalence. | [source](../Sources/Range1501_1550.md#n1540) | [log](../Verification/Range1501_1550/N1540.log) | ✓ |
 | 1542 | [Hypatia2026Q4cSorensenExamples](../LeanMathProofs/Range1501_1550/N1542.lean) | Two distinct Sorensen numbers are 1105 and 12025, each with three prescribed positive-square decompositions. Verifies both witnesses and independently derives a polynomial family s | [source](../Sources/Range1501_1550.md#n1542) | [log](../Verification/Range1501_1550/N1542.log) | ✓ |
+| 1583 | [Pascal2024Q18](../LeanMathProofs/Range1551_1600/N1583.lean) | L5: theorem word_value (s e t h a m : ℝ) (hs : s+e+t=2) (hh : h+a+t=7) (ht : t+a+s+t+e=3) (hm : m+a+t=4) : m+a+t+h=10; L10: theorem compatible : ∃ s e t h a m : ℝ, s+e+t=2 ∧ h+a+t= | [source](../Sources/Range1551_1600.md#n1583) | [log](../Verification/Range1551_1600/N1583.log) | ✓ |
+| 1584 | [Pascal2024Q20](../LeanMathProofs/Range1551_1600/N1584.lean) | L10: theorem upper (N : ℕ) (h1 : 1000000 ≤ N) (h2 : N ≤ 10000000) : digitSum (25*N) ≤ 67; L24: theorem attained : ∃ N : ℕ, 1000000 ≤ N ∧ N ≤ 10000000 ∧ digitSum (25*N)=67 | [source](../Sources/Range1551_1600.md#n1584) | [log](../Verification/Range1551_1600/N1584.log) | ✓ |
+| 1585 | [Pascal2024Q21](../LeanMathProofs/Range1551_1600/N1585.lean) | L12: theorem unique_counts (r1 r2 r3 c1 c2 c3 : ℕ) (h : realizes r1 r2 r3 c1 c2 c3) : r1=1 ∧ r2=3 ∧ r3=2 ∧ c1=3 ∧ c2=0 ∧ c3=2 ∧ r1+r2+r3+c1+c2+c3=11; L18: theorem witness : realize | [source](../Sources/Range1551_1600.md#n1585) | [log](../Verification/Range1551_1600/N1585.log) | ✓ |
+| 1588 | [Pascal2024Q25](../LeanMathProofs/Range1551_1600/N1588.lean) | L6: theorem quotient_integral (a b c : ℕ) : 3^c ∣ 3^a * 3^b ↔ c ≤ a+b; L16: theorem count : (∑ a : Fin 8, ∑ b : Fin 8, ∑ c : Fin 8, if valid a b c then (1:ℕ) else 0) = 86 | [source](../Sources/Range1551_1600.md#n1588) | [log](../Verification/Range1551_1600/N1588.log) | ✓ |
+| 1590 | [Pascal2025Q21](../LeanMathProofs/Range1551_1600/N1590.lean) | L5: theorem minimal_perimeter (a b : ℕ) (h1 : 0<a) (h2 : 0<b) (hp : 7 ∣ 2*(a+b)) (ha : 9 ∣ a*b) : 28 ≤ 2*(a+b); L12: theorem witness : ∃ a b : ℕ, 0<a ∧ 0<b ∧ 7 ∣ 2*(a+b) ∧ 9 ∣ a*b  | [source](../Sources/Range1551_1600.md#n1590) | [log](../Verification/Range1551_1600/N1590.log) | ✓ |
+| 1593 | [Pascal2025Q25](../LeanMathProofs/Range1551_1600/N1593.lean) | L29: theorem original_count : (∑ a : Fin 10, ∑ b : Fin 10, ∑ c : Fin 10, if 36 ∣ total a.val b.val c.val then (1:ℕ) else 0) = 81; L10: theorem criterion (a b c : Fin 10) : 36 ∣ tot | [source](../Sources/Range1551_1600.md#n1593) | [log](../Verification/Range1551_1600/N1593.log) | ✓ |
+| 1597 | [Gauss2026G7Q23](../LeanMathProofs/Range1551_1600/N1597.lean) | L12: theorem direct_counts (b1 r1 b2 r2 : ℕ) (hb1 : 0<b1) (_hr1 : 0<r1) (hb2 : 0<b2) (_hr2 : 0<r2) (h1 : 7*b1=3*r1) (h2 : 5*b2=2*r2) (hr : r1+r2=89) : 36 ≤ b1+b2; L6: theorem lower | [source](../Sources/Range1551_1600.md#n1597) | [log](../Verification/Range1551_1600/N1597.log) | ✓ |
+| 1598 | [Gauss2026G7Q24](../LeanMathProofs/Range1551_1600/N1598.lean) | L13: theorem bounds (a b c d e : ℕ) (h : sorrol a b c d e) : 12583 ≤ num a b c d e ∧ num a b c d e ≤ 97561; L22: theorem attained : sorrol 1 2 5 8 3 ∧ sorrol 9 7 5 6 1 ∧ num 9 7 5  | [source](../Sources/Range1551_1600.md#n1598) | [log](../Verification/Range1551_1600/N1598.log) | ✓ |
+| 1600 | [Gauss2026G8Q20](../LeanMathProofs/Range1551_1600/N1600.lean) | L5: theorem unique (a b c : ℕ) (ha : 0<a) (hb : 0<b) (hc : 0<c) (h : (a:ℚ)+1/((b:ℚ)+1/(c:ℚ))=90/11) : a=8 ∧ b=5 ∧ c=2; L39: theorem witness : (8:ℚ)+1/(5+1/2)=90/11 ∧ 8+5+2=15 | [source](../Sources/Range1551_1600.md#n1600) | [log](../Verification/Range1551_1600/N1600.log) | ✓ |
 
-## 期刊与论文命题 / Journal propositions (105)
+## 期刊与论文命题 / Journal propositions (106)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -373,3 +382,4 @@
 | 1420 | [B25JournalSchwabTheorem12](../LeanMathProofs/Range1401_1450/N1420.lean) | Full geometric convolution identity; zero-based sum reindexes i=1..n. | [source](../Sources/Range1401_1450.md#n1420) | [log](../Verification/Range1401_1450/N1420.log) | ✓ |
 | 1421 | [B25JournalSchwabTheorem5a](../LeanMathProofs/Range1401_1450/N1421.lean) | Both identities of Theorem 5(a), odd and even weighted Lucas sums. | [source](../Sources/Range1401_1450.md#n1421) | [log](../Verification/Range1401_1450/N1421.log) | ✓ |
 | 1422 | [B25JournalShakovLemma5](../LeanMathProofs/Range1401_1450/N1422.lean) | Full integer pair tree invariant under exact printed edges; positive first component, nonnegative second, divisibility. | [source](../Sources/Range1401_1450.md#n1422) | [log](../Verification/Range1401_1450/N1422.log) | ✓ |
+| 1620 | [MunagiPowerTwoFactorEncoding](../LeanMathProofs/Range1601_1650/N1620.lean) | Power-of-two ordered-factor exponent encoding: product and exact multiplicity of factor 2. Pre-enumeration identity, not source full binomial count. | [source](../Sources/Range1601_1650.md#n1620) | [log](../Verification/Range1601_1650/N1620.log) | ✓ |

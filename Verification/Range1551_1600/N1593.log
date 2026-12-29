@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1551_1600.N1593.original_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1593.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1593.count_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1551_1600.N1593.count' depends on axioms: [propext, Classical.choice, Quot.sound]

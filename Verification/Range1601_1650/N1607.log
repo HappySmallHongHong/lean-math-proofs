@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1601_1650.N1607.minimum_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1607.support_dominates' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1607.support_weight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1607.equality_forces_ones' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1601_1650.N1639.complementary_quantile_reciprocal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1601_1650.N1639.half_beta_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
