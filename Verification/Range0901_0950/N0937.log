@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0901_0950.N0937.lowerReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0937.real_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0937.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]

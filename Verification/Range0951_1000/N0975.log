@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0951_1000.N0975.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0975.domainModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0975.nonDomainModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0975.nonDomainWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0975.excludedZMod4' depends on axioms: [propext, Classical.choice, Quot.sound]

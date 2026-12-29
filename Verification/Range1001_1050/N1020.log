@@ -1,0 +1,1 @@
+'LeanMathProofs.Range1001_1050.N1020.parabola_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]

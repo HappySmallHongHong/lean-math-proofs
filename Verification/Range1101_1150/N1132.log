@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1101_1150.N1132.equal_closed_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1132.equal_nonzero_slice' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'LeanMathProofs.Range0351_0400.N0374.correctedSection' does not depend on any axioms
+'LeanMathProofs.Range0351_0400.N0374.finiteFalseNeighbourhood' does not depend on any axioms
+'LeanMathProofs.Range0351_0400.N0374.monoL' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0374.monoR' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0374.extensive' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0374.idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0374.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0374.notSymm' depends on axioms: [propext, Classical.choice, Quot.sound]

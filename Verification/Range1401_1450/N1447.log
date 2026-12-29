@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1401_1450.N1447.eighth' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1447.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1447.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1447.attained' does not depend on any axioms

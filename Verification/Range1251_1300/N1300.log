@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1251_1300.N1300.mean_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1300.outside_frozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1300.inside_exact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1300.remains_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1300.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

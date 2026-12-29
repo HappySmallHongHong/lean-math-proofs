@@ -1,5 +1,0 @@
-c1fa8804c8ef22cb1aabf07d5c54f394c7fa54146422ab60e8e788e659f91f0b  LeanMathProofs/Batch25/BrysMedcoupleKernel.lean
-'Batch25.BrysMedcoupleKernel.bounded_and_affine_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.BrysMedcoupleKernel.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.BrysMedcoupleKernel.asymmetry_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
-EXIT=0

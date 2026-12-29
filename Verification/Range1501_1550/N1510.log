@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1501_1550.N1510.indicator_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1510.scale_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1510.comparison_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1510.two_point_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1510.tail_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1510.two_point_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]

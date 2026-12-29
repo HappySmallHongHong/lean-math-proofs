@@ -1,0 +1,8 @@
+'LeanMathProofs.Range0601_0650.N0610.equivariant' does not depend on any axioms
+'LeanMathProofs.Range0601_0650.N0610.example1Fails' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0601_0650.N0610.repaired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0601_0650.N0610.trivialWithBond' does not depend on any axioms
+'LeanMathProofs.Range0601_0650.N0610.example2Model' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0601_0650.N0610.example2Fails' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0601_0650.N0610.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0601_0650.N0610.actualNontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]

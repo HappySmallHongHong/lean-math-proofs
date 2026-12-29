@@ -1,8 +1,0 @@
-Screening identifiers and counts; source snippets omitted.
-WorkbookPlus records 140214 counts {'HartmannSchumacherOrthogonalDoubleCover': 0, 'NeumaierRectagraph': 0, 'BlockingSemioval': 0, 'GammaIncidenceSpace': 0}
-miniF2F records 492 counts {'HartmannSchumacherOrthogonalDoubleCover': 0, 'NeumaierRectagraph': 0, 'BlockingSemioval': 0, 'GammaIncidenceSpace': 0}
-ProofNet source records 131 counts {'HartmannSchumacherOrthogonalDoubleCover': 0, 'NeumaierRectagraph': 0, 'BlockingSemioval': 0, 'GammaIncidenceSpace': 0}
-ProofNet datasets records 99884 counts {'HartmannSchumacherOrthogonalDoubleCover': 0, 'NeumaierRectagraph': 0, 'BlockingSemioval': 0, 'GammaIncidenceSpace': 0}
-Compfiles records 683 counts {'HartmannSchumacherOrthogonalDoubleCover': 0, 'NeumaierRectagraph': 0, 'BlockingSemioval': 0, 'GammaIncidenceSpace': 0}
-Mathlib records 6305 counts {'HartmannSchumacherOrthogonalDoubleCover': 0, 'NeumaierRectagraph': 0, 'BlockingSemioval': 0, 'GammaIncidenceSpace': 0}
-baseline records 802 counts {'HartmannSchumacherOrthogonalDoubleCover': 0, 'NeumaierRectagraph': 0, 'BlockingSemioval': 0, 'GammaIncidenceSpace': 0}

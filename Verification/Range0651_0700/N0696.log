@@ -1,0 +1,4 @@
+'LeanMathProofs.Range0651_0700.N0696.distanceDiff' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0696.localRanking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0696.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0696.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]

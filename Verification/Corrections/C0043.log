@@ -1,0 +1,8 @@
+'LeanMathProofs.Corrections.C0043.exact_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0043.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0043.diff_from_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0043.weight_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0043.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0043.strict_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0043.min_is_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0043.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]

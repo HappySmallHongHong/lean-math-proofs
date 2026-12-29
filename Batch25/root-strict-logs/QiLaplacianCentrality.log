@@ -1,4 +1,0 @@
-dfb6efc90e5134d171a8886a06b54966d3ffa3d4705bcdec7eecffbe1731976c  LeanMathProofs/Batch25/QiLaplacianCentrality.lean
-'Batch25.QiLaplacianCentrality.center_and_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.QiLaplacianCentrality.asymmetric_model' depends on axioms: [propext, Classical.choice, Quot.sound]
-EXIT=0

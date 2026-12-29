@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0601_0650.N0607.commonThree' does not depend on any axioms
+'LeanMathProofs.Range0601_0650.N0607.model' depends on axioms: [propext, Classical.choice, Quot.sound]

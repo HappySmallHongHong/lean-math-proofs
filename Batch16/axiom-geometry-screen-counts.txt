@@ -1,7 +1,0 @@
-WorkbookPlus records 140214 counts {'BangJensenQuasiTransitiveDigraph': 0, 'BennettMendelsohnTripleSystem': 0, 'GnilkeDesignMosaic': 0, 'AntiPaschSteinerTripleSystem': 0}
-miniF2F records 492 counts {'BangJensenQuasiTransitiveDigraph': 0, 'BennettMendelsohnTripleSystem': 0, 'GnilkeDesignMosaic': 0, 'AntiPaschSteinerTripleSystem': 0}
-ProofNet source records 131 counts {'BangJensenQuasiTransitiveDigraph': 0, 'BennettMendelsohnTripleSystem': 0, 'GnilkeDesignMosaic': 0, 'AntiPaschSteinerTripleSystem': 0}
-ProofNet datasets records 99884 counts {'BangJensenQuasiTransitiveDigraph': 0, 'BennettMendelsohnTripleSystem': 0, 'GnilkeDesignMosaic': 0, 'AntiPaschSteinerTripleSystem': 0}
-Compfiles records 683 counts {'BangJensenQuasiTransitiveDigraph': 0, 'BennettMendelsohnTripleSystem': 0, 'GnilkeDesignMosaic': 0, 'AntiPaschSteinerTripleSystem': 0}
-Mathlib records 6305 counts {'BangJensenQuasiTransitiveDigraph': 0, 'BennettMendelsohnTripleSystem': 0, 'GnilkeDesignMosaic': 0, 'AntiPaschSteinerTripleSystem': 0}
-baseline records 862 counts {'BangJensenQuasiTransitiveDigraph': 0, 'BennettMendelsohnTripleSystem': 0, 'GnilkeDesignMosaic': 0, 'AntiPaschSteinerTripleSystem': 0}

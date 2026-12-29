@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1351_1400.N1386.sum_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1386.adjacent_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1386.increasing_expected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1386.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

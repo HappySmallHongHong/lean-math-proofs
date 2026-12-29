@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1351_1400.N1362.market_clearing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1362.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1362.price_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1362.one_step_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1362.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

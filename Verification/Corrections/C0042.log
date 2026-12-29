@@ -1,0 +1,8 @@
+'LeanMathProofs.Corrections.C0042.q_le_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0042.range_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0042.p_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0042.q_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0042.q_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0042.p_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0042.forward_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0042.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]

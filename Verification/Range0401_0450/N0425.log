@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0401_0450.N0425.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0401_0450.N0425.reverseTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0401_0450.N0425.model' depends on axioms: [propext, Classical.choice, Quot.sound]

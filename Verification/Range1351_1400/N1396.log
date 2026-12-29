@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1351_1400.N1396.path_two_ends' does not depend on any axioms
+'LeanMathProofs.Range1351_1400.N1396.directed_four_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1396.directed_four_requires_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1351_1400.N1396.directed_six_three' depends on axioms: [propext, Quot.sound]

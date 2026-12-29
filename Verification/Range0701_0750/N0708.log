@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0701_0750.N0708.part_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0708.part_b' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LeanMathProofs.Corrections.C0007.width_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0007.direct_width' depends on axioms: [propext]
+'LeanMathProofs.Corrections.C0007.direct_capacity' depends on axioms: [propext]

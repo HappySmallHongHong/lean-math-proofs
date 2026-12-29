@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0501_0550.N0516.supportClosure' does not depend on any axioms
+'LeanMathProofs.Range0501_0550.N0516.supportedConflict' does not depend on any axioms
+'LeanMathProofs.Range0501_0550.N0516.mediatedConflict' does not depend on any axioms
+'LeanMathProofs.Range0501_0550.N0516.supportedWitness' depends on axioms: [propext]
+'LeanMathProofs.Range0501_0550.N0516.exampleCoherent' depends on axioms: [propext]

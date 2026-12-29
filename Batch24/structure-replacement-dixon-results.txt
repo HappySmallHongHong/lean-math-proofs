@@ -1,7 +1,0 @@
-B23 1471
-mathlib 6305
-miniF2F_ProofNet_compfiles 1366
-StatLean 1192
-additional_public 4190
-Workbook 140214
-DixonExtremeGapRatio B23=0 mathlib=0 miniF2F_ProofNet_compfiles=0 StatLean=0 additional_public=0 Workbook=0

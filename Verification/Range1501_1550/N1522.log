@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1501_1550.N1522.pade_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1522.polynomials_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1522.p_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1522.q_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]

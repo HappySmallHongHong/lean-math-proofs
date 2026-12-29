@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0251_0300.N0279.inner_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0251_0300.N0279.pair_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0251_0300.N0279.minimal_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]

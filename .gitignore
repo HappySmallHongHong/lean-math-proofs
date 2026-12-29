@@ -3,3 +3,6 @@
 *.ilean
 *.trace
 *.log
+
+.numeric-build/
+__pycache__/

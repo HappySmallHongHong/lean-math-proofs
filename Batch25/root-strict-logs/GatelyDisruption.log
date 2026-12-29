@@ -1,6 +1,0 @@
-48f1d0b0db84f73cd8cdcbe9087ddc358a9bca647740774ef3417653d6ac4100  LeanMathProofs/Batch25/GatelyDisruption.lean
-'Batch25.GatelyDisruption.degenerate_propensity' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.GatelyDisruption.source_example_nonunique' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.GatelyDisruption.equal_disruptions_and_efficiency' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.GatelyDisruption.three_player_model' depends on axioms: [propext, Classical.choice, Quot.sound]
-EXIT=0

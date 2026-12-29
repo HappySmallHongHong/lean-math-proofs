@@ -1,0 +1,5 @@
+'LeanMathProofs.Corrections.C0038.op_eq_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0038.printed_one_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0038.repaired_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0038.zero_is_only_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0038.repaired_not_BE' depends on axioms: [propext, Classical.choice, Quot.sound]

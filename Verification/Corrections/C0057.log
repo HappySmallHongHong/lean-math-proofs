@@ -1,0 +1,4 @@
+'LeanMathProofs.Corrections.C0057.actual_factors' does not depend on any axioms
+'LeanMathProofs.Corrections.C0057.prime_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0057.composite_1817' depends on axioms: [propext]
+'LeanMathProofs.Corrections.C0057.valid_small_factor' depends on axioms: [propext]

@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0651_0700.N0663.symLaws' depends on axioms: [propext]
+'LeanMathProofs.Range0651_0700.N0663.sym_comm' depends on axioms: [propext]
+'LeanMathProofs.Range0651_0700.N0663.sym_top_iff' depends on axioms: [propext]
+'LeanMathProofs.Range0651_0700.N0663.sym_transport' does not depend on any axioms
+'LeanMathProofs.Range0651_0700.N0663.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0663.model_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

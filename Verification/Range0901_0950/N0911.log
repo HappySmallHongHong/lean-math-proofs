@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0901_0950.N0911.exactRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0911.defaultProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0911.revealedPreference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0911.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0911.sample' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'LeanMathProofs.Corrections.C0034.printed_tail_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0034.corrected_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0034.corrected_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0034.printed_example_not_violation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Corrections.C0034.repaired_example_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0034.exact_median_model' depends on axioms: [propext, Classical.choice, Quot.sound]

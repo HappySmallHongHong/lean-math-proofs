@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1351_1400.N1370.chance_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1370.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1370.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1370.chance_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

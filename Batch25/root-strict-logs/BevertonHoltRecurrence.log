@@ -1,5 +1,0 @@
-62c00af98f8b951e53d082d2ec8ae6bbc9dbdfdd235838dbd8aafc44df95f1a5  LeanMathProofs/Batch25/BevertonHoltRecurrence.lean
-'Batch25.BevertonHoltRecurrence.unique_positive_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.BevertonHoltRecurrence.reciprocal_linearization' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.BevertonHoltRecurrence.valid_model' depends on axioms: [propext, Classical.choice, Quot.sound]
-EXIT=0

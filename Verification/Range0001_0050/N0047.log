@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0001_0050.N0047.dist_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0001_0050.N0047.dist_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0001_0050.N0047.dist_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0001_0050.N0047.dist_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0001_0050.N0047.model' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'LeanMathProofs.Corrections.C0027.original_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0027.painted_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0027.unpainted_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0027.printed_false' does not depend on any axioms
+'LeanMathProofs.Corrections.C0027.count_correct' does not depend on any axioms
+'LeanMathProofs.Corrections.C0027.paint_needed' depends on axioms: [propext, Classical.choice, Quot.sound]

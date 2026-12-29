@@ -1,0 +1,6 @@
+'LeanMathProofs.Corrections.C0017.difference_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0017.printed_sum_zero_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0017.printed_rec_false' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Corrections.C0017.period_six' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Corrections.C0017.shifted_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0017.source_target' depends on axioms: [propext, Classical.choice, Quot.sound]

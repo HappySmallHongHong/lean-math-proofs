@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1251_1300.N1258.gap_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1258.optimum_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1258.allocation_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1258.nontrivial_model' depends on axioms: [propext, Classical.choice, Quot.sound]

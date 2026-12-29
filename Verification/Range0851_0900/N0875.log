@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0851_0900.N0875.alreadyAP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0875.repairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0875.part_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0875.part_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0875.part_c' depends on axioms: [propext, Classical.choice, Quot.sound]

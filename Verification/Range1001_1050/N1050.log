@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1001_1050.N1050.recurrences' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1050.part_a' does not depend on any axioms
+'LeanMathProofs.Range1001_1050.N1050.part_b' depends on axioms: [propext, Quot.sound]

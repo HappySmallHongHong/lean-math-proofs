@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0651_0700.N0652.points_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0652.answer' depends on axioms: [propext, Classical.choice, Quot.sound]

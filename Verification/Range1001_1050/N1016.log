@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1001_1050.N1016.sum_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1016.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1016.exact_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1016.first_min' depends on axioms: [propext, Classical.choice, Quot.sound]

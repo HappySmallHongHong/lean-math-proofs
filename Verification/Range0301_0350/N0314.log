@@ -1,0 +1,5 @@
+Try this: ring_nf
+Try this: ring_nf
+'LeanMathProofs.Range0301_0350.N0314.source_signed_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0301_0350.N0314.source_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0301_0350.N0314.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

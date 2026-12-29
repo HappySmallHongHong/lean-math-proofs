@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0801_0850.N0818.integer_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0818.max_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0818.attained' depends on axioms: [propext]

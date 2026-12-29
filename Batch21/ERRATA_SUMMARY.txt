@@ -1,4 +1,0 @@
-3 source-local corrections, independent and not counted in main 60:
-COMC 2004 B2(c), p13 coefficient typo — Errata/COMC2004B2cCoefficient.md
-Călugăreanu (2018), p147 nilpotent element count — Errata/Calugareanu-2018-NilpotentCount.md
-Gao–Hou (2025), Corollary 2.16 p39 pointwise converse false — Errata/GaoHou-Corollary216.md

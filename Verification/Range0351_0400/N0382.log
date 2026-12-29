@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0351_0400.N0382.layerChanging' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0382.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0382.modelTriangleFree' depends on axioms: [propext, Classical.choice, Quot.sound]

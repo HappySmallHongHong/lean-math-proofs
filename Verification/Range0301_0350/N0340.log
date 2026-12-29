@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0301_0350.N0340.digit_sums_iff' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0301_0350.N0340.output_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0301_0350.N0340.count' depends on axioms: [propext, Classical.choice, Quot.sound]

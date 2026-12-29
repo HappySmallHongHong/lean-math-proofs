@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0851_0900.N0881.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0881.fractional_answer' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1251_1300.N1251.curvature_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1251.exact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1251.minimizer_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1251.nontrivial_model' depends on axioms: [propext, Classical.choice, Quot.sound]

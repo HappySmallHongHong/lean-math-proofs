@@ -1,0 +1,4 @@
+'LeanMathProofs.Range0051_0100.N0070.diagonal_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0051_0100.N0070.diagonal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0051_0100.N0070.relaxed_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0051_0100.N0070.model' depends on axioms: [propext, Classical.choice, Quot.sound]

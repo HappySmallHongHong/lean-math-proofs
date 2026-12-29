@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0701_0750.N0717.perimeter_exact' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0717.nodup' does not depend on any axioms
+'LeanMathProofs.Range0701_0750.N0717.point_count' does not depend on any axioms
+'LeanMathProofs.Range0701_0750.N0717.triples_exact' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0717.triples_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0717.answer' depends on axioms: [propext]

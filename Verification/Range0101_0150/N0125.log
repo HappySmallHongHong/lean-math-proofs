@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0101_0150.N0125.selfBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0125.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0125.failsPartial' depends on axioms: [propext, Classical.choice, Quot.sound]

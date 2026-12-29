@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1401_1450.N1411.reduced_unicellular_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

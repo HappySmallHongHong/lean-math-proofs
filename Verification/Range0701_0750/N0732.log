@@ -1,0 +1,7 @@
+'LeanMathProofs.Range0701_0750.N0732.iterate_one' depends on axioms: [propext]
+'LeanMathProofs.Range0701_0750.N0732.upper_swap' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0732.upper_filter' does not depend on any axioms
+'LeanMathProofs.Range0701_0750.N0732.monotone_left' does not depend on any axioms
+'LeanMathProofs.Range0701_0750.N0732.transitive_relation' does not depend on any axioms
+'LeanMathProofs.Range0701_0750.N0732.boolModel' does not depend on any axioms
+'LeanMathProofs.Range0701_0750.N0732.bool_not_BE' does not depend on any axioms

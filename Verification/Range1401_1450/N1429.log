@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1401_1450.N1429.no_three_colors' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1429.four_colors' depends on axioms: [propext]

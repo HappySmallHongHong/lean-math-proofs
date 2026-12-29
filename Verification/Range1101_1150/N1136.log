@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1101_1150.N1136.legal_exact' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1136.winning_iff_move' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1136.first_move_two_legal' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1136.opponent_loses_after_two' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1136.response_guarantees' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1136.response_terminal' depends on axioms: [propext, Quot.sound]

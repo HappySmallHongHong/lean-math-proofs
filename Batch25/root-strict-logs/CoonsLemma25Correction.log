@@ -1,6 +1,0 @@
-0f4b3b877a209725c512b9c60fe8d6f06bb7fc3afac113dd710f3c70a7977f04  Errata/CoonsLemma25Correction.lean
-'CoonsLemma25Correction.corrected_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
-'CoonsLemma25Correction.abb_occurrence_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
-'CoonsLemma25Correction.abb_max_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
-'CoonsLemma25Correction.printed_display_false' does not depend on any axioms
-EXIT=0

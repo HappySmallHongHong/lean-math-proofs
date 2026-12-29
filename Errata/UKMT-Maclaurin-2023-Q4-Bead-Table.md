@@ -1,4 +1,0 @@
-# UKMT Maclaurin Olympiad 2023 Q4: discarded table row
-[Official solution PDF p.5](https://ukmt.org.uk/wp-content/uploads/2023/08/Maclaurin-2023-Solutions.pdf#page=5), last row of the factor-pair table, visually inspected on 2026-12-27. For factors m=n=15, the printed row lists (r,y,b)=(0,0,0), although the previously stated relation b=r+30 forces b=30 if r=0. Substituting m=n=15 in 2r=m+n−30 and 2y=m−n confirms r=y=0. The corrected row is therefore (0,0,30).
-
-This candidate must still be excluded from the domain requiring positive integer bead counts (and the ratio r/y is undefined); the four actual solutions remain 2,10,24,98 red beads. The independent companion `UKMTMaclaurin2023BeadTable.lean` proves the corrected row and its exclusion. This is a local table typo, not a failure of the mathematical solution, and is not claimed as an author-issued erratum; it is not counted as a new contest main proof.

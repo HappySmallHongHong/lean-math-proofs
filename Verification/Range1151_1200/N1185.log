@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1151_1200.N1185.accept_low_offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1151_1200.N1185.proposer_fairness_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1151_1200.N1185.model_rejects_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]

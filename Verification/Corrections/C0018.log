@@ -1,0 +1,5 @@
+'LeanMathProofs.Corrections.C0018.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0018.corrected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0018.exists_corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0018.negative_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0018.coincident_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

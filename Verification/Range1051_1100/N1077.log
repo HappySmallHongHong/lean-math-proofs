@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1051_1100.N1077.antisymmetricComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1077.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1077.cyclicWitness' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LeanMathProofs.Corrections.C0032.original_forward' depends on axioms: [propext]
+'LeanMathProofs.Corrections.C0032.corrected_nonunits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0032.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

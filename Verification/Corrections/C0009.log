@@ -1,0 +1,4 @@
+'LeanMathProofs.Corrections.C0009.hypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0009.eq11_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0009.eq12_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0009.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]

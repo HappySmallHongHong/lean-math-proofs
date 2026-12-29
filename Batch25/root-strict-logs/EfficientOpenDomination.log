@@ -1,7 +1,0 @@
-0b639d6fc5db6851fa9546e72bbba30aadb644a545820f1409d0efa990478145  LeanMathProofs/Batch25/EfficientOpenDomination.lean
-'Batch25.EfficientOpenDomination.periodic_reduction' depends on axioms: [propext, Quot.sound]
-'Batch25.EfficientOpenDomination.cycle_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.EfficientOpenDomination.four_period' depends on axioms: [propext]
-'Batch25.EfficientOpenDomination.period_four_model' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.EfficientOpenDomination.no_period_two' does not depend on any axioms
-EXIT=0

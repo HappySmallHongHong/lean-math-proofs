@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1201_1250.N1245.excess_over_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1245.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1245.full_overlap_characterizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1201_1250.N1245.nontrivial_model' depends on axioms: [propext, Classical.choice, Quot.sound]

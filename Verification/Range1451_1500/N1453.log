@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1451_1500.N1453.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1453.mirror_good' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1453.block_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1453.block_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1453.classify' depends on axioms: [propext, Classical.choice, Quot.sound]

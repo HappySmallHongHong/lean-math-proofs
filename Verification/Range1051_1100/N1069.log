@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1051_1100.N1069.predictionImproves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1069.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1069.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1069.asymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]

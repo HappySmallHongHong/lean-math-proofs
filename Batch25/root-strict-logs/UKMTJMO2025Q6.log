@@ -1,5 +1,0 @@
-f6c847bf87c382d9b915a595034519234281e4af205c7dbe6b13c6acb6a7cecb  LeanMathProofs/Batch25/UKMTJMO2025Q6.lean
-'UKMTJMO2025Q6.finite_window' depends on axioms: [propext, Classical.choice, Quot.sound]
-'UKMTJMO2025Q6.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
-'UKMTJMO2025Q6.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
-EXIT=0

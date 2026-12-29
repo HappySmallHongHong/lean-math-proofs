@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0201_0250.N0238.symmetric_top_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0201_0250.N0238.possible_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]

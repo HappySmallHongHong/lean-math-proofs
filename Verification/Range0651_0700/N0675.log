@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0651_0700.N0675.reversible' depends on axioms: [propext]
+'LeanMathProofs.Range0651_0700.N0675.semicommutative' depends on axioms: [propext]
+'LeanMathProofs.Range0651_0700.N0675.symmetric' depends on axioms: [propext]
+'LeanMathProofs.Range0651_0700.N0675.reflexive' depends on axioms: [propext]
+'LeanMathProofs.Range0651_0700.N0675.model' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0675.model_nontrivial' depends on axioms: [propext, Quot.sound]

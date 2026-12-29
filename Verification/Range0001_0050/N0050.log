@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0001_0050.N0050.triangle_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0001_0050.N0050.config_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

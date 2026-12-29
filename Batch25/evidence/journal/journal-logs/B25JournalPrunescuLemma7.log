@@ -1,1 +1,0 @@
-'B25JournalPrunescuLemma7.modular_remainder_extraction' depends on axioms: [propext, Classical.choice, Quot.sound]

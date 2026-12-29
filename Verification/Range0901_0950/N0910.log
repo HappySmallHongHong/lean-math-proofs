@@ -1,0 +1,17 @@
+'LeanMathProofs.Range0901_0950.N0910.refl' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0910.antisymm' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0910.trans' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0910.lowerL' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0910.lowerR' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0910.zero_le' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0910.le_zeroStar' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0910.orth_symm' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0910.star_iff_orthogonal' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0910.double_extensive' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0910.antitone' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0910.triple_star' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0910.star_top_zero' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0910.glivenko_maximal' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0910.glivenko_unique_regular' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0910.model' depends on axioms: [propext]
+'LeanMathProofs.Range0901_0950.N0910.model_nonassociative' depends on axioms: [propext]

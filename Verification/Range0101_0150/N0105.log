@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0101_0150.N0105.alpha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0105.model' does not depend on any axioms

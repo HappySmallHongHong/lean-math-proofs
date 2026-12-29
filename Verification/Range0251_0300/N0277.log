@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0251_0300.N0277.coordinate_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0251_0300.N0277.maximum_intercept' depends on axioms: [propext, Classical.choice, Quot.sound]

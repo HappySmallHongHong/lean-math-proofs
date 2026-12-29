@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0201_0250.N0223.boundedPerturb' depends on axioms: [propext]
+'LeanMathProofs.Range0201_0250.N0223.coarseNeighborhood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0201_0250.N0223.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

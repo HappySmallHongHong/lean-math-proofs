@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0101_0150.N0103.solution' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0103.attained' depends on axioms: [propext, Classical.choice, Quot.sound]

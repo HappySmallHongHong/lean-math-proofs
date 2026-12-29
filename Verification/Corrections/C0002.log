@@ -1,0 +1,5 @@
+'LeanMathProofs.Corrections.C0002.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0002.inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0002.corrected_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0002.positive_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0002.printed_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

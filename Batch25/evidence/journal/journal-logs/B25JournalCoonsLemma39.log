@@ -1,6 +1,0 @@
-'B25JournalCoonsLemma39.eigenvalues_exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
-'B25JournalCoonsLemma39.tau_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
-'B25JournalCoonsLemma39.tau'_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
-'B25JournalCoonsLemma39.tau_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
-'B25JournalCoonsLemma39.fibonacci_matrix_eigenvectors' depends on axioms: [propext, Classical.choice, Quot.sound]
-'B25JournalCoonsLemma39.fibonacci_conjugate_eigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1201_1250.N1207.den_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1207.common_recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1207.between_strata' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1207.model_between' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1151_1200.N1184.pareto' depends on axioms: [propext]
+'LeanMathProofs.Range1151_1200.N1184.nontransitive_cycle' depends on axioms: [propext]
+'LeanMathProofs.Range1151_1200.N1184.veto_changes_result' depends on axioms: [propext]

@@ -1,39 +1,9 @@
-# Release and recovery checklist / 批次发布与恢复清单
+# Release checklist / 发布检查清单
 
-The committed source files and their checked digests are the source of truth; batch numbers and totals are derived from them rather than target counts.
-
-| Gate | Required evidence |
-|---|---|
-| Select | Unique source-specific target, primary citation, scope and category; compare existing catalogue, prior exclusions, and public Lean corpora (local first pass: `python3 search_catalog.py <term>`) |
-| Prove | Independent Lean source; actual strict compiler exit code 0; principal declaration dependencies audited |
-| Review | Independent source/statement and screening review; exact SHA-256 of checked source; unresolved overlaps excluded or replaced |
-| Integrate | Aggregate import covers every accepted module; `lake build` succeeds with pinned toolchain and manifest |
-| Index | Update batch README, source/screen/exclusion records, verification log, independent review, main catalogue, and separate errata |
-| Validate catalogue | `python3 generate_catalog.py .`, then `python3 generate_catalog.py . --check`; reconcile category totals and qualifying count |
-| Publish | Commit exact reviewed bytes to the public repository; compare downloaded commit archive against local intended files |
-| Verify remote | Check GitHub Actions for that exact commit; record success or pending/failure accurately |
-| Back up | Keep full source archive, SHA-256 and release commit identifier locally; exclude build caches, raw source PDFs, private materials and credentials |
-| Continue | Use published checked baseline and the catalogue to select the next batch; distinguish incomplete drafts and reserves from accepted modules |
-
-## Recovery
-
-Recover from the exact public commit or verified local source archive. Check the archive hash before extracting, restore the pinned dependencies, then run the catalogue guard and full build. If a later check discovers an overlapping target or incorrect source correspondence, label the historical record and document the correction or replacement instead of silently inflating the count or rewriting historical evidence. Never count a candidate merely because its draft exists.
-
-## Reproduction
-
-See the pinned `lean-toolchain`, `lake-manifest.json`, and root README. Typical commands in a clean checkout:
-
-```bash
-lake exe cache get
-lake build
-python3 generate_catalog.py . --check
-lake env lean -DwarningAsError=true path/to/Module.lean
-```
-
-Inspect the relevant batch verification file for the stored SHA-256 and dependency report. Tests check the formal statement; source review and empirical/mathematical interpretation remain separate tasks.
-
-中文：每批发布前检查来源、查重、严格编译、独立轻审、总清单、远端完整性、CI 与本地可恢复备份；失败项保留记录但不冒充完成。
-
-### Atomic releases (all future batches)
-
-Stage real verified files in a dedicated integration branch rather than partial pushes to main; download and byte-compare the complete branch against the locally verified release, run both catalogue and topic checks, then merge via an ordinary pull request. Verify the hosted workflow at the exact resulting main commit. Do not weaken CI or branch rules.
+- Select source-specific targets with primary source and past/cross-public similarity screen, including exclusions; do not count unresolved/overlapping targets.
+- Assign continuous number, range folder and namespace; preserve prior exact identities and no double-counting.
+- Independently verify source correspondence and compile each numbered source strictly. Preserve raw compiler output, source SHA, log SHA and actual exit code; permit only standard Lean axioms.
+- Fresh aggregate build of every accepted main module, plus standalone correction and auxiliary checks; record exact toolchain and actual result.
+- Update source manifest, source correspondence table, current verification manifest, master catalogue, topic directory and numbered guide deterministically.
+- Archive original source, old-to-new map (when migrating), raw evidence, release manifest and source digests. Old checks remain historical, never overwritten by synthetic output.
+- Stage isolated branch; verify complete published tree against intended exact file manifest (including deleted obsolete paths), then ordinary PR. No forced push/history rewrite. Verify hosted CI for the exact main commit before claiming published verification.

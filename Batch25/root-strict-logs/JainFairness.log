@@ -1,4 +1,0 @@
-38c9ed1caf949759ad1ead51dddea82b0920c708e0f404c03af328eecc675f2a  LeanMathProofs/Batch25/JainFairness.lean
-'Batch25.JainFairness.range_and_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.JainFairness.edge_and_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
-EXIT=0

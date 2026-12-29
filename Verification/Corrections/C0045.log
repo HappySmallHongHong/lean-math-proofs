@@ -1,0 +1,3 @@
+'LeanMathProofs.Corrections.C0045.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0045.not_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0045.real_defined' depends on axioms: [propext, Classical.choice, Quot.sound]

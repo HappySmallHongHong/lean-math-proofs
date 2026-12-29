@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1401_1450.N1434.parity_alternates' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1434.even_period' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1434.two_color_model' depends on axioms: [propext, Quot.sound]

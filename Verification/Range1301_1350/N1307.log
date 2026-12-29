@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1301_1350.N1307.five_path_span_gt_three' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1307.five_path_span_four' depends on axioms: [propext]
+'LeanMathProofs.Range1301_1350.N1307.four_path_span_three' depends on axioms: [propext]
+'LeanMathProofs.Range1301_1350.N1307.four_path_span_gt_two' depends on axioms: [propext, Quot.sound]

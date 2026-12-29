@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0251_0300.N0261.inverseComplements' does not depend on any axioms
+'LeanMathProofs.Range0251_0300.N0261.oneComplements' does not depend on any axioms
+'LeanMathProofs.Range0251_0300.N0261.zeroRight' depends on axioms: [propext]
+'LeanMathProofs.Range0251_0300.N0261.zeroLeft' depends on axioms: [propext]
+'LeanMathProofs.Range0251_0300.N0261.witness' does not depend on any axioms

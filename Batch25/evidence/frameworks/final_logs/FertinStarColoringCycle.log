@@ -1,2 +1,0 @@
-'Batch25.FertinStarColoringCycle.no_three_colors' depends on axioms: [propext, Quot.sound]
-'Batch25.FertinStarColoringCycle.four_colors' depends on axioms: [propext]

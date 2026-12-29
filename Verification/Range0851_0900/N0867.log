@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0851_0900.N0867.transitive_of_no_short_cycle' does not depend on any axioms
+'LeanMathProofs.Range0851_0900.N0867.reverse_three_path' does not depend on any axioms
+'LeanMathProofs.Range0851_0900.N0867.model' depends on axioms: [propext]
+'LeanMathProofs.Range0851_0900.N0867.not_semicomplete' depends on axioms: [propext]
+'LeanMathProofs.Range0851_0900.N0867.not_transitive' depends on axioms: [propext]

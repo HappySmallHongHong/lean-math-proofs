@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1051_1100.N1074.square_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1074.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]

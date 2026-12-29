@@ -1,0 +1,6 @@
+'LeanMathProofs.Corrections.C0019.weak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0019.swap_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0019.swap_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0019.swap_perron' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0019.swap_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0019.exact_equal_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]

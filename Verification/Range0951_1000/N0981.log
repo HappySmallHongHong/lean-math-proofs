@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0951_1000.N0981.domain_elements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0981.concreteSeven' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0981.notEleven' depends on axioms: [propext, Classical.choice, Quot.sound]

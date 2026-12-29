@@ -1,0 +1,4 @@
+'LeanMathProofs.Range0651_0700.N0678.cubic_difference_nilpotent' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0678.domain_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0678.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0678.model_not_nilclean' depends on axioms: [propext, Classical.choice, Quot.sound]

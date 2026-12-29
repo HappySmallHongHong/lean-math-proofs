@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1101_1150.N1107.reciprocalStandard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1107.reciprocalTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1107.strictlyIncreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1107.inverseEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1107.medianCoordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1107.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]

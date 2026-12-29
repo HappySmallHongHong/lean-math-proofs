@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0301_0350.N0310.nonAbbottModel' depends on axioms: [propext]
+'LeanMathProofs.Range0301_0350.N0310.quasiCommFails' depends on axioms: [propext]
+'LeanMathProofs.Range0301_0350.N0310.repeatedAntecedent' does not depend on any axioms
+'LeanMathProofs.Range0301_0350.N0310.oppositeSquare' does not depend on any axioms
+'LeanMathProofs.Range0301_0350.N0310.model' does not depend on any axioms

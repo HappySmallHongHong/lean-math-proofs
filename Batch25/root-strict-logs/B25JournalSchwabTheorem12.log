@@ -1,4 +1,0 @@
-39a80d1b8630779b7c617e9d52e0f4816d6c8b906c0a865d158ca8811e62ce32  LeanMathProofs/Batch25/B25JournalSchwabTheorem12.lean
-'B25JournalSchwabTheorem12.wsum_step' depends on axioms: [propext, Classical.choice, Quot.sound]
-'B25JournalSchwabTheorem12.geometric_fibonacci_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
-EXIT=0

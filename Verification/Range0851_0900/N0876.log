@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0851_0900.N0876.decimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0876.ternary' depends on axioms: [propext, Classical.choice, Quot.sound]

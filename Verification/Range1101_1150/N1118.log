@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1101_1150.N1118.ordinary' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1118.regular_equivalence' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1118.forced_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1118.star_model' depends on axioms: [propext, Classical.choice, Quot.sound]

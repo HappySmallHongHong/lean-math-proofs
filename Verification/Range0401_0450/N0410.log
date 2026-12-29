@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0401_0450.N0410.scalarSep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0401_0450.N0410.scalarTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0401_0450.N0410.model' depends on axioms: [propext, Classical.choice, Quot.sound]

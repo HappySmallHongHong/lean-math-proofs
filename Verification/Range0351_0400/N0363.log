@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0351_0400.N0363.zeroDetect' does not depend on any axioms
+'LeanMathProofs.Range0351_0400.N0363.noTwoWayNonzero' does not depend on any axioms
+'LeanMathProofs.Range0351_0400.N0363.model' depends on axioms: [propext]
+'LeanMathProofs.Range0351_0400.N0363.rightZeroFails' depends on axioms: [propext]
+'LeanMathProofs.Range0351_0400.N0363.nontransitive' depends on axioms: [propext]

@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1401_1450.N1419.lucas_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1419.wsum_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1419.weighted_fibonacci_even_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

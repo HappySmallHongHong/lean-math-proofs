@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0101_0150.N0106.outer_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0106.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]

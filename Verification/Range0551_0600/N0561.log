@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0551_0600.N0561.incompatibleExtension' does not depend on any axioms
+'LeanMathProofs.Range0551_0600.N0561.model' depends on axioms: [propext, Classical.choice, Quot.sound]

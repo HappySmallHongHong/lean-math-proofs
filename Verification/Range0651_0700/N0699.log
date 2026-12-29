@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0651_0700.N0699.arithmetic' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0699.union_card' depends on axioms: [propext, Classical.choice, Quot.sound]

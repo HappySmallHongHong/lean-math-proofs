@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1201_1250.N1242.maximum_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1242.attain' does not depend on any axioms
+'LeanMathProofs.Range1201_1250.N1242.larger_not' does not depend on any axioms
+'LeanMathProofs.Range1201_1250.N1242.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]

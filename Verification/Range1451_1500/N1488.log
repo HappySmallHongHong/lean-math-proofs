@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1451_1500.N1488.median_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1488.median_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1488.auto_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1488.source_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1488.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1488.distinct_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1488.integer_family' depends on axioms: [propext, Classical.choice, Quot.sound]

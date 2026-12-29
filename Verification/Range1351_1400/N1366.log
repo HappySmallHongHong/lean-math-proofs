@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1351_1400.N1366.ss_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1366.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1366.strict_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1366.sharp_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1366.path_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

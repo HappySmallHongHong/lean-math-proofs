@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0701_0750.N0705.sum_value' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0705.witness' does not depend on any axioms

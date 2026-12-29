@@ -1,0 +1,5 @@
+'LeanMathProofs.Corrections.C0021.printed_not_grounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0021.rectangleFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0021.rectanglePositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0021.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0021.dependenceModel' depends on axioms: [propext, Classical.choice, Quot.sound]

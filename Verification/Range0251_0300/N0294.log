@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0251_0300.N0294.label_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0251_0300.N0294.label_injective' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0251_0300.N0294.equivalence_of_events' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0251_0300.N0294.favorable_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0251_0300.N0294.probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0251_0300.N0294.label_surjective' depends on axioms: [propext, Quot.sound]

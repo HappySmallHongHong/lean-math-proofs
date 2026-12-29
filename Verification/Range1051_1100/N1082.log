@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1051_1100.N1082.order_dual_iff' does not depend on any axioms
+'LeanMathProofs.Range1051_1100.N1082.dual_law' does not depend on any axioms
+'LeanMathProofs.Range1051_1100.N1082.cancellation' does not depend on any axioms
+'LeanMathProofs.Range1051_1100.N1082.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1082.incomparable' does not depend on any axioms

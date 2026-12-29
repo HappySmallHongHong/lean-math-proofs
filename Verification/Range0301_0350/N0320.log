@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0301_0350.N0320.antitoneNeg' does not depend on any axioms
+'LeanMathProofs.Range0301_0350.N0320.doubleIdem' does not depend on any axioms
+'LeanMathProofs.Range0301_0350.N0320.fixedMeet' does not depend on any axioms
+'LeanMathProofs.Range0301_0350.N0320.model' depends on axioms: [propext]
+'LeanMathProofs.Range0301_0350.N0320.notInvolutive' depends on axioms: [propext]

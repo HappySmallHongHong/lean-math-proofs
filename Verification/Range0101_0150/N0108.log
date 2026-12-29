@@ -1,0 +1,1 @@
+'LeanMathProofs.Range0101_0150.N0108.diagonals_perpendicular' depends on axioms: [propext, Classical.choice, Quot.sound]

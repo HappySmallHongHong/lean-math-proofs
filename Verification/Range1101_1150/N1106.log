@@ -1,0 +1,8 @@
+'LeanMathProofs.Range1101_1150.N1106.triple_zero_annihilates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1106.triple_zero_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1106.triple_zero_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1106.cube_zero_if_not_absorbing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1101_1150.N1106.zero_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1106.zero_not_absorbing' depends on axioms: [propext, Quot.sound]

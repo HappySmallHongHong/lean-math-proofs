@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0751_0800.N0786.from_reversible' depends on axioms: [propext]
+'LeanMathProofs.Range0751_0800.N0786.iff_all_idempotents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0786.product_iff' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0786.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0786.model_not_reversible' depends on axioms: [propext, Classical.choice, Quot.sound]

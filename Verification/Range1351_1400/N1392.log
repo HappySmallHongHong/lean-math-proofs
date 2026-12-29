@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1351_1400.N1392.sign_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1392.swap_sign' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1392.score_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1392.separated_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1392.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

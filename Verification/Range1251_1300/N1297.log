@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1251_1300.N1297.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1297.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1297.terminalReachable' does not depend on any axioms

@@ -1,7 +1,0 @@
-Lean 4.19.0 (6caaee842e94), pinned mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
-Strict invocation: LEAN_NUM_THREADS=1 lake env lean -DwarningAsError=true <module>
-20/20 independent modules passed strict check; 62/62 named theorem reports witnessed in final logs.
-No sorry, admit, custom axiom, native_decide, warning or error; only standard axioms propext, Classical.choice, Quot.sound observed.
-All final module/log hashes paired in VERIFICATION.csv. Final logs are actual last successful independent strict invocations.
-B24 baseline SHA256 a10592729da0428c10cc58c841dfe6b81b4bf89da14c3dc3d6ffa9906b219831 (1402 entries).
-Revision: exact remaining 19 source/log pairs checked byte-identical to old archive SHA62be6cffe63664ebc5761bdacf0367033297db998558c091e34b09cb97e710c4. ErlangB removed by independent prior-art screen; replacement NadarayaWatsonLOOCV checked strictly under same toolchain, five named theorems.

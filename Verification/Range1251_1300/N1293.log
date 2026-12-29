@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1251_1300.N1293.attraction_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1293.hypothetical_discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1293.weighted_average_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1293.constant_payoff_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1293.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

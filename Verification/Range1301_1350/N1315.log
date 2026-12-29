@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1301_1350.N1315.even_power' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1315.pow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1315.infinite_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1315.only_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1315.all_odd_in_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1315.unbounded_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]

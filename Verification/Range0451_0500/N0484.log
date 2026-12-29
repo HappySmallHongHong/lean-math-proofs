@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0451_0500.N0484.geometric_eq_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0451_0500.N0484.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0451_0500.N0484.equality_at_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

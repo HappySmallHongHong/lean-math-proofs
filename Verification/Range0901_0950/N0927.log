@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0901_0950.N0927.rayUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0927.frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0927.frontierContains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0927.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0927.inputEfficiency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0927.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]

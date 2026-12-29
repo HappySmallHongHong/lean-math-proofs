@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0601_0650.N0646.pow_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0601_0650.N0646.no_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0601_0650.N0646.same_length' depends on axioms: [propext, Classical.choice, Quot.sound]

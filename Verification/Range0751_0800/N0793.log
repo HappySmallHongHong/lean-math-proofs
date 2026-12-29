@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0751_0800.N0793.fiber_model' does not depend on any axioms
+'LeanMathProofs.Range0751_0800.N0793.finite_model' depends on axioms: [propext]
+'LeanMathProofs.Range0751_0800.N0793.genuinely_multivalued' depends on axioms: [propext]

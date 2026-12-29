@@ -1,4 +1,0 @@
-0530a1134b7591c12b1e61f3ab308ef0aff867d9e8f7e50f62a839bb4fe70f1e  LeanMathProofs/Batch25/TukeyBiweight.lean
-'Batch25.TukeyBiweight.redescending_and_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.TukeyBiweight.interior_and_outlier' depends on axioms: [propext, Classical.choice, Quot.sound]
-EXIT=0

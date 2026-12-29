@@ -1,0 +1,11 @@
+'LeanMathProofs.Range0751_0800.N0800.sup_delta' depends on axioms: [propext]
+'LeanMathProofs.Range0751_0800.N0800.inf_nabla' depends on axioms: [propext]
+'LeanMathProofs.Range0751_0800.N0800.nabla_le_delta' depends on axioms: [propext]
+'LeanMathProofs.Range0751_0800.N0800.delta_triple' does not depend on any axioms
+'LeanMathProofs.Range0751_0800.N0800.nabla_triple' does not depend on any axioms
+'LeanMathProofs.Range0751_0800.N0800.kernel' does not depend on any axioms
+'LeanMathProofs.Range0751_0800.N0800.kernel_mono' does not depend on any axioms
+'LeanMathProofs.Range0751_0800.N0800.closure_mono' does not depend on any axioms
+'LeanMathProofs.Range0751_0800.N0800.closure' does not depend on any axioms
+'LeanMathProofs.Range0751_0800.N0800.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0800.distinct_complements' depends on axioms: [propext, Classical.choice, Quot.sound]

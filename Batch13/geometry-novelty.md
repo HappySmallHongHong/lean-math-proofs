@@ -1,9 +1,0 @@
-# Bounded prior Lean statement screening — 2026-12-26
-
-Baseline public main 8f25f435af4351e97d102422d975d8840e90831d (682 checked source modules). Checked exact source identifiers and mathematical fingerprints, including unfinished Lean statements in corpora.
-
-- Canonical Lean Workbook/Plus full 140214 rows, miniF2F 1468 split source blocks, ProofNet 4993 source blocks and 99884 dataset rows, Compfiles 10803 source blocks, pinned Mathlib 233697 blocks, 682 baseline modules: zero fingerprint matches for every one of the ten candidates. See geometry-screen.py and geometry-screen-counts.txt.
-- Historical project documentation scan returned three broad keyword co-occurrences in README.md, Batch05/geometry-novelty.md, Batch08/LIGHT_REVIEW.md, but no exact problem identifier or mathematical statement; literal source name/identity review showed no candidate source or exact proof. These are false positives from matching words across entire long audit documents.
-- Public indexed web searches on exact source year, contest name and part (2025 Galois 3(c), 2(d); 2025 Hypatia 3(b),3(c); 2025 Fryer 4(b),4(c); 2024 Galois 3(d), Hypatia 3(c), Fryer 4(b),4(c)) together with Lean formalization / GitHub; CEMC originals, human solution pages and unrelated Galois-theory/mathlib results surfaced, not an existing precise Lean declaration. A human solution for 2025 Hypatia #3(b) appears on openmathscope.com/mixed/paper-11/; it is not a Lean statement.
-- Independent reviewer also confirmed no exact Lean public identifier match; independently screened distinctive fingerprints 3087/8, GDEF, specific parallelogram and gold-ball draw.
-- ATLAS/Trough/Pith/Formal Papers searches targeting these source names plus exact year/subpart, no exact statement found. Bounded indexed searches are not exhaustive and don't claim global first formalization, nor independent mathematical discovery.

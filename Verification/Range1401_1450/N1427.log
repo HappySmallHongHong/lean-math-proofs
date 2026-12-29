@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1401_1450.N1427.wellSeparated_preferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1427.separated_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1427.weak_separation_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

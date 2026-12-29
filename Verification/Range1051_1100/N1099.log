@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1051_1100.N1099.nonzero_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1099.zero_witness_annihilates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1051_1100.N1099.square_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1099.zero_model' depends on axioms: [propext, Quot.sound]

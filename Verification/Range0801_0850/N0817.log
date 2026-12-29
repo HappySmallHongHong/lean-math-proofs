@@ -1,0 +1,8 @@
+'LeanMathProofs.Range0801_0850.N0817.legal_a' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0817.legal_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0817.legal_c_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0817.legal_c_attained' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0817.part_a' depends on axioms: [propext]
+'LeanMathProofs.Range0801_0850.N0817.part_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0817.part_c_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0817.part_c_attained' depends on axioms: [propext]

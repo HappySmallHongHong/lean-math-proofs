@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0401_0450.N0420.all_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0401_0450.N0420.upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0401_0450.N0420.attained' depends on axioms: [propext]

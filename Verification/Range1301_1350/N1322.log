@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1301_1350.N1322.cycle_cardinal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1322.cycle4_no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1322.cycle4_four' depends on axioms: [propext]
+'LeanMathProofs.Range1301_1350.N1322.cycle3_three' depends on axioms: [propext]
+'LeanMathProofs.Range1301_1350.N1322.cycle5_no_three' depends on axioms: [propext, Classical.choice, Quot.sound]

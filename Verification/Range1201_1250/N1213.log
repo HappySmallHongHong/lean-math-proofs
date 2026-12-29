@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1201_1250.N1213.width_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1213.sign_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1213.swap_reverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1213.model_width' depends on axioms: [propext, Classical.choice, Quot.sound]

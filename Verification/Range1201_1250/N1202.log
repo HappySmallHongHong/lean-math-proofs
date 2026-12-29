@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1201_1250.N1202.share_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1202.efficiency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1202.model_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]

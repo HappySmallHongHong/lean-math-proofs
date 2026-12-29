@@ -1,0 +1,7 @@
+'LeanMathProofs.Range0701_0750.N0737.decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0737.positiveCommonLimitImpossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range0701_0750.N0737.uniqueFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0737.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0737.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]

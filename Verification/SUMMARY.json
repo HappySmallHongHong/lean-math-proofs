@@ -1,0 +1,18 @@
+{
+  "passed": 1585,
+  "failed": 0,
+  "blocked": [],
+  "failures": {},
+  "reports": 4137,
+  "standard": 3714,
+  "axiom_free": 423,
+  "lean_version": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)",
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "aggregate": {
+    "exit": 0,
+    "source_sha": "5409bf8c9e18dad16bff7b1bb777cd4641d31acab34444c520d0b9e2d4ca0026",
+    "log_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "olean_sha": "6bc6cec238344860eebe6a5322c5e5139b9b05f8a16697994188a29aa5a52b19"
+  },
+  "all_pass": true
+}

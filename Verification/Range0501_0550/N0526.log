@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0501_0550.N0526.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0501_0550.N0526.balance' depends on axioms: [propext, Classical.choice, Quot.sound]

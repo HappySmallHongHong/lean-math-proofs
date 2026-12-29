@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0151_0200.N0168.horizontal_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0151_0200.N0168.possible_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'LeanMathProofs.Range1401_1450.N1430.degenerate_propensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1430.source_example_nonunique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1401_1450.N1430.equal_disruptions_and_efficiency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1401_1450.N1430.three_player_model' depends on axioms: [propext, Classical.choice, Quot.sound]

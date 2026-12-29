@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1401_1450.N1426.bounded_and_affine_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1401_1450.N1426.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1426.asymmetry_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

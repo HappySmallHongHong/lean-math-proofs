@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0951_1000.N0986.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0986.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0986.modelExample' depends on axioms: [propext, Classical.choice, Quot.sound]

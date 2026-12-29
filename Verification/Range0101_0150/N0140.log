@@ -1,0 +1,4 @@
+'LeanMathProofs.Range0101_0150.N0140.anchoredDegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0140.thirdPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0140.anchorCannotSeparate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0140.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'LeanMathProofs.Range0251_0300.N0263.joinIdem' does not depend on any axioms
+'LeanMathProofs.Range0251_0300.N0263.meetIdem' does not depend on any axioms
+'LeanMathProofs.Range0251_0300.N0263.joinOfMeets' does not depend on any axioms
+'LeanMathProofs.Range0251_0300.N0263.absorption' does not depend on any axioms
+'LeanMathProofs.Range0251_0300.N0263.meetZero' does not depend on any axioms
+'LeanMathProofs.Range0251_0300.N0263.model' depends on axioms: [propext]
+'LeanMathProofs.Range0251_0300.N0263.noncomm' depends on axioms: [propext]

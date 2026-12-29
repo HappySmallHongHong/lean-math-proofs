@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1401_1450.N1409.relative_position_determines_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

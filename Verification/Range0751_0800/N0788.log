@@ -1,0 +1,8 @@
+'LeanMathProofs.Range0751_0800.N0788.m_idem' does not depend on any axioms
+'LeanMathProofs.Range0751_0800.N0788.m_comm' does not depend on any axioms
+'LeanMathProofs.Range0751_0800.N0788.m_assoc' depends on axioms: [propext]
+'LeanMathProofs.Range0751_0800.N0788.demorgan' does not depend on any axioms
+'LeanMathProofs.Range0751_0800.N0788.m_one' does not depend on any axioms
+'LeanMathProofs.Range0751_0800.N0788.dual_weak' does not depend on any axioms
+'LeanMathProofs.Range0751_0800.N0788.model' depends on axioms: [propext]
+'LeanMathProofs.Range0751_0800.N0788.fails_absorption' depends on axioms: [propext]

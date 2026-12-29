@@ -1,0 +1,10 @@
+Try this: ring_nf
+'LeanMathProofs.Corrections.C0022.positive_interval_lower_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Corrections.C0022.positive_interval_upper_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Corrections.C0022.corrected_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0022.lower_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0022.upper_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

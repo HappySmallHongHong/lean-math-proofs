@@ -1,0 +1,7 @@
+'LeanMathProofs.Range0551_0600.N0588.move_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0551_0600.N0588.play_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0551_0600.N0588.moves_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0551_0600.N0588.initial_rows' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0551_0600.N0588.row_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0551_0600.N0588.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0551_0600.N0588.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]

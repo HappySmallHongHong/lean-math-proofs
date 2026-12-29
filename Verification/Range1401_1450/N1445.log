@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1401_1450.N1445.square2_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1445.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1445.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]

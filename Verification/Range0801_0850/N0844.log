@@ -1,0 +1,4 @@
+'LeanMathProofs.Range0801_0850.N0844.page_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0844.stars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0844.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0844.model_size' depends on axioms: [propext, Classical.choice, Quot.sound]

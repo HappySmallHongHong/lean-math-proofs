@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0251_0300.N0252.zeroUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0251_0300.N0252.fullInter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0251_0300.N0252.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0601_0650.N0614.neutralForced' does not depend on any axioms
+'LeanMathProofs.Range0601_0650.N0614.mulZero' does not depend on any axioms
+'LeanMathProofs.Range0601_0650.N0614.rightOne' does not depend on any axioms
+'LeanMathProofs.Range0601_0650.N0614.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0601_0650.N0614.crossZero' depends on axioms: [propext, Classical.choice, Quot.sound]

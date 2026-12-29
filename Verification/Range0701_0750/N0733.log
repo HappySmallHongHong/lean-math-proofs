@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0701_0750.N0733.leastClosed' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0733.letterInvariant' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0733.genuinelyNew' depends on axioms: [propext, Quot.sound]

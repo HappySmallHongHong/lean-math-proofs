@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1401_1450.N1444.membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1444.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1444.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]

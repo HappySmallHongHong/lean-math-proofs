@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0101_0150.N0110.side_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0110.conditions_attainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0110.triangle_coordinates_exist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

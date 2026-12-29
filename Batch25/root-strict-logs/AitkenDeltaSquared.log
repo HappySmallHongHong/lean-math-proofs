@@ -1,4 +1,0 @@
-6471a17083619b68515ca6664a2f5682bf6522a948db3ac5d4092e8656946b8e  LeanMathProofs/Batch25/AitkenDeltaSquared.lean
-'Batch25.AitkenDeltaSquared.geometric_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.AitkenDeltaSquared.non_geometric_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
-EXIT=0

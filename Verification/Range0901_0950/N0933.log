@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0901_0950.N0933.rational_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0933.classification' depends on axioms: [propext, Classical.choice, Quot.sound]

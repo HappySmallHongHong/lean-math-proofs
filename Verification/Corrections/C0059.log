@@ -1,0 +1,3 @@
+'LeanMathProofs.Corrections.C0059.sign_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0059.printed_equality_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0059.second_inequality_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1051_1100.N1073.minimum_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1073.witness_legal' depends on axioms: [propext]
+'LeanMathProofs.Range1051_1100.N1073.witness_result' depends on axioms: [propext]
+'LeanMathProofs.Range1051_1100.N1073.witness_length' depends on axioms: [propext]

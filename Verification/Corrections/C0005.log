@@ -1,0 +1,2 @@
+'LeanMathProofs.Corrections.C0005.corrected' does not depend on any axioms
+'LeanMathProofs.Corrections.C0005.counterexample' depends on axioms: [propext, Quot.sound]

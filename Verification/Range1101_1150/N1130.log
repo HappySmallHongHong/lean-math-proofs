@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1101_1150.N1130.middleOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1130.closedForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1130.affineEquivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1130.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]

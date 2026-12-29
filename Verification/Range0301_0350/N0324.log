@@ -1,0 +1,2 @@
+Try this: ring_nf
+'LeanMathProofs.Range0301_0350.N0324.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

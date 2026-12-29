@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0901_0950.N0941.no_two_directions' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0941.exactly_two_unordered' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0941.model_dts' depends on axioms: [propext, Classical.choice, Quot.sound]

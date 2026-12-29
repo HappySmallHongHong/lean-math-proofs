@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0451_0500.N0474.initial' depends on axioms: [propext]
+'LeanMathProofs.Range0451_0500.N0474.row_operation' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0451_0500.N0474.column_operation' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0451_0500.N0474.counts_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0451_0500.N0474.total' depends on axioms: [propext, Classical.choice, Quot.sound]

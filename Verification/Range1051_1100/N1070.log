@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1051_1100.N1070.componentBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1070.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1070.completeTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1070.pairwiseComparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1070.missingTriangleFails' depends on axioms: [propext, Classical.choice, Quot.sound]

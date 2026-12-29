@@ -1,0 +1,4 @@
+'LeanMathProofs.Range0751_0800.N0752.digit_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0752.totals_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0752.impossible_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0752.eight_possible' depends on axioms: [propext, Classical.choice, Quot.sound]

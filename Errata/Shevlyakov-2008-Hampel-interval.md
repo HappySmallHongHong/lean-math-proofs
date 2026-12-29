@@ -1,8 +1,0 @@
-# Printed Hampel branch interval error (uncounted erratum companion)
-
-Georgy Shevlyakov, Stephan Morgenthaler, Alexander Shurygin, *Redescending M-estimators*, Journal of Statistical Planning and Inference 138 (2008), 2906–2917.
-[Publisher HTML](https://www.sciencedirect.com/science/article/pii/S0378375807004120);
-[author personal-copy rendered journal p.2908](https://www.geocities.ws/gshevlyakov/Georgy_Shevlyakov_selected_publications_1997-2008/2008_Redescending_M_Estimators_JSPI.pdf#page=4),
-display immediately after Eq.(8). Visual page independently inspected by two workers, publisher HTML agrees. The third branch repeats the second interval a≤|x|≤b, where the descending score a(r−|x|)/(r−b)sign(x) is not generally equal to the plateau a sign(x). Also the interval b<|x|<r entirely lacks a branch. Under 0<a≤b<r, correcting that sole third interval to b≤|x|≤r supplies all positive residuals and agrees on overlap endpoints.
-
-Lean companion restricts to nonnegative residuals (sufficient for counterexample; negative values are conventionally odd reflection). For a=1,b=2,r=4,x=3/2 the printed graph assigns both 1 and 5/4. For x=3 it assigns no output. The corrected graph provably admits exactly one value for every x≥0, with the original threshold constraints. This is not a retraction of the paper's broader results or evidence implementation was affected; it is a local display defect. No matching published corrigendum surfaced through title + corrigendum/erratum + author queries; this is a bounded search, not guarantee. Do not reproduce the source PDF or contact authors automatically.

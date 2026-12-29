@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1351_1400.N1395.weighted_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1395.between_individual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1395.zero_recapture_increase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1395.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

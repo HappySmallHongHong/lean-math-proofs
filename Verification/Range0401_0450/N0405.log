@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0401_0450.N0405.advance_add' depends on axioms: [propext]
+'LeanMathProofs.Range0401_0450.N0405.cross_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0401_0450.N0405.rational_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0401_0450.N0405.state_before_2019' depends on axioms: [propext]
+'LeanMathProofs.Range0401_0450.N0405.next_table' depends on axioms: [propext]

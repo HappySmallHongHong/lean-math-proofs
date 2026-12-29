@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0351_0400.N0361.rank_bound' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0361.rank_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0361.rank_surj' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0361.result' depends on axioms: [propext]
+'LeanMathProofs.Range0351_0400.N0361.unique' depends on axioms: [propext, Classical.choice, Quot.sound]

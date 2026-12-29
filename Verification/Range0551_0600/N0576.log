@@ -1,0 +1,4 @@
+'LeanMathProofs.Range0551_0600.N0576.concretePerfectScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0551_0600.N0576.witnessSeparated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0551_0600.N0576.separatedUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0551_0600.N0576.model' depends on axioms: [propext, Classical.choice, Quot.sound]

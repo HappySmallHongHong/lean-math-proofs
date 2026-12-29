@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1301_1350.N1308.exact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1308.optimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1308.equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1308.correlation_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1308.negative_with_perfect_correlation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

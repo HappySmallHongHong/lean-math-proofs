@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1401_1450.N1437.exact_loo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1437.strict_training_shrinkage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1401_1450.N1437.summed_loo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1437.three_point_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1437.zero_rest_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]

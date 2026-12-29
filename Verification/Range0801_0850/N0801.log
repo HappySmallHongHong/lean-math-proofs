@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0801_0850.N0801.from_weakly_clean' depends on axioms: [propext]
+'LeanMathProofs.Range0801_0850.N0801.map_surjective' depends on axioms: [propext, Classical.choice]
+'LeanMathProofs.Range0801_0850.N0801.commutative_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0801.reduced_iff' depends on axioms: [propext]
+'LeanMathProofs.Range0801_0850.N0801.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0801.model_nontrivial' depends on axioms: [propext, Quot.sound]

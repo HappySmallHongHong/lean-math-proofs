@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0201_0250.N0226.factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0201_0250.N0226.example12' depends on axioms: [propext, Classical.choice, Quot.sound]

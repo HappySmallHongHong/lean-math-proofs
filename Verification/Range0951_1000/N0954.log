@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0951_1000.N0954.lower' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0954.attained' does not depend on any axioms
+'LeanMathProofs.Range0951_1000.N0954.least' depends on axioms: [propext, Quot.sound]

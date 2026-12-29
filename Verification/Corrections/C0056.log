@@ -1,0 +1,3 @@
+'LeanMathProofs.Corrections.C0056.respondent_count_and_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0056.source_count_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0056.counterexample' depends on axioms: [propext]

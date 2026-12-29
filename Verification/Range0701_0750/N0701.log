@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0701_0750.N0701.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0701.solutions' depends on axioms: [propext, Classical.choice, Quot.sound]

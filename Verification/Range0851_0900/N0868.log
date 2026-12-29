@@ -1,0 +1,8 @@
+'LeanMathProofs.Range0851_0900.N0868.left_solve' does not depend on any axioms
+'LeanMathProofs.Range0851_0900.N0868.right_solve' does not depend on any axioms
+'LeanMathProofs.Range0851_0900.N0868.from_quasigroup' does not depend on any axioms
+'LeanMathProofs.Range0851_0900.N0868.from_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0868.round_trip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0868.model' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0868.cyclic_model' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0868.noncommutative' depends on axioms: [propext, Quot.sound]

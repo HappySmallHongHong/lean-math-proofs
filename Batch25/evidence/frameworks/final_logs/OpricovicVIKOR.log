@@ -1,2 +1,0 @@
-'Batch25.OpricovicVIKOR.rank_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.OpricovicVIKOR.normalized_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]

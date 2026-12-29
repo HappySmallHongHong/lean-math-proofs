@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0051_0100.N0083.pseudotrans' does not depend on any axioms
+'LeanMathProofs.Range0051_0100.N0083.unionRule' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0051_0100.N0083.model' does not depend on any axioms

@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1451_1500.N1499.estimator_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1499.ideal_ratio_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]

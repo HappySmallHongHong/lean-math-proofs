@@ -1,0 +1,3 @@
+'LeanMathProofs.Corrections.C0014.corrected_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0014.source_counterexample' depends on axioms: [propext]
+'LeanMathProofs.Corrections.C0014.six_not_power_three' depends on axioms: [propext]

@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0101_0150.N0128.minitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0128.monotone' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0128.pointModel' depends on axioms: [propext, Classical.choice, Quot.sound]

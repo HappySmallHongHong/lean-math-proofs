@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1051_1100.N1088.equality_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1088.counterexample' depends on axioms: [propext]

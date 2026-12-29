@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1001_1050.N1043.uniqueEDE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1043.nonnegativeIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1043.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1043.linearModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1043.harmonicEquivalent' depends on axioms: [propext, Classical.choice, Quot.sound]

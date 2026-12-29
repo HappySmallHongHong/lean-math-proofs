@@ -1,3 +1,0 @@
-'Batch25.NeweyPowellExpectile.global_unique_expectile' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.NeweyPowellExpectile.strict_minimum_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.NeweyPowellExpectile.nondegenerate_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]

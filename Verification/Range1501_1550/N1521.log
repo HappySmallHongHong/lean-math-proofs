@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1501_1550.N1521.exact_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1521.unique_min' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0701_0750.N0724.sum_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0724.min_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0724.minimum_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]

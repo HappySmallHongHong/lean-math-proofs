@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1351_1400.N1393.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1393.middle_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1393.probabilities_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1393.middle_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1393.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
