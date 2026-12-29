@@ -1,5 +1,0 @@
-f68184fe346289f61e39f858f1cbc4864c3e3bd82b614b4e43a43a4f85984314  LeanMathProofs/Batch25/DunnClusterSeparation.lean
-'Batch25.DunnClusterSeparation.wellSeparated_preferred' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.DunnClusterSeparation.separated_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.DunnClusterSeparation.weak_separation_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
-EXIT=0

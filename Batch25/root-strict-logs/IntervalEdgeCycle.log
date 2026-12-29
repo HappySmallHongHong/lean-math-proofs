@@ -1,5 +1,0 @@
-2c438cc03123c06ff8412977e073705900b97bbec994df89e2045dcd2b2a096b  LeanMathProofs/Batch25/IntervalEdgeCycle.lean
-'Batch25.IntervalEdgeCycle.parity_alternates' depends on axioms: [propext, Quot.sound]
-'Batch25.IntervalEdgeCycle.even_period' depends on axioms: [propext, Quot.sound]
-'Batch25.IntervalEdgeCycle.two_color_model' depends on axioms: [propext, Quot.sound]
-EXIT=0

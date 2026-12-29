@@ -1,0 +1,3 @@
+'LeanMathProofs.Corrections.C0051.printedNotSingleValued' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0051.printedMissingInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0051.correctedUnique' depends on axioms: [propext, Classical.choice, Quot.sound]

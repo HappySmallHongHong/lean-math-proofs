@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0151_0200.N0176.sample_count' does not depend on any axioms
+'LeanMathProofs.Range0151_0200.N0176.favorable_count' does not depend on any axioms
+'LeanMathProofs.Range0151_0200.N0176.probability' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,5 +1,0 @@
-f48a86467f220c545db0a17e8a9f1e37e2e39a7d1bdce6ff8229ff5d344eb9b5  LeanMathProofs/Batch25/UKMTJMO2019B2.lean
-'UKMTJMO2019B2.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
-'UKMTJMO2019B2.attainable' depends on axioms: [propext]
-'UKMTJMO2019B2.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
-EXIT=0

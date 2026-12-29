@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1401_1450.N1412.wsum_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1412.lucas_triangular_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]

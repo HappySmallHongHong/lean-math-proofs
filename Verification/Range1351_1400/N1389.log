@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1351_1400.N1389.cycle_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1389.cycle_requires_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1389.chord_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1389.cycle_five' depends on axioms: [propext, Classical.choice, Quot.sound]

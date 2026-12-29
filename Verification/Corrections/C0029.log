@@ -1,0 +1,4 @@
+'LeanMathProofs.Corrections.C0029.local_period' does not depend on any axioms
+'LeanMathProofs.Corrections.C0029.period_three' does not depend on any axioms
+'LeanMathProofs.Corrections.C0029.six_local' depends on axioms: [propext]
+'LeanMathProofs.Corrections.C0029.six_non_alternating' depends on axioms: [propext]

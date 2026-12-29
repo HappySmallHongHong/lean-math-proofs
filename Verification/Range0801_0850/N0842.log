@@ -1,0 +1,4 @@
+'LeanMathProofs.Range0801_0850.N0842.outcomes_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0842.outcomes_nodup' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0842.bad_exact' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0842.answer' depends on axioms: [propext, Quot.sound]

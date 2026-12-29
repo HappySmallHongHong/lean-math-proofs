@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1401_1450.N1433.priority_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1433.strict_priority_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1433.seat_reversal_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

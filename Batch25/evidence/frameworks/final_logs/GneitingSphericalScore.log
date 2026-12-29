@@ -1,4 +1,0 @@
-'Batch25.GneitingSphericalScore.proper_binary_score' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.GneitingSphericalScore.strict_squared_propriety' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.GneitingSphericalScore.truth_is_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.GneitingSphericalScore.distinct_forecast' depends on axioms: [propext, Classical.choice, Quot.sound]

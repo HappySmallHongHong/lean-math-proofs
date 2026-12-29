@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1101_1150.N1140.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1140.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1140.exactAgreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1140.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]

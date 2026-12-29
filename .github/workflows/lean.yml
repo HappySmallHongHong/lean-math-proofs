@@ -1,46 +1,56 @@
-name: Lean verification
-
-# Every completed batch changes the aggregate import. Partial uploads
-# do not trigger a redundant integrated build.
+name: Lean numeric verification
 on:
   push:
     branches: [main]
     paths:
+      - 'LeanMathProofs/**'
       - 'LeanMathProofs.lean'
+      - 'Errata/**'
+      - 'QualityAudit/**'
+      - 'Verification/**'
+      - 'CATALOG.csv'
+      - 'SOURCE_RECORDS.csv'
+      - 'SOURCE_MANIFEST.json'
+      - 'Evidence/**'
+      - 'Sources/**'
+      - 'Topics/**'
+      - 'generate_catalog.py'
+      - 'generate_topics.py'
+      - 'generate_numbered.py'
+      - '编号目录.md'
+      - '编号文件夹.zip'
       - 'lean-toolchain'
       - 'lakefile.toml'
       - 'lake-manifest.json'
       - 'check.sh'
-      - 'CATALOG.csv'
-      - 'generate_catalog.py'
       - '.github/workflows/lean.yml'
   workflow_dispatch:
     inputs:
       full_audit:
-        description: 'Rerun strict individual checks for all modules'
+        description: 'Rerun strict individual checks for all numeric modules'
         type: boolean
         default: false
-
 permissions:
   contents: read
-
 concurrency:
   group: lean-verification-${{ github.ref }}
   cancel-in-progress: true
-
 jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
       - name: Check out the project
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - name: Check catalogue coverage and recorded SHA-256
-        run: python3 generate_catalog.py . --check
+      - name: Validate numeric catalogue, topic guide and preserved strict log hashes
+        run: |
+          python3 generate_catalog.py . --check
+          python3 generate_topics.py . --check
+          python3 generate_numbered.py --check
       - name: Set up the pinned Lean toolchain
-        uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64 # v1.7.0
+        uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64
         with:
           auto-config: false
           use-mathlib-cache: false
@@ -48,24 +58,16 @@ jobs:
           build: false
           test: false
           lint: false
-      - name: Fetch the Mathlib cache for the actual imports
-        shell: bash
+      - name: Fetch exact pinned Mathlib cache
+        run: lake exe cache get Mathlib
+      - name: Strict aggregate build
+        run: lake --wfail build
+      - name: Strict standalone errata and quality companion
         run: |
-          set -euo pipefail
-          mapfile -t modules < <(find LeanMathProofs Errata -name '*.lean' -print0 |
-            xargs -0 awk '/^import / {for(i=2;i<=NF;i++) if($i ~ /^Mathlib(\.|$)/) print $i}' |
-            sort -u)
-          test "${#modules[@]}" -gt 0
-          lake exe cache get "${modules[@]}"
-      - name: Build the aggregate proof library
-        run: lake build
-      - name: Strict check of standalone errata
-        shell: bash
-        run: |
-          set -euo pipefail
-          for f in Errata/*.lean; do
+          lake env lean -DwarningAsError=true LeanMathProofs.lean
+          for f in Errata/*.lean QualityAudit/*.lean; do
             lake env lean -DwarningAsError=true "$f"
           done
-      - name: Optional full item-by-item axiom audit
+      - name: Optional full individual kernel verification
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.full_audit }}
         run: bash check.sh

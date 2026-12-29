@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0451_0500.N0457.cutFixed' does not depend on any axioms
+'LeanMathProofs.Range0451_0500.N0457.cutMono' does not depend on any axioms
+'LeanMathProofs.Range0451_0500.N0457.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0451_0500.N0457.literalTrigger' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0451_0500.N0457.noLiteralCompletion' depends on axioms: [propext, Classical.choice, Quot.sound]

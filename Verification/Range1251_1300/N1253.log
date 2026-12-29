@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1251_1300.N1253.error_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1253.ramp_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1253.response_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1253.nontrivial_model' depends on axioms: [propext, Classical.choice, Quot.sound]

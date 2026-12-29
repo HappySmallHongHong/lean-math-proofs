@@ -1,2 +1,0 @@
-'Batch25.QiLaplacianCentrality.center_and_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.QiLaplacianCentrality.asymmetric_model' depends on axioms: [propext, Classical.choice, Quot.sound]

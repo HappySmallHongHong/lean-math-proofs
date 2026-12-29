@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0451_0500.N0475.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0451_0500.N0475.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]

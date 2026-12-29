@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0351_0400.N0365.interiorOpen' does not depend on any axioms
+'LeanMathProofs.Range0351_0400.N0365.interiorLe' depends on axioms: [Quot.sound]
+'LeanMathProofs.Range0351_0400.N0365.interiorIdempotent' depends on axioms: [Quot.sound]
+'LeanMathProofs.Range0351_0400.N0365.interiorMeet' depends on axioms: [Quot.sound]
+'LeanMathProofs.Range0351_0400.N0365.model' depends on axioms: [propext, Classical.choice, Quot.sound]

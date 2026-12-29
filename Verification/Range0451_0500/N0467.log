@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0451_0500.N0467.membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0451_0500.N0467.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0451_0500.N0467.probability' depends on axioms: [propext, Classical.choice, Quot.sound]

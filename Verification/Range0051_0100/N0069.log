@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0051_0100.N0069.subinterval' does not depend on any axioms
+'LeanMathProofs.Range0051_0100.N0069.split_overlap' does not depend on any axioms
+'LeanMathProofs.Range0051_0100.N0069.integerModel' depends on axioms: [propext, Classical.choice, Quot.sound]

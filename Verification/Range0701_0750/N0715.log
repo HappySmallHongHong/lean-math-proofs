@@ -1,0 +1,4 @@
+'LeanMathProofs.Range0701_0750.N0715.triples_exact' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0715.unique_choices' does not depend on any axioms
+'LeanMathProofs.Range0701_0750.N0715.win_base' does not depend on any axioms
+'LeanMathProofs.Range0701_0750.N0715.answer' does not depend on any axioms

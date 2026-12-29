@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0901_0950.N0949.histogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0949.total' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1251_1300.N1262.between_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1262.penalty_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1262.calibration_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1262.nontrivial_model' depends on axioms: [propext, Classical.choice, Quot.sound]

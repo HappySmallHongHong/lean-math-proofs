@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1051_1100.N1096.word_dvd' depends on axioms: [propext]
+'LeanMathProofs.Range1051_1100.N1096.word_count' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1096.word_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1096.all_multiplicities' depends on axioms: [propext, Classical.choice, Quot.sound]

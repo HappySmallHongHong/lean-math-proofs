@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0301_0350.N0344.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0301_0350.N0344.solution_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0301_0350.N0344.count' depends on axioms: [propext, Classical.choice, Quot.sound]

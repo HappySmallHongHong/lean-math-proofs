@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0301_0350.N0315.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0301_0350.N0315.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1001_1050.N1048.doubleCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1048.answer' depends on axioms: [propext, Classical.choice, Quot.sound]

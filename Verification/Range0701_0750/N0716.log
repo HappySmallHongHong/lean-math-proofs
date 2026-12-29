@@ -1,0 +1,4 @@
+'LeanMathProofs.Range0701_0750.N0716.perimeter_exact' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0716.nodup' does not depend on any axioms
+'LeanMathProofs.Range0701_0750.N0716.admissible_exact' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0716.answer' does not depend on any axioms

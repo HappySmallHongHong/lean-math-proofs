@@ -1,6 +1,0 @@
-7e6dd5f19f3ce45d5de7c6fa3bc8c4432cba325b6d3d5451cd72ee052f2c65a5  LeanMathProofs/Batch25/GneitingSphericalScore.lean
-'Batch25.GneitingSphericalScore.proper_binary_score' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.GneitingSphericalScore.strict_squared_propriety' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.GneitingSphericalScore.truth_is_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.GneitingSphericalScore.distinct_forecast' depends on axioms: [propext, Classical.choice, Quot.sound]
-EXIT=0

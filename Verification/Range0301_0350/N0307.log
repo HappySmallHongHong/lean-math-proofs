@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0301_0350.N0307.arrTopIff' does not depend on any axioms
+'LeanMathProofs.Range0301_0350.N0307.rarrTopIff' does not depend on any axioms
+'LeanMathProofs.Range0301_0350.N0307.contract' does not depend on any axioms
+'LeanMathProofs.Range0301_0350.N0307.model' depends on axioms: [propext]
+'LeanMathProofs.Range0301_0350.N0307.doubleNegFails' depends on axioms: [propext]

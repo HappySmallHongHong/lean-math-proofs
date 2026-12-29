@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1401_1450.N1420.wsum_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1420.geometric_fibonacci_convolution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

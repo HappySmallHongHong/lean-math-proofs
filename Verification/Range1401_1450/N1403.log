@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1401_1450.N1403.geometric_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1403.non_geometric_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]

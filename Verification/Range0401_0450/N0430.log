@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0401_0450.N0430.transfer' does not depend on any axioms
+'LeanMathProofs.Range0401_0450.N0430.compose' does not depend on any axioms
+'LeanMathProofs.Range0401_0450.N0430.model' does not depend on any axioms
+'LeanMathProofs.Range0401_0450.N0430.flipInfo' depends on axioms: [propext]
+'LeanMathProofs.Range0401_0450.N0430.flipTwice' depends on axioms: [propext]

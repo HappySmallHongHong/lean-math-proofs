@@ -1,0 +1,2 @@
+'LeanMathProofs.Corrections.C0010.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0010.printed_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

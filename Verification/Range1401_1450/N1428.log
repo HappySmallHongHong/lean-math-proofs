@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1401_1450.N1428.periodic_reduction' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1428.cycle_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1428.four_period' depends on axioms: [propext]
+'LeanMathProofs.Range1401_1450.N1428.period_four_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1428.no_period_two' does not depend on any axioms

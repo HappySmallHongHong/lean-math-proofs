@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0801_0850.N0831.characterize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0831.fullUse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0831.capped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0831.strictRanking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0831.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0831.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]

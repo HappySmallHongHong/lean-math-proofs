@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0851_0900.N0884.low_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0884.one_each_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0884.paired_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1051_1100.N1059.midpoint_area_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1059.from_triangle_height' depends on axioms: [propext, Classical.choice, Quot.sound]

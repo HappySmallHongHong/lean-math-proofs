@@ -1,0 +1,7 @@
+'LeanMathProofs.Range0851_0900.N0852.subsetAxiom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0852.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0852.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0852.ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0852.uniqueScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0852.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0852.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]

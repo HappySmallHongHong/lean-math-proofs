@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1501_1550.N1512.finite_l2_regret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1512.conditional_regret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1512.finite_regret' depends on axioms: [propext, Classical.choice, Quot.sound]

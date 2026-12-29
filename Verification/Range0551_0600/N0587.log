@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0551_0600.N0587.mountain_eq_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0551_0600.N0587.prime_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]

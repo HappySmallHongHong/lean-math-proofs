@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1001_1050.N1025.orderDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1025.upperBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1025.globalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1025.boolModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1025.modelSeparated' depends on axioms: [propext, Classical.choice, Quot.sound]

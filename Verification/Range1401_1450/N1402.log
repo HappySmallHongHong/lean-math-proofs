@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1401_1450.N1402.point_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1402.translation_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1402.common_translation_reduces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1401_1450.N1402.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

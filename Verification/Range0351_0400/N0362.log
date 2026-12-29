@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0351_0400.N0362.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0362.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]

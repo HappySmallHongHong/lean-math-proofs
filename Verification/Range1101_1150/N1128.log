@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1101_1150.N1128.positiveBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1128.rejectsLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1128.upperDescending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1128.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1128.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]

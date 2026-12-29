@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0651_0700.N0671.comm' does not depend on any axioms
+'LeanMathProofs.Range0651_0700.N0671.assoc' does not depend on any axioms
+'LeanMathProofs.Range0651_0700.N0671.capSelf' does not depend on any axioms
+'LeanMathProofs.Range0651_0700.N0671.model' depends on axioms: [propext]
+'LeanMathProofs.Range0651_0700.N0671.noncommutative' depends on axioms: [propext]

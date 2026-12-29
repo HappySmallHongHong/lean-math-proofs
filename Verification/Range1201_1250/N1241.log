@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1201_1250.N1241.strategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1241.actual_outcomes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1241.bad_moves' does not depend on any axioms
+'LeanMathProofs.Range1201_1250.N1241.good_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1241.starts' depends on axioms: [propext]

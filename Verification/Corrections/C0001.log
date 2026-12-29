@@ -1,0 +1,6 @@
+'LeanMathProofs.Corrections.C0001.paired_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0001.corrected_pair_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0001.corrected7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0001.corrected8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0001.printed7_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0001.printed8_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

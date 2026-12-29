@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0201_0250.N0224.scalarNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0201_0250.N0224.scalarSep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0201_0250.N0224.scalarSymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0201_0250.N0224.scalarTri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0201_0250.N0224.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

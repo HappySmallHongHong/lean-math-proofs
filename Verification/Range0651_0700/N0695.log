@@ -1,0 +1,4 @@
+'LeanMathProofs.Range0651_0700.N0695.resolution' does not depend on any axioms
+'LeanMathProofs.Range0651_0700.N0695.preservesAlpha' does not depend on any axioms
+'LeanMathProofs.Range0651_0700.N0695.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0695.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]

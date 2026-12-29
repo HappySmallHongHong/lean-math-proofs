@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1401_1450.N1436.full_model_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1436.selection_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1436.penalty_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

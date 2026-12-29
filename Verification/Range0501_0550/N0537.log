@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0501_0550.N0537.ordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0501_0550.N0537.area' depends on axioms: [propext, Classical.choice, Quot.sound]

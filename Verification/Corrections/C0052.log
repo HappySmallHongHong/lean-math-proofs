@@ -1,0 +1,5 @@
+'LeanMathProofs.Corrections.C0052.denom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0052.positive_of_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0052.negative_near_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0052.all_positive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0052.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

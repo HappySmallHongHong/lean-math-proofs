@@ -1,0 +1,9 @@
+'LeanMathProofs.Range0851_0900.N0861.unit_iff_nilpotent_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range0851_0900.N0861.two_nilpotent' depends on axioms: [propext]
+'LeanMathProofs.Range0851_0900.N0861.nilClean_implies_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0861.clean_iff_nilClean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0861.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0861.model_two_nonzero' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0861.not_model_ZMod3' depends on axioms: [propext, Classical.choice, Quot.sound]

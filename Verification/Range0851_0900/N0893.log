@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0851_0900.N0893.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0893.affineRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0893.strictInterpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0893.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0893.uniformNeutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0893.notScalar' depends on axioms: [propext, Classical.choice, Quot.sound]

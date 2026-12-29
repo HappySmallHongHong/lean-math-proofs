@@ -1,0 +1,3 @@
+'LeanMathProofs.Corrections.C0053.printedFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0053.correctRecurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0053.printedRecurrence' depends on axioms: [propext, Classical.choice, Quot.sound]

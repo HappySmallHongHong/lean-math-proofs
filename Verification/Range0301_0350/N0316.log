@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0301_0350.N0316.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0301_0350.N0316.linear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1251_1300.N1289.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1289.increment_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1289.congestion_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1289.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1501_1550.N1509.recurrence_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1509.recurrence_x_one' depends on axioms: [propext, Classical.choice, Quot.sound]

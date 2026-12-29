@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0651_0700.N0685.disjunctive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0685.separative_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0685.road_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0685.additive_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0685.separative_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0685.nontrivial_between' depends on axioms: [propext, Classical.choice, Quot.sound]

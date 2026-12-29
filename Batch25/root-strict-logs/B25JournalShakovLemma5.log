@@ -1,3 +1,0 @@
-d339501b4aa0322dfab9934fbc7575a1c02cc542095c4ba215d77e4121895bd2  LeanMathProofs/Batch25/B25JournalShakovLemma5.lean
-'B25JournalShakovLemma5.tree_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
-EXIT=0

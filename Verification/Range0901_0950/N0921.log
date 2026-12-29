@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0901_0950.N0921.greatest' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0921.least' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0921.bounded_complemented' depends on axioms: [propext]
+'LeanMathProofs.Range0901_0950.N0921.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0921.model_not_involution' does not depend on any axioms

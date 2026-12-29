@@ -1,0 +1,6 @@
+'LeanMathProofs.Corrections.C0062.bad_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0062.bad_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0062.thm21_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0062.log_gap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0062.thm23_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0062.affine_denominator_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

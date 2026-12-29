@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0301_0350.N0342.matching_spec' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0301_0350.N0342.no_duplicate_matchings' does not depend on any axioms
+'LeanMathProofs.Range0301_0350.N0342.sample_count' does not depend on any axioms
+'LeanMathProofs.Range0301_0350.N0342.favorable_count' does not depend on any axioms
+'LeanMathProofs.Range0301_0350.N0342.probability' depends on axioms: [propext, Classical.choice, Quot.sound]

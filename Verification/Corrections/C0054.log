@@ -1,0 +1,10 @@
+'LeanMathProofs.Corrections.C0054.endpoint_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0054.corrected_endpoint_monotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Corrections.C0054.printed_strict_increase_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Corrections.C0054.every_point_maximizes_at_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

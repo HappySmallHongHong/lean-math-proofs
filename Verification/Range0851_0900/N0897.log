@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0851_0900.N0897.grid_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0897.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0897.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]

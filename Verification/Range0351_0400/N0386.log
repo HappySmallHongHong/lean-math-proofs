@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0351_0400.N0386.symZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0386.symTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0386.symNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0386.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0386.asymmetricWitness' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1001_1050.N1035.step_inj' depends on axioms: [propext]
+'LeanMathProofs.Range1001_1050.N1035.cancel_time' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1035.return_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1035.multiple' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0101_0150.N0139.meetRel' does not depend on any axioms
+'LeanMathProofs.Range0101_0150.N0139.cycleModel' depends on axioms: [propext]
+'LeanMathProofs.Range0101_0150.N0139.nonTransitive' depends on axioms: [propext]

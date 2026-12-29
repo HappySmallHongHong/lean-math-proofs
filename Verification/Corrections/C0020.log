@@ -1,0 +1,6 @@
+'LeanMathProofs.Corrections.C0020.least' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Corrections.C0020.grows' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Corrections.C0020.printedLanguage' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Corrections.C0020.correctedLanguage' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Corrections.C0020.balancedLanguage' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Corrections.C0020.printedCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

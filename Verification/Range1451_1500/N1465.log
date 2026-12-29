@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1451_1500.N1465.triangular_pair_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1465.horizontal_total_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1451_1500.N1465.one_to_n_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

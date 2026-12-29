@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0951_1000.N0990.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0990.first_five' depends on axioms: [propext, Classical.choice, Quot.sound]

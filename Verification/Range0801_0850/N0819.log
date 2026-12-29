@@ -1,0 +1,7 @@
+'LeanMathProofs.Range0801_0850.N0819.conditionalEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0819.largestSolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0819.numericChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0819.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0819.emptyPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0819.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0819.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]

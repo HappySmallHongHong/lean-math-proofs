@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0751_0800.N0753.unique_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0753.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0753.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]

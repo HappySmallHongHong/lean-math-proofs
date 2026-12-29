@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1101_1150.N1119.decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1119.minimizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1119.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1119.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1119.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]

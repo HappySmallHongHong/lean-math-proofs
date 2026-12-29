@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1201_1250.N1247.weighted_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1247.gap_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1247.nontrivial_model' depends on axioms: [propext, Classical.choice, Quot.sound]

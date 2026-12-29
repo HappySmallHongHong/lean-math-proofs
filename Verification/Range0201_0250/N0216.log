@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0201_0250.N0216.centralTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0201_0250.N0216.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

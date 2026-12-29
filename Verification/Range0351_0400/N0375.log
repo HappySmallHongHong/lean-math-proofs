@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0351_0400.N0375.orderedRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0375.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0375.model' depends on axioms: [propext, Classical.choice, Quot.sound]

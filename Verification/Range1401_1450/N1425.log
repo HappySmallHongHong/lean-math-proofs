@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1401_1450.N1425.unique_positive_equilibrium' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1401_1450.N1425.reciprocal_linearization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1401_1450.N1425.valid_model' depends on axioms: [propext, Classical.choice, Quot.sound]

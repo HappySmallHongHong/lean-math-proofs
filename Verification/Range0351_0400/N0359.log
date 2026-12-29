@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0351_0400.N0359.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0359.witness_perm' depends on axioms: [propext]
+'LeanMathProofs.Range0351_0400.N0359.witness_value' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0359.step_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0359.run_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0351_0400.N0359.terminates' depends on axioms: [propext, Classical.choice, Quot.sound]

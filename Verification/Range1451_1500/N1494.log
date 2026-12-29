@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1451_1500.N1494.rate_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1494.weight_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1494.correction_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1494.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1494.zero_and_full_overfit_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

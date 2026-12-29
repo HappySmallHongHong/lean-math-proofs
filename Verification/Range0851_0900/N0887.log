@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0851_0900.N0887.common_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0887.parameter' depends on axioms: [propext, Classical.choice, Quot.sound]

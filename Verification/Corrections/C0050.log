@@ -1,0 +1,3 @@
+'LeanMathProofs.Corrections.C0050.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0050.reciprocal_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0050.printed_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1051_1100.N1071.expectedRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1071.largerAversionLowerValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1051_1100.N1071.endogenousEquivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1071.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1071.modelExample' depends on axioms: [propext, Classical.choice, Quot.sound]

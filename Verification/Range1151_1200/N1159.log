@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1151_1200.N1159.peirce_witness' depends on axioms: [propext]
+'LeanMathProofs.Range1151_1200.N1159.peirce_double_zero' depends on axioms: [propext]

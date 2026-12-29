@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0251_0300.N0264.nonBModel' depends on axioms: [propext]
+'LeanMathProofs.Range0251_0300.N0264.notB' depends on axioms: [propext]
+'LeanMathProofs.Range0251_0300.N0264.doubleInverse' does not depend on any axioms
+'LeanMathProofs.Range0251_0300.N0264.rightCancellation' does not depend on any axioms
+'LeanMathProofs.Range0251_0300.N0264.zeroIff' does not depend on any axioms
+'LeanMathProofs.Range0251_0300.N0264.model' does not depend on any axioms

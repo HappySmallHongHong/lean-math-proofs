@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1051_1100.N1060.complete_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1060.greatest_saving' depends on axioms: [propext, Classical.choice, Quot.sound]

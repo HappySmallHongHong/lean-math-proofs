@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0701_0750.N0741.twentyfour_zero' depends on axioms: [propext]
+'LeanMathProofs.Range0701_0750.N0741.char3_tripotent' depends on axioms: [propext]
+'LeanMathProofs.Range0701_0750.N0741.minus_equivalence' depends on axioms: [propext]
+'LeanMathProofs.Range0701_0750.N0741.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0741.not_tripotent' depends on axioms: [propext, Quot.sound]

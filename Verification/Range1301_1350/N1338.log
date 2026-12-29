@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1301_1350.N1338.update_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1338.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1338.reward_increases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1338.remaining_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1338.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+'LeanMathProofs.Range1051_1100.N1061.original_counts' depends on axioms: [propext]
+'LeanMathProofs.Range1051_1100.N1061.original_sum' depends on axioms: [propext]
+'LeanMathProofs.Range1051_1100.N1061.min_removals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1061.witness_valid' does not depend on any axioms
+'LeanMathProofs.Range1051_1100.N1061.witness_size' does not depend on any axioms
+'LeanMathProofs.Range1051_1100.N1061.palindrome_center' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1061.actual_palindrome' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1061.actual_sum' depends on axioms: [propext]
+'LeanMathProofs.Range1051_1100.N1061.actual_counts' depends on axioms: [propext]
+'LeanMathProofs.Range1051_1100.N1061.actual_nonzero_leading' does not depend on any axioms

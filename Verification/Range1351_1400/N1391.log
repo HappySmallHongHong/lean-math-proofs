@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1351_1400.N1391.size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1391.length13_two_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1391.length13_no_three' depends on axioms: [propext, Classical.choice, Quot.sound]

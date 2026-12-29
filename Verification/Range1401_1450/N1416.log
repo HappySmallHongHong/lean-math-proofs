@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1401_1450.N1416.modular_remainder_extraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

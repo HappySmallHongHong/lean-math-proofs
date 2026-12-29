@@ -1,0 +1,4 @@
+'LeanMathProofs.Range0701_0750.N0735.safeExtension' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0735.incompatible' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0735.model' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0735.growthCanDisable' depends on axioms: [propext, Quot.sound]

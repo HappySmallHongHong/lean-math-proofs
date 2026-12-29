@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1201_1250.N1221.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1221.precision_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1221.lower_not_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0551_0600.N0590.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0551_0600.N0590.totals' depends on axioms: [propext, Classical.choice, Quot.sound]

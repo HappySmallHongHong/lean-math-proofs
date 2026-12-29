@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0401_0450.N0406.upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0401_0450.N0406.sample_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0401_0450.N0406.group_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0401_0450.N0406.group_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0401_0450.N0406.sample_high_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0401_0450.N0406.maximum_players' depends on axioms: [propext, Classical.choice, Quot.sound]

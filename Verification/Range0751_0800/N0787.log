@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0751_0800.N0787.selfZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0787.pathDifferenceOrdered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0787.pathDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0787.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0787.nonconvex' depends on axioms: [propext, Classical.choice, Quot.sound]

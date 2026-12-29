@@ -1,0 +1,7 @@
+'LeanMathProofs.Range0901_0950.N0912.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0912.sharpBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0912.upperModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0912.lowerModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0912.upperAttained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0912.lowerAttained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0912.nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]

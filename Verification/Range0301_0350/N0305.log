@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0301_0350.N0305.nonAbbottModel' depends on axioms: [propext]
+'LeanMathProofs.Range0301_0350.N0305.exchangeFails' depends on axioms: [propext]
+'LeanMathProofs.Range0301_0350.N0305.oneLeft' does not depend on any axioms
+'LeanMathProofs.Range0301_0350.N0305.oneRight' does not depend on any axioms
+'LeanMathProofs.Range0301_0350.N0305.antisym' does not depend on any axioms
+'LeanMathProofs.Range0301_0350.N0305.model' does not depend on any axioms

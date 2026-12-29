@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1001_1050.N1003.additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1003.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1003.modelExample' depends on axioms: [propext, Classical.choice, Quot.sound]

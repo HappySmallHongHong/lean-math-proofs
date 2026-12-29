@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0251_0300.N0287.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0251_0300.N0287.uniform_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0251_0300.N0287.uniform_bases' depends on axioms: [propext, Classical.choice, Quot.sound]

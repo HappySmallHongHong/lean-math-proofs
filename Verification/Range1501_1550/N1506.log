@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1501_1550.N1506.no_shadowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1501_1550.N1506.equal_minimum_iff_two_domination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,10 @@
+'LeanMathProofs.Range1401_1450.N1408.eigenvalues_exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1408.tau_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1408.tau'_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1408.tau_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1408.fibonacci_matrix_eigenvectors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1401_1450.N1408.fibonacci_conjugate_eigenvalue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

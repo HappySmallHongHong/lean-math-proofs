@@ -1,0 +1,5 @@
+'LeanMathProofs.Corrections.C0046.corrected_eq13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0046.corrected_eq13_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0046.corrected_eq20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0046.eq13_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0046.eq20_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

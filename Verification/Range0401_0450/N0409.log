@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0401_0450.N0409.appendGallery' does not depend on any axioms
+'LeanMathProofs.Range0401_0450.N0409.reverseGallery' depends on axioms: [propext]
+'LeanMathProofs.Range0401_0450.N0409.residueTrans' depends on axioms: [propext]
+'LeanMathProofs.Range0401_0450.N0409.model' does not depend on any axioms
+'LeanMathProofs.Range0401_0450.N0409.squareGallery' does not depend on any axioms

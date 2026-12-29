@@ -1,0 +1,7 @@
+'LeanMathProofs.Range0851_0900.N0862.closed_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0862.closed_mul' depends on axioms: [propext]
+'LeanMathProofs.Range0851_0900.N0862.unitsNilSubring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0862.iff_subring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0862.finite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0862.model_ZMod4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0862.model_nonreduced' depends on axioms: [propext, Quot.sound]

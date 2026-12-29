@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0601_0650.N0636.wh_iff_no_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0601_0650.N0636.triple_helly' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0601_0650.N0636.triple_cluster' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0601_0650.N0636.family_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0601_0650.N0636.model_not_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]

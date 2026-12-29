@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0451_0500.N0466.recurrence' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0451_0500.N0466.unique_sequence' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0451_0500.N0466.total' depends on axioms: [propext, Classical.choice, Quot.sound]

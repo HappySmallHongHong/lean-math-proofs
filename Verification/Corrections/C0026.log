@@ -1,0 +1,4 @@
+'LeanMathProofs.Corrections.C0026.wrap_correction' does not depend on any axioms
+'LeanMathProofs.Corrections.C0026.exact_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0026.no_repetitions' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Corrections.C0026.congruence_alone_not_injective' does not depend on any axioms

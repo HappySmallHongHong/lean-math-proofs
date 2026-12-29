@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0001_0050.N0013.max_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0001_0050.N0013.max_gap_attained' depends on axioms: [propext, Classical.choice, Quot.sound]

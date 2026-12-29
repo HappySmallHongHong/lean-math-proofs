@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0301_0350.N0304.nonSemiringModel' depends on axioms: [propext]
+'LeanMathProofs.Range0301_0350.N0304.leftDistribFails' depends on axioms: [propext]
+'LeanMathProofs.Range0301_0350.N0304.rightMonotone' does not depend on any axioms
+'LeanMathProofs.Range0301_0350.N0304.monotonicityComposite' does not depend on any axioms
+'LeanMathProofs.Range0301_0350.N0304.model' does not depend on any axioms

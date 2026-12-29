@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0951_1000.N0951.digit_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0951.digit_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0951.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0951.finite_check' does not depend on any axioms
+'LeanMathProofs.Range0951_1000.N0951.least' depends on axioms: [propext, Classical.choice, Quot.sound]

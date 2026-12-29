@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0901_0950.N0926.claw_free' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0926.reverse' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0926.cycle_model' does not depend on any axioms
+'LeanMathProofs.Range0901_0950.N0926.not_semicomplete' depends on axioms: [propext]
+'LeanMathProofs.Range0901_0950.N0926.not_quasitransitive' depends on axioms: [propext]

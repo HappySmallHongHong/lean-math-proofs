@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0701_0750.N0749.unique_corner' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0749.only_corner' depends on axioms: [propext]

@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0751_0800.N0799.replication' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0799.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0799.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]

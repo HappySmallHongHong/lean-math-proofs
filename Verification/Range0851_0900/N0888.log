@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0851_0900.N0888.bad_head' depends on axioms: [propext]
+'LeanMathProofs.Range0851_0900.N0888.split_of_removable' depends on axioms: [propext]
+'LeanMathProofs.Range0851_0900.N0888.bad_not_removable' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0888.good_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0888.good_of_not_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0851_0900.N0888.classification' depends on axioms: [propext, Classical.choice, Quot.sound]

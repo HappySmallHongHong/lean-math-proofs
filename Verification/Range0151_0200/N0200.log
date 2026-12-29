@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0151_0200.N0200.intervalNonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0151_0200.N0200.union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0151_0200.N0200.complementInvolutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0151_0200.N0200.deMorgan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0151_0200.N0200.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1351_1400.N1365.factor_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1365.time_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1365.between_relatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1365.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

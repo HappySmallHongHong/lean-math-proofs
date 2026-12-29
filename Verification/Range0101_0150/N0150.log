@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0101_0150.N0150.lowerIdem' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0150.witness' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0150.notMeetPreserving' depends on axioms: [propext, Quot.sound]

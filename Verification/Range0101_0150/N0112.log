@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0101_0150.N0112.sample_space_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0112.favorable_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0112.conditional_probability' depends on axioms: [propext, Classical.choice, Quot.sound]

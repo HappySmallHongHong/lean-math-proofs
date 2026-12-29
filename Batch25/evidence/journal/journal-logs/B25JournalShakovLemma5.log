@@ -1,1 +1,0 @@
-'B25JournalShakovLemma5.tree_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]

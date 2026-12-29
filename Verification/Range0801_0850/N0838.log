@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0801_0850.N0838.witness' depends on axioms: [propext]
+'LeanMathProofs.Range0801_0850.N0838.minimal' depends on axioms: [propext, Quot.sound]

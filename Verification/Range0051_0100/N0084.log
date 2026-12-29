@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0051_0100.N0084.zeroKernel' depends on axioms: [propext]
+'LeanMathProofs.Range0051_0100.N0084.rightZero' depends on axioms: [propext]
+'LeanMathProofs.Range0051_0100.N0084.witness' depends on axioms: [propext, Quot.sound]

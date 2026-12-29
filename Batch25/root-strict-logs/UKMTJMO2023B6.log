@@ -1,5 +1,0 @@
-ce6bc2890945d2b8b12d97309b01faa3b352ee289c623d5f0bbea3cfaf2c0620  LeanMathProofs/Batch25/UKMTJMO2023B6.lean
-'UKMTJMO2023B6.membership' depends on axioms: [propext, Classical.choice, Quot.sound]
-'UKMTJMO2023B6.count' depends on axioms: [propext, Classical.choice, Quot.sound]
-'UKMTJMO2023B6.sanity' depends on axioms: [propext]
-EXIT=0

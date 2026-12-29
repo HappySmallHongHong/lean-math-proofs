@@ -1,0 +1,3 @@
+'LeanMathProofs.Corrections.C0049.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0049.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0049.signPreservation' depends on axioms: [propext, Classical.choice, Quot.sound]

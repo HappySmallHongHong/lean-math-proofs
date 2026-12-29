@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0101_0150.N0144.austrian2026_preliminary_p1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0051_0100.N0094.monoRight' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0051_0100.N0094.monoBoth' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0051_0100.N0094.overlap' does not depend on any axioms

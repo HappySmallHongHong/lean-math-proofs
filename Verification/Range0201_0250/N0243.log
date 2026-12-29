@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0201_0250.N0243.a_sample_count' does not depend on any axioms
+'LeanMathProofs.Range0201_0250.N0243.a_second_count' does not depend on any axioms
+'LeanMathProofs.Range0201_0250.N0243.a_third_count' does not depend on any axioms
+'LeanMathProofs.Range0201_0250.N0243.b_sample_count' does not depend on any axioms
+'LeanMathProofs.Range0201_0250.N0243.b_different_count' does not depend on any axioms
+'LeanMathProofs.Range0201_0250.N0243.amir_win_probability' depends on axioms: [propext, Classical.choice, Quot.sound]

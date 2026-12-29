@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1201_1250.N1246.denom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1246.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1246.tie_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1246.tie_bound_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1246.nontrivial_model' depends on axioms: [propext, Classical.choice, Quot.sound]

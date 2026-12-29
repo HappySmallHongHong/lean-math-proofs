@@ -1,0 +1,7 @@
+'LeanMathProofs.Range0951_1000.N0974.factored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0974.itemObjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0974.uniqueScaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0974.pairPatternRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0974.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0974.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0974.nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]

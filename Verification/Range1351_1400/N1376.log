@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1351_1400.N1376.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1376.fractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1351_1400.N1376.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]

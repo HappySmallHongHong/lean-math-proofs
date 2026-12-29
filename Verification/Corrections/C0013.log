@@ -1,0 +1,4 @@
+'LeanMathProofs.Corrections.C0013.corrected_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0013.abb_occurrence_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0013.abb_max_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0013.printed_display_false' does not depend on any axioms

@@ -1,5 +1,0 @@
-f91b83d194270abe8c90c9d9e6000a1f1b834de43f110bc0886b7cfc7ccf438f  LeanMathProofs/Batch25/UKMTJMO2023B5.lean
-'UKMTJMO2023B5.finite_classify' depends on axioms: [propext, Classical.choice, Quot.sound]
-'UKMTJMO2023B5.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
-'UKMTJMO2023B5.sanity' depends on axioms: [propext, Classical.choice, Quot.sound]
-EXIT=0

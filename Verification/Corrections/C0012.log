@@ -1,0 +1,3 @@
+'LeanMathProofs.Corrections.C0012.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0012.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0012.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]

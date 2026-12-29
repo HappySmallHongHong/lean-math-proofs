@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1051_1100.N1087.dvd_prod' depends on axioms: [propext]
+'LeanMathProofs.Range1051_1100.N1087.small_digits' depends on axioms: [propext]
+'LeanMathProofs.Range1051_1100.N1087.counts' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1087.perm_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1087.enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1087.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1087.card_answers' depends on axioms: [propext, Quot.sound]

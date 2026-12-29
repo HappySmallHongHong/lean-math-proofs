@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0751_0800.N0790.rowSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0790.columnSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0790.characterize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0790.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0790.examples' depends on axioms: [propext, Classical.choice, Quot.sound]

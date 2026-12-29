@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0801_0850.N0845.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0845.lengthBound' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0845.highRectangle' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0845.extensionStable' depends on axioms: [propext]
+'LeanMathProofs.Range0801_0850.N0845.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0845.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]

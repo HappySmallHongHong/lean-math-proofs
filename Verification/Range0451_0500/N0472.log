@@ -1,0 +1,4 @@
+'LeanMathProofs.Range0451_0500.N0472.requested_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0451_0500.N0472.fixed_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0451_0500.N0472.side_square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0451_0500.N0472.attainable' depends on axioms: [propext]

@@ -1,4 +1,0 @@
-99825f13cb0d73558dcb3edc3cd617071fd85175a2262b6e8ad11b987fd96825  LeanMathProofs/Batch25/FertinStarColoringCycle.lean
-'Batch25.FertinStarColoringCycle.no_three_colors' depends on axioms: [propext, Quot.sound]
-'Batch25.FertinStarColoringCycle.four_colors' depends on axioms: [propext]
-EXIT=0

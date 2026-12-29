@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0201_0250.N0248.shearInvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0201_0250.N0248.depIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0201_0250.N0248.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

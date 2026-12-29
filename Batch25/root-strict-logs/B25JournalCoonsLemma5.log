@@ -1,3 +1,0 @@
-1015f0460b78e3114078dc1df154d05da05b7a234b7af959151fa61324f04192  LeanMathProofs/Batch25/B25JournalCoonsLemma5.lean
-'B25JournalCoonsLemma5.relative_position_determines_word' depends on axioms: [propext, Classical.choice, Quot.sound]
-EXIT=0

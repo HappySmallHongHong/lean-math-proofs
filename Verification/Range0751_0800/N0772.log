@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0751_0800.N0772.exact_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0772.nodup_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0772.answer' does not depend on any axioms

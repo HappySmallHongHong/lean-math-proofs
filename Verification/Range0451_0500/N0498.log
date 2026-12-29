@@ -1,0 +1,4 @@
+'LeanMathProofs.Range0451_0500.N0498.recover' does not depend on any axioms
+'LeanMathProofs.Range0451_0500.N0498.leftCancel' does not depend on any axioms
+'LeanMathProofs.Range0451_0500.N0498.model' depends on axioms: [propext]
+'LeanMathProofs.Range0451_0500.N0498.notTotal' depends on axioms: [propext]

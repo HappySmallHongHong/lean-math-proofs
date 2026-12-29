@@ -1,0 +1,4 @@
+'LeanMathProofs.Range0751_0800.N0776.directly_finite' depends on axioms: [propext]
+'LeanMathProofs.Range0751_0800.N0776.commutative_model' does not depend on any axioms
+'LeanMathProofs.Range0751_0800.N0776.model' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0751_0800.N0776.model_has_nilpotent' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0551_0600.N0578.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0551_0600.N0578.total_area' depends on axioms: [propext, Quot.sound]

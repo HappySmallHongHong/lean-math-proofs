@@ -1,3 +1,0 @@
-'Batch25.BevertonHoltRecurrence.unique_positive_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.BevertonHoltRecurrence.reciprocal_linearization' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.BevertonHoltRecurrence.valid_model' depends on axioms: [propext, Classical.choice, Quot.sound]

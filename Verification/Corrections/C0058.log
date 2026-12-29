@@ -1,0 +1,3 @@
+'LeanMathProofs.Corrections.C0058.dropped_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0058.printed_row_inconsistent' depends on axioms: [propext]
+'LeanMathProofs.Corrections.C0058.corrected_row_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

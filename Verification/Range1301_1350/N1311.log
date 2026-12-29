@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1301_1350.N1311.comparison_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1311.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1311.sharp_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1311.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

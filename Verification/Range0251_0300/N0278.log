@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0251_0300.N0278.no_points_in_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0251_0300.N0278.maximum_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

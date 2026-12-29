@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1051_1100.N1089.feasible_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1089.component_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1089.exists_component_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1089.unique_objective' depends on axioms: [propext, Classical.choice, Quot.sound]

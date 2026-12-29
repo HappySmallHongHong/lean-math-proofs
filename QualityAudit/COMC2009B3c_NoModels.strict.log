@@ -1,1 +1,0 @@
-'QualityAudit.COMC2009B3c.no_models' depends on axioms: [propext, Classical.choice, Quot.sound]

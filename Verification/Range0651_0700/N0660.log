@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0651_0700.N0660.triangle_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0660.ratio_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0660.perimeter_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0660.members' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0660.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0660.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]

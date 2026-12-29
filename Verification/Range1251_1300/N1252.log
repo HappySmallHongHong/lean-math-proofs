@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1251_1300.N1252.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1252.overrepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1252.half_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1251_1300.N1252.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

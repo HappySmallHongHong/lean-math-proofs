@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0501_0550.N0510.all_roots' depends on axioms: [propext]
+'LeanMathProofs.Range0501_0550.N0510.solution' depends on axioms: [propext, Quot.sound]

@@ -1,5 +1,0 @@
-'Batch25.BayerDiaconisRiffle.probability_antitone_rising' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.BayerDiaconisRiffle.exact_variation_improves' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.BayerDiaconisRiffle.three_card_two_shuffle' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.BayerDiaconisRiffle.three_card_four_shuffle' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.BayerDiaconisRiffle.one_shuffle_not_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

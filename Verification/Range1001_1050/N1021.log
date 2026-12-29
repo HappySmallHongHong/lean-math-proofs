@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1001_1050.N1021.meanPreservingSpread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1021.strictlyBetter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1021.linearModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1001_1050.N1021.modelEvaluation' depends on axioms: [propext, Classical.choice, Quot.sound]

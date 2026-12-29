@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1201_1250.N1210.semidev_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1210.monotone_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1210.model_score' depends on axioms: [propext, Classical.choice, Quot.sound]

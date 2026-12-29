@@ -1,0 +1,4 @@
+'LeanMathProofs.Range0101_0150.N0138.adjunction' does not depend on any axioms
+'LeanMathProofs.Range0101_0150.N0138.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0138.noIdem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0101_0150.N0138.discrete' does not depend on any axioms

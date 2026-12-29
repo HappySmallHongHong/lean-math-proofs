@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1051_1100.N1090.first_session' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1090.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1051_1100.N1090.exists_reversal' does not depend on any axioms

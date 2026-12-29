@@ -1,0 +1,2 @@
+'LeanMathProofs.Corrections.C0023.reverse_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0023.valid_direction' depends on axioms: [propext, Classical.choice, Quot.sound]

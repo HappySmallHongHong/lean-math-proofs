@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0901_0950.N0932.all_solutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0932.extrema' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0932.answer' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1201_1250.N1238.max_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1238.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]

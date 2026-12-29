@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0651_0700.N0692.common_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0692.cycle_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0692.proper_example' depends on axioms: [propext, Classical.choice, Quot.sound]

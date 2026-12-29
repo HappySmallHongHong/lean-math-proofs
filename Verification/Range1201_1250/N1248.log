@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1201_1250.N1248.Q_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1248.C_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1248.estimate_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1248.nontrivial_model' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1401_1450.N1432.lambda2_ge_lambda3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1432.equal_covariances' depends on axioms: [propext, Classical.choice, Quot.sound]

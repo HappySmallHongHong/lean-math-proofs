@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0001_0050.N0001.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0001_0050.N0001.infinite_equality_cases' depends on axioms: [propext, Classical.choice, Quot.sound]

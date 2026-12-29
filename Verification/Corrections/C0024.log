@@ -1,0 +1,6 @@
+'LeanMathProofs.Corrections.C0024.error_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0024.error_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0024.zero_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0024.one_sided_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0024.exact_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0024.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range0901_0950.N0930.part_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0930.part_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0930.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0901_0950.N0930.attained' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1301_1350.N1332.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1332.attainable' does not depend on any axioms

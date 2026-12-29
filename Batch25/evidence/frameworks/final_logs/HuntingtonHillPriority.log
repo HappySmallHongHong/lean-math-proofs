@@ -1,3 +1,0 @@
-'Batch25.HuntingtonHillPriority.priority_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.HuntingtonHillPriority.strict_priority_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Batch25.HuntingtonHillPriority.seat_reversal_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1151_1200.N1194.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1151_1200.N1194.subadd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1151_1200.N1194.homog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1151_1200.N1194.norm_properties' depends on axioms: [propext, Classical.choice, Quot.sound]

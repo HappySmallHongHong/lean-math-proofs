@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1451_1500.N1462.valid_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1462.nested_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1462.exact_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1451_1500.N1462.nondegenerate_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]

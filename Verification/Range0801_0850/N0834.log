@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0801_0850.N0834.intercepts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0834.answer' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'LeanMathProofs.Corrections.C0030.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0030.antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0030.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0030.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0030.not_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]

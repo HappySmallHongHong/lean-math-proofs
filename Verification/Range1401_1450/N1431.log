@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1401_1450.N1431.proper_binary_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1431.strict_squared_propriety' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1401_1450.N1431.truth_is_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1401_1450.N1431.distinct_forecast' depends on axioms: [propext, Classical.choice, Quot.sound]

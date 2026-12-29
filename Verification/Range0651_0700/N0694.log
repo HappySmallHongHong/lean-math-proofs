@@ -1,0 +1,8 @@
+'LeanMathProofs.Range0651_0700.N0694.exists_semispace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0694.s3_iff_semispaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0694.halfspace_separation_characterization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range0651_0700.N0694.square_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0694.square_s3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0694.diagonal_not_convex' depends on axioms: [propext, Classical.choice, Quot.sound]

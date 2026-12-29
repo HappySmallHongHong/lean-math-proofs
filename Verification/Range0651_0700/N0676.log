@@ -1,0 +1,5 @@
+'LeanMathProofs.Range0651_0700.N0676.fixed_sublattice' depends on axioms: [propext]
+'LeanMathProofs.Range0651_0700.N0676.meet_preserving' does not depend on any axioms
+'LeanMathProofs.Range0651_0700.N0676.source_equations' depends on axioms: [propext]
+'LeanMathProofs.Range0651_0700.N0676.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0651_0700.N0676.model_proper' depends on axioms: [propext, Classical.choice, Quot.sound]

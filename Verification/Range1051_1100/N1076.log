@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1051_1100.N1076.block_convex' depends on axioms: [propext]
+'LeanMathProofs.Range1051_1100.N1076.block_inf' depends on axioms: [propext]
+'LeanMathProofs.Range1051_1100.N1076.block_sup' depends on axioms: [propext]
+'LeanMathProofs.Range1051_1100.N1076.sample' depends on axioms: [propext]
+'LeanMathProofs.Range1051_1100.N1076.sample_not_transitive' depends on axioms: [propext]

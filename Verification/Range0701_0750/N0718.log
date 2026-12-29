@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0701_0750.N0718.draws_exact' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0718.count_draws' does not depend on any axioms
+'LeanMathProofs.Range0701_0750.N0718.answer' depends on axioms: [propext]

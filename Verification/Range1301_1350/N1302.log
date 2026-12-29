@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1301_1350.N1302.cycle_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1302.four_cycle_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1301_1350.N1302.classification' depends on axioms: [propext, Classical.choice, Quot.sound]

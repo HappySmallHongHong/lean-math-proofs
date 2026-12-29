@@ -1,1 +1,0 @@
-'B25JournalPawelskiLemma17.odd_majority_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

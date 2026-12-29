@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0951_1000.N0984.oddShortcut' does not depend on any axioms
+'LeanMathProofs.Range0951_1000.N0984.evenTwo' does not depend on any axioms
+'LeanMathProofs.Range0951_1000.N0984.noEvenCycle' does not depend on any axioms
+'LeanMathProofs.Range0951_1000.N0984.noOddCycle' does not depend on any axioms
+'LeanMathProofs.Range0951_1000.N0984.model' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0951_1000.N0984.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]

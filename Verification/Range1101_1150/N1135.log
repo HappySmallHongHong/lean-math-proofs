@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1101_1150.N1135.monochromatic_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

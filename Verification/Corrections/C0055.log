@@ -1,0 +1,5 @@
+'LeanMathProofs.Corrections.C0055.power_fst' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Corrections.C0055.nil_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0055.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0055.printed_examples_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0055.corrected_examples' depends on axioms: [propext, Classical.choice, Quot.sound]

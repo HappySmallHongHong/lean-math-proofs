@@ -1,0 +1,5 @@
+'LeanMathProofs.Corrections.C0039.repaired_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0039.boolean_left_model' does not depend on any axioms
+'LeanMathProofs.Corrections.C0039.boolean_fuzzy_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0039.printed_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0039.exact_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

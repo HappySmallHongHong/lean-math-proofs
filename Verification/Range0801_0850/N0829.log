@@ -1,0 +1,6 @@
+'LeanMathProofs.Range0801_0850.N0829.area_tiles' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0829.area_board' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0829.large_odd' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0829.odd_lower' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0829.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0801_0850.N0829.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]

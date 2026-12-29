@@ -1,6 +1,10 @@
+# Historical semantic quality observations / 历史语义审查
+
+The review was performed on the exact earlier source snapshot. Paths and namespace references are migrated for the current numeric layout; no fresh semantic sample review is implied. [Current strict verification](../Verification/README.md). The checked auxiliary observation is outside both main and correction counts.
+
 # Retrospective semantic audit — Batches 01–24
 
-**Status:** independent bounded review, not a new release or a complete semantic certification. The exact archive audited was `Batch24_1402Modules_PENDING_WHOLE_CI.zip`, SHA-256 `afbcba75ba70242477a35d4acc85b64052e4de53a19d408e1591363daa7393a8`. At the time of the review, B24 aggregate CI was pending and the local compiler was unavailable. No existing proof bytes were modified. The later [auxiliary verification](VERIFICATION.md) and [B24 hosted verification](https://github.com/HappySmallHongHong/lean-math-proofs/actions/runs/52119984957) establish separate machine-check results; all audit sampling limitations remain.
+**Status:** independent bounded review, not a new release or a complete semantic certification. The exact archive audited was `Batch24_1402Modules_PENDING_WHOLE_CI.zip`, SHA-256 `afbcba75ba70242477a35d4acc85b64052e4de53a19d408e1591363daa7393a8`. At the time of the review, B24 aggregate CI was pending and the local compiler was unavailable. No existing proof bytes were modified. The later [auxiliary verification](../Verification/README.md) and [B24 hosted verification](https://github.com/HappySmallHongHong/lean-math-proofs/actions/runs/52119984957) establish separate machine-check results; all audit sampling limitations remain.
 
 ## Findings
 
@@ -13,7 +17,7 @@
 
 ## New finding: source hypotheses have no model (COMC2009B3c)
 
-Primary exam: [CMS COMC 2009, p.4, B3(c)](https://w7.cms.math.ca/Competitions/COMC/examarchive/comc2009-exam-en.pdf#page=4). Official solutions: [p.14](https://w7.cms.math.ca/Competitions/COMC/examarchive/comc2009-official-solutions-en.pdf#page=14). Exact file `LeanMathProofs/Batch21/COMC2009B3c.lean` formalizes the supplied real-function assumptions and the no-fixed-point conclusion. The published proof derives a contradiction assuming a fixed point; it does not derive nonexistence of the pair of functions. This is **not a counterexample to the official theorem or a Lean bug**. In fact, the hypotheses themselves are impossible, a stronger observation.
+Primary exam: [CMS COMC 2009, p.4, B3(c)](https://w7.cms.math.ca/Competitions/COMC/examarchive/comc2009-exam-en.pdf#page=4). Official solutions: [p.14](https://w7.cms.math.ca/Competitions/COMC/examarchive/comc2009-official-solutions-en.pdf#page=14). Exact file `LeanMathProofs/Range1151_1200/N1176.lean` formalizes the supplied real-function assumptions and the no-fixed-point conclusion. The published proof derives a contradiction assuming a fixed point; it does not derive nonexistence of the pair of functions. This is **not a counterexample to the official theorem or a Lean bug**. In fact, the hypotheses themselves are impossible, a stronger observation.
 
 **Independent natural-language proof** (subsequently formalized and checked; see verification record): Suppose total functions p,q:ℝ→ℝ satisfy p(q(x))=q(p(x)) and 2(q(p(x)))⁴+2=p(x)⁴+p(x)³ for every real x. Set x₀=0, xₙ₊₁=q(xₙ), tₙ=p(xₙ). Commutation gives tₙ₊₁=q(tₙ). Thus for every natural n,
 

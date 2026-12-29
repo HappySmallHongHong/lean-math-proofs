@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1101_1150.N1104.idempotent_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1101_1150.N1104.regular_D_ring_inverses' depends on axioms: [propext, Classical.choice, Quot.sound]

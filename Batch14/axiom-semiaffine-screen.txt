@@ -1,7 +1,0 @@
-WorkbookPlus records 140214 counts {'DembowskiSemiaffinePlane': 0}
-miniF2F records 492 counts {'DembowskiSemiaffinePlane': 0}
-ProofNet source records 131 counts {'DembowskiSemiaffinePlane': 0}
-ProofNet datasets records 99884 counts {'DembowskiSemiaffinePlane': 0}
-Compfiles records 683 counts {'DembowskiSemiaffinePlane': 0}
-Mathlib records 6305 counts {'DembowskiSemiaffinePlane': 0}
-742 baseline records 799 counts {'DembowskiSemiaffinePlane': 0}

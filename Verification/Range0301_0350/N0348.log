@@ -1,0 +1,2 @@
+'LeanMathProofs.Range0301_0350.N0348.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0301_0350.N0348.source_means' depends on axioms: [propext, Classical.choice, Quot.sound]

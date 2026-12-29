@@ -1,0 +1,8 @@
+'LeanMathProofs.Range1201_1250.N1203.source_example_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1203.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1203.finite_population_correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1201_1250.N1203.alpha_upper_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1203.alpha_lower_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1201_1250.N1203.sharp_model' depends on axioms: [propext, Classical.choice, Quot.sound]

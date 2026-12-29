@@ -1,0 +1,3 @@
+'LeanMathProofs.Range0701_0750.N0702.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0702.fourCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range0701_0750.N0702.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
