@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1651_1700.N1685.two_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1685.strict_weight_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1685.zero_conflict_total' depends on axioms: [propext, Classical.choice, Quot.sound]

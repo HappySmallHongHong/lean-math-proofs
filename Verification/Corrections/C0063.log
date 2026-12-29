@@ -1,0 +1,12 @@
+'LeanMathProofs.Corrections.C0063.m23_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0063.m23_printed_plus_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Corrections.C0063.m34_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0063.m34_printed_entry_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Corrections.C0063.m22_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0063.m22_printed_term_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

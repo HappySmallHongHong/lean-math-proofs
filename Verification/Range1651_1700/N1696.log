@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1651_1700.N1696.aape_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1696.aape_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1696.aape_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1696.maape_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1696.aape_scale_order' depends on axioms: [propext, Classical.choice, Quot.sound]

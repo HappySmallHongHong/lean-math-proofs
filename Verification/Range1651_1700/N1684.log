@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1651_1700.N1684.sign_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1684.deviation_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1684.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1684.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,6 +1,6 @@
 # Independently checked mathematical corrections / 独立数学勘误
 
-76 source-local claims; 62 standalone companions. These are separate from the 1,522 numbered main modules and do not increase the 1,520 qualifying total. No official endorsement or whole-paper invalidity is claimed.
+81 source-local claims; 63 standalone companions. These are separate from the 1,702 numbered main modules and do not increase the 1,700 qualifying total. No official endorsement or whole-paper invalidity is claimed.
 
 | claim ID | Paper / 文献 | Precise issue | Verified correction |
 |---|---|---|---|
@@ -80,6 +80,11 @@
 | E0074 | [UKMT Hamilton 2025 Q4](Notes/R0069.md) | Incorrect optional prime factorization (1817 composite) / 官方解析局部错误 | 1817=23×79; actual factorization 9085=5×23×79; PIN answer unchanged |
 | E0075 | [Coons, Ramsey & Strungaru (2025), Lemma 25](Notes/R0070.md) | Display typo previously noticed by ATLAS; the source proof itself uses the corrected lower bound | Independently Lean-checked known counterexample and corrected bound; no discovery claim, uncounted |
 | E0076 | [Blecher–Knopfmacher (2026), Remark 3.1](Notes/R0071.md) | Printed illustrative totals 16 and 8 instead of 20 and 10 | Exact complete permutation checks, theorem unchanged; no claim to solve the direct-bijection question |
+| E0077 | [Pirzada et al. (2026), Theorem 3.1 proof](Notes/R0072.md) | Printed plus instead of subtraction in minor M23 | Correct determinant and exact counterexample |
+| E0078 | [Pirzada et al. (2026), Theorem 3.1 proof](Notes/R0072.md) | Printed lower-left entry a instead of c in M34 | Correct determinant and exact counterexample |
+| E0079 | [Pirzada et al. (2026), Theorem 3.1 proof](Notes/R0072.md) | Printed 4c²c instead of 4a²c in M′22 | Correct determinant and exact counterexample |
+| E0080 | [Sugeng et al. (2026), Theorem 2.1 proof](Notes/R0073.md) | Printed theorem-reference congruence 1 instead of 2 mod 4 | Exact order congruence and obstruction |
+| E0081 | [Sugeng et al. (2026), Theorem 2.1 proof](Notes/R0073.md) | Printed preamble case partition differs from detailed cases | Exact corrected partition |
 
 ## Standalone numbered proofs and fresh logs
 
@@ -147,3 +152,4 @@
 | [C0060](C0060.lean) | WitkowskiSineMeanSign | [log](../Verification/Corrections/C0060.log) |
 | [C0061](C0061.lean) | ZuoRenDecreasingPowerRatio | [log](../Verification/Corrections/C0061.log) |
 | [C0062](C0062.lean) | ZuoRenSignedPowerGap | [log](../Verification/Corrections/C0062.log) |
+| [C0063](C0063.lean) | PirzadaSignedMinorTypographicalCorrections | [log](../Verification/Corrections/C0063.log) |

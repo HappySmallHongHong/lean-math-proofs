@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1651_1700.N1700.total_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1700.estimate_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1700.estimate_affine' depends on axioms: [propext, Classical.choice, Quot.sound]

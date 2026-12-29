@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Numbered directory](../编号目录.md)
 
-## 竞赛与公开题单 / Competition problems (173)
+## 竞赛与公开题单 / Competition problems (176)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -179,6 +179,9 @@
 | 1486 | [COMC2008B1](../LeanMathProofs/Range1451_1500/N1486.lean) | RQ=20, area 204, equal acute angles, SQ=√769; right triangle trigonometric model | [source](../Sources/Range1451_1500.md#n1486) | [log](../Verification/Range1451_1500/N1486.log) | ✓ |
 | 1538 | [Galois2026Q4bMidpointCount](../LeanMathProofs/Range1501_1550/N1538.lean) | Twenty points (n,n+2), n=1..20, generate 37 distinct pairwise midpoints. Doubled midpoint coordinates preserve equality; feasible sum interval 3..39 and finite set cardinality. | [source](../Sources/Range1501_1550.md#n1538) | [log](../Verification/Range1501_1550/N1538.log) | ✓ |
 | 1541 | [Hypatia2026Q3cTangentRadius](../LeanMathProofs/Range1501_1550/N1541.lean) | Large circle radius 18, small radius 5, internal/external tangencies in stated configuration force medium radius 90/7. Formalizes squared center-distance equations derived from Fig | [source](../Sources/Range1501_1550.md#n1541) | [log](../Verification/Range1501_1550/N1541.log) | ✓ |
+| 1644 | [CLMC2026B3ParabolaChord](../LeanMathProofs/Range1601_1650/N1644.lean) | L10: theorem intercept (b : ℕ) (x y : ℝ) (hx : x^2=x+b) (hy : y^2=y+b) (hd : 2*(x-y)^2=(9*Real.sqrt 2)^2) : b=20; L21: theorem digit_sum : 20/10+20%10=(2:ℕ) | [source](../Sources/Range1601_1650.md#n1644) | [log](../Verification/Range1601_1650/N1644.log) | ✓ |
+| 1649 | [CLMC2026C3EquilateralAreaRound](../LeanMathProofs/Range1601_1650/N1649.lean) | L10: theorem area (p q : ℝ) (hq : 0<q) (h1 : p^2+1=4+q^2) (h2 : p^2+1=(2-p)^2+(q-1)^2) : 29/2 < \|p*q-2\|/2 ∧ \|p*q-2\|/2 < 31/2 | [source](../Sources/Range1601_1650.md#n1649) | [log](../Verification/Range1601_1650/N1649.log) | ✓ |
+| 1652 | [CLMC2025B5CircleChord](../LeanMathProofs/Range1651_1700/N1652.lean) | L10: theorem chord (x y u v : ℝ) (h1 : x^2+y^2=100) (h2 : u^2+v^2=100) (h3 : y=(x+50)/7) (h4 : v=(u+50)/7) (h5 : x≠u) : (x-u)^2+(y-v)^2=(10*Real.sqrt 2)^2 | [source](../Sources/Range1651_1700.md#n1652) | [log](../Verification/Range1651_1700/N1652.log) | ✓ |
 
 ## 期刊与论文命题 / Journal propositions (16)
 

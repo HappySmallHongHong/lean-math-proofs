@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1651_1700.N1665.matched_product_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1651_1700.N1665.matched_product_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1665.complete_matched_interlayer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1651_1700.N1670.finite_spider_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1670.mixed_homomorphism' depends on axioms: [propext]
+'LeanMathProofs.Range1651_1700.N1670.one_vertex_step' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1670.all_vertices_updated' depends on axioms: [propext, Quot.sound]

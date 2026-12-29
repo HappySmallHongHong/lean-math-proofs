@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1651_1700.N1689.source_simplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1689.budget_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1689.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

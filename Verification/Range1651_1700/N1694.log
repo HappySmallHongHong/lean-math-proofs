@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1651_1700.N1694.logmean_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1694.logmean_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1694.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1694.uniform_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1694.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

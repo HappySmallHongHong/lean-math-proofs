@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1651_1700.N1673.long_cycle_triangle_free' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1673.ridge_intersection_card' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1673.distinct_link_triangle_impossible' does not depend on any axioms

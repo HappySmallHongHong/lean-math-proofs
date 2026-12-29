@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1651_1700.N1668.consecutive_degrees_product_even' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1651_1700.N1668.zagreb_index_even' depends on axioms: [propext, Classical.choice, Quot.sound]

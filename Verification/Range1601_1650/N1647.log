@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1601_1650.N1647.source_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1647.coeffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1601_1650.N1647.closed' depends on axioms: [propext]
+'LeanMathProofs.Range1601_1650.N1647.first' depends on axioms: [propext, Classical.choice, Quot.sound]

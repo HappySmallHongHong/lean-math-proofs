@@ -1,26 +1,32 @@
 {
-  "passed": 1705,
+  "passed": 1766,
   "failed": 0,
   "blocked": [],
   "failures": {},
-  "reports": 4420,
-  "standard": 3987,
-  "axiom_free": 433,
-  "lean_version": "Lean 4.19.0 (new direct logs x86_64 Linux; inherited exact old receipts as recorded; full aggregate arm64 macOS)",
+  "reports": 4594,
+  "standard": 4156,
+  "axiom_free": 438,
+  "lean_version": "Lean 4.19.0 (new direct logs x86_64 Linux; inherited exact earlier source/log receipts; full aggregate arm64 macOS)",
   "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
   "aggregate": {
     "exit": 0,
-    "source_sha": "f917ca8d66348c8e3c41f7a5d61e3be754f0243d26766c164b12e1605c7a1f44",
+    "source_sha": "4dca12e4c705708feacbdfbfab4ec5aadd49d3a8e4ff43360ed4eac86ea3df82",
     "log_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "olean_sha": "66bb63a0f84751239fd5c170076ab384b2d0e3f2cfa0b92d23bb452596307cd5"
+    "olean_sha": "459bf6b3c3691186e03d91b73c1fef381816c2206e68082ed0ce77f850abc44e"
   },
   "all_pass": true,
-  "new_fresh_files": 60,
-  "inherited_previously_verified_files_exact_source_log_olean_hashes": 1645,
+  "new_fresh_files": 61,
+  "new_main": 60,
+  "new_correction": 1,
+  "inherited_exact_source_log_rows": 1705,
+  "inherited_historical_object_hash_matches": 1645,
+  "inherited_prior_mac_status_and_named_log_matches_new_object_hash": 60,
   "new_linux_stack_kib": 1024,
-  "new_mac_strict_exit0": 60,
-  "inherited_old_hosted_main": "fbec0bbb761c61e5e8dc59fdaa2f8b887bd4f349",
-  "inherited_old_hosted_run": 52492589255,
+  "new_mac_strict_exit0": 61,
+  "new_mac_stack_kib": 1024,
+  "new_mac_single_worker": true,
+  "inherited_old_hosted_main": "de24dd5c32589f4c9c4f30b6b1ff6a2d419afcf9",
+  "inherited_old_hosted_run": 52506021790,
   "portable_previous_fix": {
     "module": "N1526",
     "prior_failed_hosted_run": 52486093622,
@@ -34,5 +40,5 @@
     "hosted_rerun_status": "SUCCESS on prior accepted main fbec0bbb761c61e5e8dc59fdaa2f8b887bd4f349; run 52492589255 job 162394190367"
   },
   "hosted_ci_status": "separate gate for current candidate",
-  "actual_mac_receipt_archive_sha256": "c6fc88777f545da690219227d5c58d991b7f86722f20104d65f6ab8d11465c51"
+  "actual_mac_receipt_archive_sha256": "faef006b43262685e747b0abe4640c1b4398ec1ee3bdf82e04601650a86a8b26"
 }
