@@ -4,8 +4,8 @@
   "blocked": [],
   "failures": {},
   "reports": 4276,
-  "standard": 3847,
-  "axiom_free": 429,
+  "standard": 3849,
+  "axiom_free": 427,
   "lean_version": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)",
   "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
   "aggregate": {
@@ -16,5 +16,17 @@
   },
   "all_pass": true,
   "new_fresh_files": 60,
-  "inherited_previously_fresh_files_exact_source_log_olean_hashes": 1585
+  "inherited_previously_fresh_files_exact_source_log_olean_hashes": 1585,
+  "portability_fix": {
+    "module": "N1526",
+    "prior_failed_hosted_run": 52486093622,
+    "cause": "stack overflow, Lean exit 134",
+    "strict_direct_mac_exit": 0,
+    "strict_small_stack_c_output_mac_exit": 0,
+    "small_stack_kib": 1024,
+    "source_sha": "1563037d57838c6e640a8f0b6f6a725d2fc58954e8df19f438eea16f823a6ec3",
+    "log_sha": "9d42e191477836484422666f5ce00c91273f6548922b94273aa87b6d998d8456",
+    "olean_sha": "312443fe911379f883cc9df611fc6c034dfe5f18b24bfd801fa89a303d6a8c41",
+    "hosted_rerun_status": "separate gate"
+  }
 }
