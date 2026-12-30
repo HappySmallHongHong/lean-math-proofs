@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1851_1900.N1881.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1881.unique_match_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1881.half_implies_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1881.unique_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1881.half_is_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1881.factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1881.actual_unmatched' depends on axioms: [propext, Classical.choice, Quot.sound]

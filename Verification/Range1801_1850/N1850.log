@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1801_1850.N1850.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1850.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1850.explicit_support' depends on axioms: [propext, Classical.choice, Quot.sound]

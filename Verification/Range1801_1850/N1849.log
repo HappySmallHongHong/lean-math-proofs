@@ -1,0 +1,8 @@
+'LeanMathProofs.Range1801_1850.N1849.weight' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1849.inverse' depends on axioms: [propext]
+'LeanMathProofs.Range1801_1850.N1849.tail' depends on axioms: [propext]
+'LeanMathProofs.Range1801_1850.N1849.nonincreasing' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1849.count_minimum' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1849.unique_prefix' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1849.multiplicity_split' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1849.witness' does not depend on any axioms

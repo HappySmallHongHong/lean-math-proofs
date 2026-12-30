@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1851_1900.N1885.reflection_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1885.reflected_trigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1885.translation_dev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1885.actual_trigger' depends on axioms: [propext, Classical.choice, Quot.sound]

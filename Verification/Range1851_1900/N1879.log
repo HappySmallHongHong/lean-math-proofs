@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1851_1900.N1879.reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1879.actual_regions' depends on axioms: [propext, Classical.choice, Quot.sound]

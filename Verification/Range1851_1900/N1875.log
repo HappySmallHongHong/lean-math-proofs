@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1851_1900.N1875.concrete_nonroot_bookkeeping' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1851_1900.N1875.parent_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1875.leaves_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1875.children_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1875.concrete_tree' depends on axioms: [propext, Classical.choice, Quot.sound]

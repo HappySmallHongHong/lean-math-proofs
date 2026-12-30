@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1851_1900.N1853.constraints' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1853.recovery' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1853.lattice_span' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1853.zero_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1853.beta_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1853.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]

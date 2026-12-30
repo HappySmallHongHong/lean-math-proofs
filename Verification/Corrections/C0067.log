@@ -1,0 +1,5 @@
+'LeanMathProofs.Corrections.C0067.support13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0067.support35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0067.support15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0067.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0067.printed_false' depends on axioms: [propext, Classical.choice, Quot.sound]

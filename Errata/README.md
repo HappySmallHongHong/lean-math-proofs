@@ -1,6 +1,6 @@
 # Independently checked mathematical corrections / 独立数学勘误
 
-85 source-local claims; 66 standalone companions. These are separate from the 1,827 numbered main modules and do not increase the 1,820 qualifying total. No official endorsement or whole-paper invalidity is claimed.
+87 source-local claims; 68 standalone companions. These are separate from the 1,896 numbered main modules and do not increase the 1,880 qualifying total. No official endorsement or whole-paper invalidity is claimed.
 
 | claim ID | Paper / 文献 | Precise issue | Verified correction |
 |---|---|---|---|
@@ -89,6 +89,8 @@
 | E0083 | [HMMT February 2026 Guts Q26 solution](Notes/R0075.md) | Large preceding displacement wording 1/2 instead of exact 1/4 in fourth-step example | Correct local event and unchanged official answer, verified within N1722 |
 | E0084 | [Beasley (2026), §3](Notes/R0076.md) | Exact-distance-two coloring claims contradict K1,3 and K3 | Two precise finite chromatic counterexamples |
 | E0085 | [Antony–Sangeetha (2026), Theorem2.3](Notes/R0077.md) | P4 comb P4 printed equality12 contradicted by cost11 | Actual paired dominating set and residual-independent certificate |
+| E0086 | [Manna–Pandey (2026), Proposition3(a)](Notes/R0078.md) | Three printed cardinalities16 are 15 | Exact finite missing supports; no general inverse theorem claim |
+| E0087 | [Stanić (2026), Theorem2.1](Notes/R0079.md) | Four-cell ±2 cyclic positions coincide | Signed scalar C4 matrix squares to 2I despite nonzero neighboring products |
 
 ## Standalone numbered proofs and fresh logs
 
@@ -160,3 +162,5 @@
 | [C0064](C0064.lean) | OoTwoFactoredDominatingSetCount | [log](../Verification/Corrections/C0064.log) |
 | [C0065](C0065.lean) | BeasleyExactDistanceTwoColoring | [log](../Verification/Corrections/C0065.log) |
 | [C0066](C0066.lean) | AntonySangeethaCombPairedDomination | [log](../Verification/Corrections/C0066.log) |
+| [C0067](C0067.lean) | MannaPandeyDeletedSumsetCorrection | [log](../Verification/Corrections/C0067.log) |
+| [C0068](C0068.lean) | StanicFourCellSignedSquareCorrection | [log](../Verification/Corrections/C0068.log) |

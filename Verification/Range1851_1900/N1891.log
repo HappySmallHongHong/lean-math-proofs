@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1851_1900.N1891.radical_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1891.polynomial_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1891.series_residual' depends on axioms: [propext, Classical.choice, Quot.sound]

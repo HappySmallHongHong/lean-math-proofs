@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1851_1900.N1856.witness_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1856.blocked_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1856.no_third_partner' depends on axioms: [propext, Classical.choice, Quot.sound]

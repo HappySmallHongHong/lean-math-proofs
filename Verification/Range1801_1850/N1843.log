@@ -1,0 +1,10 @@
+'LeanMathProofs.Range1801_1850.N1843.group_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1843.count1' does not depend on any axioms
+'LeanMathProofs.Range1801_1850.N1843.count2' does not depend on any axioms
+'LeanMathProofs.Range1801_1850.N1843.count3' does not depend on any axioms
+'LeanMathProofs.Range1801_1850.N1843.count4' does not depend on any axioms
+'LeanMathProofs.Range1801_1850.N1843.count5' does not depend on any axioms
+'LeanMathProofs.Range1801_1850.N1843.count6' does not depend on any axioms
+'LeanMathProofs.Range1801_1850.N1843.lengths' does not depend on any axioms
+'LeanMathProofs.Range1801_1850.N1843.count' does not depend on any axioms
+'LeanMathProofs.Range1801_1850.N1843.probability' depends on axioms: [propext, Classical.choice, Quot.sound]

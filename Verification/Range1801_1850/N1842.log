@@ -1,0 +1,8 @@
+'LeanMathProofs.Range1801_1850.N1842.append_mod' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1842.concat' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1842.next_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1842.last_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1842.next_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1842.ways_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1842.first_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1842.answer' depends on axioms: [propext, Classical.choice, Quot.sound]

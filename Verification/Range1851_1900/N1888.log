@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1851_1900.N1888.induced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1888.injective_embed' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1888.source_relation' depends on axioms: [propext]

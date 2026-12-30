@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1851_1900.N1860.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1860.discriminant_pell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1860.witness1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1860.witness2' depends on axioms: [propext, Classical.choice, Quot.sound]

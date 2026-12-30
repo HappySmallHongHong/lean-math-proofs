@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1801_1850.N1830.legal_mono' does not depend on any axioms
+'LeanMathProofs.Range1801_1850.N1830.upper' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1830.max_sum' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1830.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
