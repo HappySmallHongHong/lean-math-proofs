@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1901_1950.N1950.weighted_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1950.actual_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1950.scale_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1950.unique_scale_min' depends on axioms: [propext, Classical.choice, Quot.sound]

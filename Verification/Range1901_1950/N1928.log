@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1901_1950.N1928.square_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1928.coloring' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1928.lower' depends on axioms: [propext, Classical.choice, Quot.sound]

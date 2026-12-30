@@ -1,25 +1,24 @@
 {
-  "passed": 1965,
+  "passed": 2026,
   "failed": 0,
   "blocked": [],
   "failures": {},
-  "reports": 5355,
-  "standard": 4830,
-  "axiom_free": 525,
-  "lean_version": "Lean4.19.0 (actual strict x86_64 Linux full aggregate; exact historical strict logs preserved, fresh direct replay and recorded exact Linux object reuse)",
+  "reports": 5662,
+  "standard": 5074,
+  "axiom_free": 588,
+  "lean_version": "Lean4.19.0 (actual strict x86_64 Linux aggregate; 1965 exact inherited actual Linux triples and 61 fresh standalone)",
   "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
   "aggregate": {
     "exit": 0,
-    "source_sha": "896c5085e192e77e44d2e93af8f34770113c9b2f00166ad23d4daf4ac1d704b0",
+    "source_sha": "4eb684768f4cc72c47bd323b5dfe42fe012bd066881c254f4ad280390f966379",
     "log_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "olean_sha": "38e35ba6aec9c835963c0ea033946e5c4cc2312a5faa690a4287d2ed32829082"
+    "olean_sha": "baebb4f48d899f41eaad1e4eac7795956ebcf8c18f701d88eb7f045ae197255a"
   },
   "all_pass": true,
-  "new_standalone_verified": 71,
-  "inherited_source_log_rows": 1894,
-  "full_cloud_actual_verified": 1965,
-  "fresh_cloud": 1934,
-  "exact_linux_cache_reused": 31,
-  "mac_partial_new_pass": 20,
-  "mac_full_replay": "not completed; safety stop on resource pressure; 1894 historical exact source/log/object hashes and 20 new local replay passes retained"
+  "new_standalone_verified": 61,
+  "inherited_source_log_rows": 1965,
+  "full_cloud_actual_verified": 2026,
+  "fresh_cloud": 61,
+  "exact_linux_cache_reused": 1965,
+  "mac_full_replay": "not performed; Mac unavailable, cloud actual aggregate and strict new standalone"
 }

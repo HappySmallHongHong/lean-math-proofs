@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1901_1950.N1945.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1945.opposing' depends on axioms: [propext, Classical.choice, Quot.sound]

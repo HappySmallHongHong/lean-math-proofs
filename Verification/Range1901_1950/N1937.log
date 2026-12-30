@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1901_1950.N1937.min_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1937.upper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1937.gapModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1937.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1937.zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1937.sharp_and_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]

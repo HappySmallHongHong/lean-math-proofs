@@ -183,7 +183,7 @@
 | 1649 | [CLMC2026C3EquilateralAreaRound](../LeanMathProofs/Range1601_1650/N1649.lean) | L10: theorem area (p q : ℝ) (hq : 0<q) (h1 : p^2+1=4+q^2) (h2 : p^2+1=(2-p)^2+(q-1)^2) : 29/2 < \|p*q-2\|/2 ∧ \|p*q-2\|/2 < 31/2 | [source](../Sources/Range1601_1650.md#n1649) | [log](../Verification/Range1601_1650/N1649.log) | ✓ |
 | 1652 | [CLMC2025B5CircleChord](../LeanMathProofs/Range1651_1700/N1652.lean) | L10: theorem chord (x y u v : ℝ) (h1 : x^2+y^2=100) (h2 : u^2+v^2=100) (h3 : y=(x+50)/7) (h4 : v=(u+50)/7) (h5 : x≠u) : (x-u)^2+(y-v)^2=(10*Real.sqrt 2)^2 | [source](../Sources/Range1651_1700.md#n1652) | [log](../Verification/Range1651_1700/N1652.log) | ✓ |
 
-## 期刊与论文命题 / Journal propositions (16)
+## 期刊与论文命题 / Journal propositions (17)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -203,8 +203,9 @@
 | 1201 | [JiangBenczeMedianBisectorBounds](../LeanMathProofs/Range1201_1250/N1201.lean) | Side-length parameters a,b,c positive satisfying all strict triangle inequalities; s=(a+b+c)/2, median sqrt((2b²+2c²−a²)/4), internal bisector sqrt(4bc s(s−a)/(b+c)²), Δ²=s(s−a)(s− | [source](../Sources/Range1201_1250.md#n1201) | [log](../Verification/Range1201_1250/N1201.log) | ✓ |
 | 1217 | [ShiWuOrderedMedianProduct](../LeanMathProofs/Range1201_1250/N1217.lean) | Full ordered triangle a≥b≥c>0 and a<b+c (remaining triangle inequalities automatic), s semiperimeter, median side formulas, m₂=√(2a²+(b+c)²/4)/2 from p183. Prove (m₂+m_b)(m₂+m_c)≥s | [source](../Sources/Range1201_1250.md#n1217) | [log](../Verification/Range1201_1250/N1217.log) | ✓ |
 | 1275 | [ThresholdImageChainBounds](../LeanMathProofs/Range1251_1300/N1275.lean) | Analysis: diameter and diagonal-aware variance bounds for finite components, using graph-diameter length witnesses in a pseudometric color space. Sharpness classification not claim | [source](../Sources/Range1251_1300.md#n1275) | [log](../Verification/Range1251_1300/N1275.log) | ✓ |
+| 1932 | [SlapalDigitalTetrahedronPaths](../LeanMathProofs/Range1901_1950/N1932.lean) | Actual origin-based integer tetrahedron x+y≤2n, z≤x with coordinates nonnegative. Explicit monotone unit-coordinate A6 paths from origin to every point using x then y then z steps, | [source](../Sources/Range1901_1950.md#n1932) | [log](../Verification/Range1901_1950/N1932.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (60)
+## 专门公理体系专题 / Axiomatic studies (62)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -268,3 +269,5 @@
 | 860 | [TwoPointGConvexSpace](../LeanMathProofs/Range0851_0900/N0860.lean) | `nonempty`, `intermediate`, `kkmTwo` proves actual two-label closed-cover common point using image preconnectedness, concrete interval model. Source general KKM theorem not claimed | [source](../Sources/Range0851_0900.md#n0860) | [log](../Verification/Range0851_0900/N0860.log) | ✓ |
 | 973 | [PrazmowskiSemiform](../LeanMathProofs/Range0951_1000/N0973.lean) | L37: theorem atlas_linear_rep (D : Atlas K W) (x y : W) : D.delta x y = atlasLinear D (x-y) ; L56: theorem line_collinear (S : Semiform (K ; L88: def ratSemiform : Semiform (K ; L9 | [source](../Sources/Range0951_1000.md#n0973) | [log](../Verification/Range0951_1000/N0973.log) | ✓ |
 | 1143 | [LevineGeneralizedClosed](../LeanMathProofs/Range1101_1150/N1143.lean) | Closed implies g-closed, binary unions g-closed, T1 equivalence; indiscrete two-point singleton g-closed but not closed. | [source](../Sources/Range1101_1150.md#n1143) | [log](../Verification/Range1101_1150/N1143.log) | ✓ |
+| 1944 | [CentroidLinkageInversion](../LeanMathProofs/Range1901_1950/N1944.lean) | strict_inversion (h : ℝ) (hl : 3 < h^2) (hu : h^2 < 4) : dist2 (-1,0) (1,0) < dist2 (-1,0) (0,h) ∧ dist2 (-1,0) (1,0) < dist2 (1,0) (0,h) ∧ dist2 (mid (-1,0) (1,0)) (0,h) < dist2 ( | [source](../Sources/Range1901_1950.md#n1944) | [log](../Verification/Range1901_1950/N1944.log) | ✓ |
+| 1950 | [SammonPairWeightReversal](../LeanMathProofs/Range1901_1950/N1950.lean) | actual_reversal : ordinary (dist (0,1,21/5))=72/25 ∧ ordinary (dist (0,2,3))=2 ∧ weighted (dist (0,1,21/5))=1/5 ∧ weighted (dist (0,2,3))=1/4; scale_gap (A B C t : ℝ) (ha : 0 < A)  | [source](../Sources/Range1901_1950.md#n1950) | [log](../Verification/Range1901_1950/N1950.log) | ✓ |

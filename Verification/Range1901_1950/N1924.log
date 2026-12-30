@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1901_1950.N1924.table8' does not depend on any axioms
+'LeanMathProofs.Range1901_1950.N1924.finite_counts' does not depend on any axioms
+'LeanMathProofs.Range1901_1950.N1924.source_pairs' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1924.complete_table' does not depend on any axioms

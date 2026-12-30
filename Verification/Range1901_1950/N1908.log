@@ -1,0 +1,9 @@
+'LeanMathProofs.Range1901_1950.N1908.local_diff' does not depend on any axioms
+'LeanMathProofs.Range1901_1950.N1908.telescope' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1908.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1908.nodup' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1908.cTT' does not depend on any axioms
+'LeanMathProofs.Range1901_1950.N1908.cTF' does not depend on any axioms
+'LeanMathProofs.Range1901_1950.N1908.cFT' does not depend on any axioms
+'LeanMathProofs.Range1901_1950.N1908.cFF' does not depend on any axioms
+'LeanMathProofs.Range1901_1950.N1908.answer' does not depend on any axioms

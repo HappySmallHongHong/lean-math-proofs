@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1901_1950.N1943.actual_assignments' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1943.objective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1943.first_messages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1943.unique_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1943.unique_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1943.tie' depends on axioms: [propext, Classical.choice, Quot.sound]

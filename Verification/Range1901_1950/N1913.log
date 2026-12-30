@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1901_1950.N1913.orbit_mod' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1913.exact_sum' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1913.period' does not depend on any axioms
+'LeanMathProofs.Range1901_1950.N1913.digits_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1913.distinct_remainders' does not depend on any axioms

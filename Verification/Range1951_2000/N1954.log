@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1951_2000.N1954.reversing' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1954.actual_patterns' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1954.monotone_invariance' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1954.positive_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1954.actual_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1901_1950.N1903.comp_ne' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1903.comp_involutive' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1903.allowed_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1903.subtotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1903.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1903.probability' depends on axioms: [propext, Classical.choice, Quot.sound]

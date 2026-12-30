@@ -1,0 +1,13 @@
+'LeanMathProofs.Range1901_1950.N1916.chunk0' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1916.chunk64' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1916.chunk128' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1916.chunk192' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1916.chunk256' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1916.chunk320' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1916.chunk384' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1916.chunk448' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1916.chunk512' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1916.chunk576' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1916.l_class' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1916.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1916.witness' does not depend on any axioms

@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1951_2000.N1955.positive_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1955.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1955.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1955.log_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1955.actual_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1901_1950.N1906.all_digits' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1906.divisible' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1906.nonempty' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1906.head4' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1906.four_spec' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1906.count_digits' does not depend on any axioms
+'LeanMathProofs.Range1901_1950.N1906.answer' does not depend on any axioms

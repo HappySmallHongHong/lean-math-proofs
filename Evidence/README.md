@@ -55,3 +55,11 @@ Third-party source documents remain private; indexed-only formula checks are exp
 - [Framework source review](Records/R0337.md)
 - [Bounded public and semantic core screen](Records/R0338.md)
 - [Nine Numina independent retrospective exclusions](Records/R0339.md)
+
+## Current N1897–N1956
+
+- [Contest source review](Records/R0340.md)
+- [Journal source review](Records/R0341.md)
+- [Framework source review](Records/R0342.md)
+- [Bounded public and semantic core screen](Records/R0343.md)
+- [Reported Magenta public prior caveat](Records/R0344.md)
