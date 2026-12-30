@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1851_1900.N1889.conjugate' does not depend on any axioms
+'LeanMathProofs.Range1851_1900.N1889.reverse_step' does not depend on any axioms
+'LeanMathProofs.Range1851_1900.N1889.reverse_cycle' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1889.involutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1889.paired' depends on axioms: [propext]

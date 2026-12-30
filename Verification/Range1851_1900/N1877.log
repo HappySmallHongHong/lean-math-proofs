@@ -1,0 +1,9 @@
+'LeanMathProofs.Range1851_1900.N1877.actual_basis_determinants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1851_1900.N1877.exp_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1877.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1877.symmetric_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1877.triangle_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1877.triangle_eigenvectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1877.path_eigenvectors' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1851_1900.N1851.reverse_step' depends on axioms: [propext]
+'LeanMathProofs.Range1851_1900.N1851.rev_involutive' does not depend on any axioms
+'LeanMathProofs.Range1851_1900.N1851.run_append' depends on axioms: [propext]
+'LeanMathProofs.Range1851_1900.N1851.reverse_word' depends on axioms: [propext]
+'LeanMathProofs.Range1851_1900.N1851.source_example' does not depend on any axioms

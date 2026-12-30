@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1851_1900.N1859.multiplicities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1859.degree_count' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1859.square_formula' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1859.deletion_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1859.source_degree_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1859.source_Q10_21' depends on axioms: [propext]

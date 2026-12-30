@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1801_1850.N1844.masks_exact' depends on axioms: [propext]
+'LeanMathProofs.Range1801_1850.N1844.answer' depends on axioms: [propext]
+'LeanMathProofs.Range1801_1850.N1844.crossing_cost' depends on axioms: [propext, Quot.sound]

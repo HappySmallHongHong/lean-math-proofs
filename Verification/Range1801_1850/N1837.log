@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1801_1850.N1837.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1837.nonoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1837.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1837.config_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1837.answer' depends on axioms: [propext, Classical.choice, Quot.sound]

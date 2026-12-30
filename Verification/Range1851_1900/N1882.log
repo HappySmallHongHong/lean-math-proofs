@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1851_1900.N1882.raw_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1882.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1882.effect_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1882.weight_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1882.actual_positive_raw' depends on axioms: [propext, Classical.choice, Quot.sound]

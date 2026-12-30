@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1851_1900.N1855.one_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1855.center_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1855.selected_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1855.cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1855.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1851_1900.N1873.near_values' depends on axioms: [propext]
+'LeanMathProofs.Range1851_1900.N1873.nearest_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1873.radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1873.actual_lof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1873.shift_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1873.scaling_dist' depends on axioms: [propext, Classical.choice, Quot.sound]

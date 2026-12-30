@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1851_1900.N1874.correction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1874.replication_increases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1874.original_and_replication' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1851_1900.N1874.actual_correction' depends on axioms: [propext, Classical.choice, Quot.sound]

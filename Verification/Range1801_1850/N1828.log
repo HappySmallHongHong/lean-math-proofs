@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1801_1850.N1828.two_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1828.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1828.lower' depends on axioms: [propext, Classical.choice, Quot.sound]

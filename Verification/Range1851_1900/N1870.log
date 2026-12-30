@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1851_1900.N1870.distal_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1870.actual_secants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1870.actual_distal' depends on axioms: [propext, Classical.choice, Quot.sound]

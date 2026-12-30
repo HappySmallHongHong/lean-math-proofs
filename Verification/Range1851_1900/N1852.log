@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1851_1900.N1852.inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1852.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1852.density_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1852.transform_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1852.statistical_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

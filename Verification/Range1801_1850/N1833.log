@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1801_1850.N1833.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1833.counts' does not depend on any axioms
+'LeanMathProofs.Range1801_1850.N1833.probability' depends on axioms: [propext, Classical.choice, Quot.sound]

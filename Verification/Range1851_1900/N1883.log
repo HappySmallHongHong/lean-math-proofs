@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1851_1900.N1883.paths_count' does not depend on any axioms
+'LeanMathProofs.Range1851_1900.N1883.exact_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1883.soft_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1883.strict_below_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1883.constant_self' depends on axioms: [propext, Classical.choice, Quot.sound]

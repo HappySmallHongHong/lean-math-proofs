@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1851_1900.N1876.actual_steps' does not depend on any axioms
+'LeanMathProofs.Range1851_1900.N1876.perfect_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1876.nonoptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1876.scaled_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

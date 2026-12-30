@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Numbered directory](../编号目录.md)
 
-## 竞赛与公开题单 / Competition problems (36)
+## 竞赛与公开题单 / Competition problems (41)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -42,6 +42,11 @@
 | 1767 | [HMMT2025FebConditionalDiceParity](../LeanMathProofs/Range1751_1800/N1767.lean) | L18: theorem count_good : good.length=90; L19: theorem probability : (good.length : ℚ)/216=5/12 | [source](../Sources/Range1751_1800.md#n1767) | [log](../Verification/Range1751_1800/N1767.log) | ✓ |
 | 1774 | [HMMT2025FebUrnBlueExpectation](../LeanMathProofs/Range1751_1800/N1774.lean) | L12: theorem step (x z : ℚ) (hz:z≠0) : (x/z)*x+((z-x)/z)*(x+1)=x+(z-x)/z; L14: theorem closed (n:ℕ) : expect n=(45+n-(220:ℚ)/(44+n))/2; L18: theorem answer : expect 44=173/4 | [source](../Sources/Range1751_1800.md#n1774) | [log](../Verification/Range1751_1800/N1774.log) | ✓ |
 | 1784 | [HMMT2024NovTransferVolumeExpectation](../LeanMathProofs/Range1751_1800/N1784.lean) | L18: theorem stage (a b c:ℚ) : ((a+1)*(b-1)*c+(a-1)*(b+1)*c+(a+1)*b*(c-1)+(a-1)*b*(c+1)+a*(b+1)*(c-1)+a*(b-1)*(c+1))/6=a*b*c-(a+b+c)/3; L19: theorem invariant (a b c:ℚ) : (a+1)+(b- | [source](../Sources/Range1751_1800.md#n1784) | [log](../Verification/Range1751_1800/N1784.log) | ✓ |
+| 1832 | [HMMT2024FebNoRepeatDiceCoupon](../LeanMathProofs/Range1801_1850/N1832.lean) | L18: theorem unseen (s:Finset (Fin 6)) (curr:Fin 6) (h:curr∈s) : ((Finset.univ.erase curr)\s).card=6-s.card; L21: theorem waiting (k:ℕ) (_hk:1≤k) (hK:k≤5) (E:ℚ) (h:E=1+(1-((6:ℚ)-k) | [source](../Sources/Range1801_1850.md#n1832) | [log](../Verification/Range1801_1850/N1832.log) | ✓ |
+| 1833 | [HMMT2024FebIntervalSymmetricDifferenceParity](../LeanMathProofs/Range1801_1850/N1833.lean) | L20: theorem parity (s t:Finset ℕ) : (((s\t)∪(t\s)).card)%2=(s.card+t.card)%2; L28: theorem counts : pairs.length=190 ∧ (pairs.filter evenLength).length=100 ∧ (pairs.filter fun p=> | [source](../Sources/Range1801_1850.md#n1833) | [log](../Verification/Range1801_1850/N1833.log) | ✓ |
+| 1835 | [HMMT2023NovMutualPointingTriple](../LeanMathProofs/Range1801_1850/N1835.lean) | L22: theorem conflict : ∀ t u:Fin 10,t≠u→∃ i:Fin 5,pattern t i<6∧pattern u i<6∧pattern t i≠pattern u i; L23: theorem disjoint (t u:Fin 10) (hne:t≠u) (v:Choices) : ¬(event t v ∧ eve | [source](../Sources/Range1801_1850.md#n1835) | [log](../Verification/Range1801_1850/N1835.log) | ✓ |
+| 1836 | [HMMT2023NovReplacementColorProbability](../LeanMathProofs/Range1801_1850/N1836.lean) | L18: theorem answer (a b c:ℚ) (h:a+b+c=97) (hwo:(a*(a-1)+b*(b-1)+c*(c-1))/(97*96)=5/12) : (a^2+b^2+c^2)/97^2=41/97 | [source](../Sources/Range1801_1850.md#n1836) | [log](../Verification/Range1801_1850/N1836.log) | ✓ |
+| 1843 | [HMMT2026FebOrderedCloneSwaps](../LeanMathProofs/Range1801_1850/N1843.lean) | L30: theorem group_spec (a:ℕ) (l:List ℕ) (ha:a∈(⟦1,2,3,4,5,6⟧:List ℕ)) : a::l∈group a ↔ (a::l).Perm ⟦1,2,3,4,5,6⟧; L38: theorem count1 : subtotal 1=0; L39: theorem count2 : subtota | [source](../Sources/Range1801_1850.md#n1843) | [log](../Verification/Range1801_1850/N1843.log) | ✓ |
 
 ## 期刊与论文命题 / Journal propositions (16)
 
@@ -64,7 +69,7 @@
 | 1216 | [SharmaSubsetVarianceBound](../LeanMathProofs/Range1201_1250/N1216.lean) | For any nonempty finite subset S of n indexed observations with r=card S, norm squared of difference of its mean and overall mean ≤ (n−r)/r times overall mean squared deviation. In | [source](../Sources/Range1201_1250.md#n1216) | [log](../Verification/Range1201_1250/N1216.log) | ✓ |
 | 1799 | [BickleSmallestLastPrismProbability](../LeanMathProofs/Range1751_1800/N1799.lean) | Actual triangular prism C3□K2 minimum-current-degree deletion and reverse greedy coloring, each first vertex 28 valid orders (8 three-color,20 four-color). Locally uniform tie choi | [source](../Sources/Range1751_1800.md#n1799) | [log](../Verification/Range1751_1800/N1799.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (187)
+## 专门公理体系专题 / Axiomatic studies (193)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -255,3 +260,9 @@
 | 1822 | [RaoStirlingClone](../LeanMathProofs/Range1801_1850/N1822.lean) | split_invariant (x y q r a b c : ℝ) : cloned x y q r a b c=orig (x+y) q r a b c; dissimilarity_form (p q r a b c : ℝ) (h : p+q+r=1) : orig p q r a b c=2*((1-a)*p*q+(1-b)*p*r+(1-c)* | [source](../Sources/Range1801_1850.md#n1822) | [log](../Verification/Range1801_1850/N1822.log) | ✓ |
 | 1823 | [GMSDUniformMismatch](../LeanMathProofs/Range1801_1850/N1823.lean) | variance_exact (s t : ℝ) : variance s t=(s-t)^2/4; gms_gap (a b c : ℝ) (hc : 0<c) : 1-gms a b c=(a-b)^2/(a^2+b^2+c); zero_iff_same_local_score (a b d e c : ℝ) : gmsd2 a b d e c=0 ↔ | [source](../Sources/Range1801_1850.md#n1823) | [log](../Verification/Range1801_1850/N1823.log) | ✓ |
 | 1826 | [XieBeniMembership](../LeanMathProofs/Range1801_1850/N1826.lean) | gap (a b u : ℝ) (ha : 0<a) (hb : 0<b) : objective a b u-objective a b (opt a b)=(a+b)*(u-opt a b)^2; inside (a b : ℝ) (ha : 0<a) (hb : 0<b) : 0<opt a b ∧ opt a b<1; unique_pair (c  | [source](../Sources/Range1801_1850.md#n1826) | [log](../Verification/Range1801_1850/N1826.log) | ✓ |
+| 1868 | [BaselgaNestednessResidual](../LeanMathProofs/Range1851_1900/N1868.lean) | decomposition (a b c : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hc : 0 ≤ c) (hd : 0 < a+min b c) : sor a b c = sim a b c+sne a b c; strict_residual (a b c : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hc : | [source](../Sources/Range1851_1900.md#n1868) | [log](../Verification/Range1851_1900/N1868.log) | ✓ |
+| 1871 | [StuartMaxwellCycleMarginal](../LeanMathProofs/Range1851_1900/N1871.lean) | determinant (x y z : ℝ) : det x y z=x*y+x*z+y*z; quadratic_nonnegative (x y z u v : ℝ) (hx : 0 < x) (hy : 0 < y) (hz : 0 < z) : 0 ≤ score x y z u v ∧ (score x y z u v=0 ↔ u=0 ∧ v=0 | [source](../Sources/Range1851_1900.md#n1871) | [log](../Verification/Range1851_1900/N1871.log) | ✓ |
+| 1873 | [BreunigLocalOutlierLine](../LeanMathProofs/Range1851_1900/N1873.lean) | near_values : near 0=1 ∧ near 1=0 ∧ near 2=1 ∧ near 3=2; nearest_valid (a b c : ℝ) (ha : 0 < a) (hab : a < b) (hbc : b < c) : ∀ i j : Fin 4, j ≠ i → j ≠ near i → dist (point a b c) | [source](../Sources/Range1851_1900.md#n1873) | [log](../Verification/Range1851_1900/N1873.log) | ✓ |
+| 1874 | [BergsmaCramerBias](../LeanMathProofs/Range1851_1900/N1874.lean) | correction_bound (p q : ℝ) (hp : 0 ≤ p) (hp2 : p ≤ 2) (hq : 0 < q) (hq2 : q < 2) : 0 ≤ corrected p q ∧ corrected p q ≤ p/2; replication_increases (p q r : ℝ) (hp : p < 2) (hrq : r  | [source](../Sources/Range1851_1900.md#n1874) | [log](../Verification/Range1851_1900/N1874.log) | ✓ |
+| 1875 | [HDBSCANCondensedStability](../LeanMathProofs/Range1851_1900/N1875.lean) | parent_score (m n : ℕ) (b s : ℚ) : stability (parent m n b s)=(m+n:ℚ)*(s-b); leaves_score (m n : ℕ) (s u v : ℚ) : stability (leaves m n s u v)=(m:ℚ)*(u-s)+(n:ℚ)*(v-s); children_thr | [source](../Sources/Range1851_1900.md#n1875) | [log](../Verification/Range1851_1900/N1875.log) | ✓ |
+| 1885 | [PageHinkleyShiftReflection](../LeanMathProofs/Range1851_1900/N1885.lean) | reflection_update (s : State) (a d x : ℚ) : reflect (update s a d x)=update (reflect s) a d (-x); reflected_trigger (s : State) (t : ℚ) : test (reflect s) t ↔ test s t; translation | [source](../Sources/Range1851_1900.md#n1885) | [log](../Verification/Range1851_1900/N1885.log) | ✓ |

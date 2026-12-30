@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1801_1850.N1847.prime_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1847.exact_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1847.answer' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1801_1850.N1838.telescoping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1838.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1838.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

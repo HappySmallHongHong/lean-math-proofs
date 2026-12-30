@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1801_1850.N1848.transpose' depends on axioms: [propext]
+'LeanMathProofs.Range1801_1850.N1848.diagonal' depends on axioms: [propext]
+'LeanMathProofs.Range1801_1850.N1848.same_row' depends on axioms: [propext]
+'LeanMathProofs.Range1801_1850.N1848.no_inverse_pair' depends on axioms: [propext]
+'LeanMathProofs.Range1801_1850.N1848.clique_trans' depends on axioms: [propext]

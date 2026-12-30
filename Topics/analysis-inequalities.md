@@ -20,7 +20,7 @@
 | 1653 | [CLMC2025C1TrigRatio](../LeanMathProofs/Range1651_1700/N1653.lean) | L10: theorem ratio (x : ℝ) (hx : 0<x) (hx2 : x<Real.pi/2) (h : (Real.sin x+1)/Real.cos x=4/3) : (Real.cos x+1)/Real.sin x=7 | [source](../Sources/Range1651_1700.md#n1653) | [log](../Verification/Range1651_1700/N1653.log) | ✓ |
 | 1721 | [HMMT2026FebGuts26Q12LogCycle](../LeanMathProofs/Range1701_1750/N1721.lean) | L14: theorem constant_product (a b c d : ℝ) (ha:0<a) (hb:0<b) (hc:0<c) (hd:0<d) (hac:a*c=100) (hbd:b*d=101) : a ^ log10 b * b ^ log10 c * c ^ log10 d * d ^ log10 a = 10201; L33: th | [source](../Sources/Range1701_1750.md#n1721) | [log](../Verification/Range1701_1750/N1721.log) | ✓ |
 
-## 期刊与论文命题 / Journal propositions (199)
+## 期刊与论文命题 / Journal propositions (203)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -223,8 +223,12 @@
 | 1502 | [KowitzFibonacciLogBalanceCriterion](../LeanMathProofs/Range1501_1550/N1502.lean) | Exact local ratio-inequality criterion underlying log-balanced product, including signed Cassini factor modeled by eps∈⟦-1,1⟧ and its given ratio hypothesis; not a full Fibonacci s | [source](../Sources/Range1501_1550.md#n1502) | [log](../Verification/Range1501_1550/N1502.log) | ✓ |
 | 1522 | [XuWangChenPadeExponential](../LeanMathProofs/Range1501_1550/N1522.lean) | Exact rational Padé bounds on exp(y) for 0<y<1 with denominator positivity, derivatives and strict-log comparison. | [source](../Sources/Range1501_1550.md#n1522) | [log](../Verification/Range1501_1550/N1522.log) | ✓ |
 | 1558 | [OmarExplicit48thRootBound](../LeanMathProofs/Range1551_1600/N1558.lean) | Explicit c=17,t=48 candidate bound (48!)^(1/48)·15^(17/48)/17<72/25, not asymptotic infimum. | [source](../Sources/Range1551_1600.md#n1558) | [log](../Verification/Range1551_1600/N1558.log) | ✓ |
+| 1852 | [RayMeherPadovanStatisticalTransfer](../LeanMathProofs/Range1851_1900/N1852.lean) | Actual displayed Padovan transform formula, finite exceptional-index inclusion on 1..N, cardinality/density bounds, Tendsto transfer when exceptional ratio and transformed y bad-in | [source](../Sources/Range1851_1900.md#n1852) | [log](../Verification/Range1851_1900/N1852.log) | ✓ |
+| 1860 | [StevanovicOrderenergeticProduct](../LeanMathProofs/Range1851_1900/N1860.lean) | Conditional exact source normalized graph energy ratios, quadratic reduction for square ratio and Pell discriminant, both source infinite scale families (9s,s,6) and (121s,9s,66) s | [source](../Sources/Range1851_1900.md#n1860) | [log](../Verification/Range1851_1900/N1860.log) | ✓ |
+| 1863 | [ChenNguyenFourHarmonicExpansion](../LeanMathProofs/Range1851_1900/N1863.lean) | Exact source four-consecutive harmonic denominator partial fractions and complete first-term Hk expansion using increments 1/(k+j) for positive rational k. Not final full combined  | [source](../Sources/Range1851_1900.md#n1863) | [log](../Verification/Range1851_1900/N1863.log) | ✓ |
+| 1892 | [DoslicZagrebSpectralThreshold](../LeanMathProofs/Range1851_1900/N1892.lean) | Source normalized Zagreb-to-squared-spectral ratio D(3,3k), exact square reduction and positive polynomial shift for k≥50, k49 fails, parameter order604 and twice edges1212. Condit | [source](../Sources/Range1851_1900.md#n1892) | [log](../Verification/Range1851_1900/N1892.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (15)
+## 专门公理体系专题 / Axiomatic studies (17)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -243,3 +247,5 @@
 | 1511 | [PiyavskiiShubertInterval](../LeanMathProofs/Range1501_1550/N1511.lean) | Two-endpoint Lipschitz lower-bound candidate minimization and placement | [source](../Sources/Range1501_1550.md#n1511) | [log](../Verification/Range1501_1550/N1511.log) | ✓ |
 | 1515 | [SplineSpectralDF](../LeanMathProofs/Range1501_1550/N1515.lean) | Nonnegative smoothing spectrum: effective degrees of freedom monotonicity, strict if positive spectrum exists. | [source](../Sources/Range1501_1550.md#n1515) | [log](../Verification/Range1501_1550/N1515.log) | ✓ |
 | 1824 | [BrennerParityKernel](../LeanMathProofs/Range1801_1850/N1824.lean) | zero_iff_steps (n : ℕ) (x : ℕ → ℝ) : energy n x=0 ↔ ∀ i<n, x (i+2)=x i; parity_constant (n : ℕ) (x : ℕ → ℝ) (h : energy n x=0) (k r : ℕ) (hk : 2*k+r<n+2) : x (2*k+r)=x r; nonconsta | [source](../Sources/Range1801_1850.md#n1824) | [log](../Verification/Range1801_1850/N1824.log) | ✓ |
+| 1870 | [AkimaDistalSecantInfluence](../LeanMathProofs/Range1851_1900/N1870.lean) | distal_strict (a b c d e : ℝ) (hab : a < b) (hbc : b < c) (hcd : c ≤ d) (hde : d < e) : akima a b c e < akima a b c d; actual_secants (d : ℝ) : secant (sample d) 0=0 ∧ secant (samp | [source](../Sources/Range1851_1900.md#n1870) | [log](../Verification/Range1851_1900/N1870.log) | ✓ |
+| 1872 | [PCHIPHermiteInterior](../LeanMathProofs/Range1851_1900/N1872.lean) | positive_slopes (u v : ℝ) (hu : 0 < u) (hv : 0 < v) : slope u v=2*u*v/(u+v) ∧ 0 < slope u v; opposite_slopes (u v : ℝ) (h : u*v ≤ 0) : slope u v=0; deriv_identity (y v a b t : ℝ) : | [source](../Sources/Range1851_1900.md#n1872) | [log](../Verification/Range1851_1900/N1872.log) | ✓ |

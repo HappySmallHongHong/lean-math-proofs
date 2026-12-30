@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1851_1900.N1864.gap_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1864.binary_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1864.swapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1864.distinct_supports' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1801_1850.N1841.bit_value' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1841.binary' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1841.complement' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1841.count' depends on axioms: [propext]

@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1851_1900.N1872.positive_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1872.opposite_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1872.deriv_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1872.nonnegative_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1872.actual_middle' depends on axioms: [propext, Classical.choice, Quot.sound]

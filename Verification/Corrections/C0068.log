@@ -1,0 +1,3 @@
+'LeanMathProofs.Corrections.C0068.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0068.adjacent_nonzero' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Corrections.C0068.collision_cancellation' depends on axioms: [propext, Quot.sound]

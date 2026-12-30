@@ -11,7 +11,7 @@
 | 1490 | [DanaiVectorSubtractionPPositions](../LeanMathProofs/Range1451_1500/N1490.lean) | Exact residue-class P-position classification of the four permitted subtraction moves, with well-founded outcome uniqueness. | [source](../Sources/Range1451_1500.md#n1490) | [log](../Verification/Range1451_1500/N1490.log) | ✓ |
 | 1491 | [DanaiVersionBSmallPiles](../LeanMathProofs/Range1451_1500/N1491.lean) | Version B, at most three tokens per pile: count-vector classification including empty terminal, unioption and alloption transitions and unique outcome recurrence. Distinct game fro | [source](../Sources/Range1451_1500.md#n1491) | [log](../Verification/Range1451_1500/N1491.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (115)
+## 专门公理体系专题 / Axiomatic studies (118)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -130,3 +130,6 @@
 | 1818 | [JohnsonTwoJob](../LeanMathProofs/Range1801_1850/N1818.lean) | comparison (a b c d : ℝ) : ab a b c d≤ba a b c d ↔ min a d≤ min c b; exact_gap (a b c d : ℝ) : ab a b c d-ba a b c d=min a d-min c b; strict_witness : ab 1 4 3 2 = 7 ∧ ba 1 4 3 2=9 | [source](../Sources/Range1801_1850.md#n1818) | [log](../Verification/Range1801_1850/N1818.log) | ✓ |
 | 1819 | [SilverMealCounterexample](../LeanMathProofs/Range1801_1850/N1819.lean) | extension_criterion (cost marginal n : ℝ) (hn : 0<n) : (cost+marginal)/(n+1)≤cost/n ↔ marginal≤cost/n; actual_averages : avg 10 1 ⟦1⟧=10 ∧ avg 10 1 ⟦1,1⟧=11/2 ∧ avg 10 1 ⟦1,1,1⟧=13 | [source](../Sources/Range1801_1850.md#n1819) | [log](../Verification/Range1801_1850/N1819.log) | ✓ |
 | 1820 | [HurwiczCrossing](../LeanMathProofs/Range1801_1850/N1820.lean) | interior (a b c d : ℝ) (hac : a<c) (hdb : d<b) : 0<threshold a b c d ∧ threshold a b c d<1; gap (a b c d t : ℝ) (hac : a<c) (hdb : d<b) : score a b t-score c d t=(b-d+c-a)*(t-thres | [source](../Sources/Range1801_1850.md#n1820) | [log](../Verification/Range1801_1850/N1820.log) | ✓ |
+| 1876 | [KarmarkarKarpNonOptimal](../LeanMathProofs/Range1851_1900/N1876.lean) | actual_steps : step ⟦8,7,6,5,4⟧=⟦1,6,5,4⟧ ∧ step ⟦1,6,5,4⟧=⟦1,4,1⟧ ∧ step ⟦1,4,1⟧=⟦3,1⟧ ∧ step ⟦3,1⟧=⟦2⟧ ∧ run 4 ⟦8,7,6,5,4⟧=⟦2⟧; perfect_partition : (⟦8,7⟧++⟦6,5,4⟧).Perm ⟦8,7,6,5 | [source](../Sources/Range1851_1900.md#n1876) | [log](../Verification/Range1851_1900/N1876.log) | ✓ |
+| 1882 | [MERECRemovalWeights](../LeanMathProofs/Range1851_1900/N1882.lean) | comparison (a b : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) : e1 a b > e2 a b ↔ a > b; effect_pos_iff (a b : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) : 0 ≤ e1 a b ∧ (0 < e1 a b ↔ 0 < a); weight_order (a b  | [source](../Sources/Range1851_1900.md#n1882) | [log](../Verification/Range1851_1900/N1882.log) | ✓ |
+| 1887 | [CODASGatedRanking](../LeanMathProofs/Range1851_1900/N1887.lean) | rel_antisymm (e t f u : ℝ) : rel e t f u = -rel f u e t; actual_input : (∀ i j, 0 < raw i j ∧ raw i j ≤ 1) ∧ raw 3 0=1 ∧ raw 3 1=1; actual_distances : E 0=0 ∧ E 1=33/100 ∧ E 2=3/10 | [source](../Sources/Range1851_1900.md#n1887) | [log](../Verification/Range1851_1900/N1887.log) | ✓ |

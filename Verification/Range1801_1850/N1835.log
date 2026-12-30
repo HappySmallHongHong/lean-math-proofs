@@ -1,0 +1,8 @@
+'LeanMathProofs.Range1801_1850.N1835.conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1835.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1835.free_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1835.bounded' does not depend on any axioms
+'LeanMathProofs.Range1801_1850.N1835.fill_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1835.event_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1835.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1835.probability' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1851_1900.N1861.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1861.transfer' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1861.source_D18_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1851_1900.N1861.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
