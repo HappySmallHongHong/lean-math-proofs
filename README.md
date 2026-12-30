@@ -10,8 +10,8 @@ The public index uses one sequence: 1–50, 51–100, and so on. Source files, L
 
 ## Scope and counts
 
-- Numbered main sources: 1,956; 1,940 qualifying after bounded public and semantic core screening (current hosted verification is separate), with sixteen valid historical checked-but-excluded records. Renumbering creates no new discoveries or qualifying candidates.
-- Source categories: 660 competition/public-sheet problems, 650 journal propositions, 644 framework studies, two historical screening replacements (raw categories; sixteen total excluded from qualifying count).
+- Numbered main sources: 2,016; 2,000 qualifying after bounded public and semantic core screening (current hosted verification is separate), with sixteen valid historical checked-but-excluded records. Renumbering creates no new discoveries or qualifying candidates.
+- Source categories: 680 competition/public-sheet problems, 670 journal propositions, 664 framework studies, two historical screening replacements (raw categories; sixteen total excluded from qualifying count).
 - [Independent local corrections](Errata/README.md): 88 correction claims, 69 standalone companions; one [auxiliary semantic observation](QualityAudit/README.md) is separate from both counts.
 - [Retrospective direct-overlap audit](Evidence/Records/R0323.md): four earlier valid proofs excluded from repeat-free count; distinct replacements and earlier proof/log history preserved. The [N0061 retrospective public overlap and source retraction](Evidence/Records/R0334.md) adds one further historical nonqualifying entry, independently valid proof unchanged, with a distinct replacement N1827.
 - [Primary-source correspondence and prior-art provenance](Evidence/README.md) preserves prior and newly reviewed source labels, public URLs, source-specific mathematical targets, original document hashes and detailed historical and current bounded screening records.
@@ -31,3 +31,5 @@ Original project contributions, where contributors possess licensable rights, ar
 The [nine independent Numina retrospective public-core exclusions](Evidence/Records/R0339.md) preserve each old proof/log and original source hash; nine new distinct replacements N1888–N1896 restore eligibility count.
 
 See the [reported Magenta source-status caveat](Evidence/Records/R0344.md): possible prior public reported result, no individually inspectable exact equivalent located; retain status and no global-first claim.
+
+Target checkpoint: 2,000 qualifying proposals after bounded screening in the final numbered release; stop adding mathematical main modules upon actual hosted verification and final independent acceptance. A separate handover report records actual outcomes.

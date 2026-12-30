@@ -1,0 +1,8 @@
+'LeanMathProofs.Range1951_2000.N1965.sqrt_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1965.difference_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1965.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1965.witness' does not depend on any axioms
+'LeanMathProofs.Range1951_2000.N1965.full_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1965.expr_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1965.integer_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1965.actual_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

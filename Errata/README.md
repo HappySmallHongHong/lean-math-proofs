@@ -1,6 +1,6 @@
 # Independently checked mathematical corrections / 独立数学勘误
 
-88 source-local claims; 69 standalone companions. These are separate from the 1,956 numbered main modules and do not increase the 1,940 qualifying total. No official endorsement or whole-paper invalidity is claimed.
+88 source-local claims; 69 standalone companions. These are separate from the 2,016 numbered main modules and do not increase the 2,000 qualifying total. No official endorsement or whole-paper invalidity is claimed.
 
 | claim ID | Paper / 文献 | Precise issue | Verified correction |
 |---|---|---|---|

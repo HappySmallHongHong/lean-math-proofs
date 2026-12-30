@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1951_2000.N1972.two_spec' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1972.three_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1972.counts' does not depend on any axioms
+'LeanMathProofs.Range1951_2000.N1972.distinct' does not depend on any axioms

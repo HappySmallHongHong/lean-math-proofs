@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1951_2000.N1985.opposite_equal' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1985.folding_witness' does not depend on any axioms
+'LeanMathProofs.Range1951_2000.N1985.folded_small' does not depend on any axioms
+'LeanMathProofs.Range1951_2000.N1985.collision_deleted' does not depend on any axioms

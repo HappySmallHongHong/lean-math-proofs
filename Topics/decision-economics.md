@@ -11,7 +11,7 @@
 | 1490 | [DanaiVectorSubtractionPPositions](../LeanMathProofs/Range1451_1500/N1490.lean) | Exact residue-class P-position classification of the four permitted subtraction moves, with well-founded outcome uniqueness. | [source](../Sources/Range1451_1500.md#n1490) | [log](../Verification/Range1451_1500/N1490.log) | ✓ |
 | 1491 | [DanaiVersionBSmallPiles](../LeanMathProofs/Range1451_1500/N1491.lean) | Version B, at most three tokens per pile: count-vector classification including empty terminal, unioption and alloption transitions and unique outcome recurrence. Distinct game fro | [source](../Sources/Range1451_1500.md#n1491) | [log](../Verification/Range1451_1500/N1491.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (119)
+## 专门公理体系专题 / Axiomatic studies (120)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -134,3 +134,4 @@
 | 1882 | [MERECRemovalWeights](../LeanMathProofs/Range1851_1900/N1882.lean) | comparison (a b : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) : e1 a b > e2 a b ↔ a > b; effect_pos_iff (a b : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) : 0 ≤ e1 a b ∧ (0 < e1 a b ↔ 0 < a); weight_order (a b  | [source](../Sources/Range1851_1900.md#n1882) | [log](../Verification/Range1851_1900/N1882.log) | ✓ |
 | 1887 | [CODASGatedRanking](../LeanMathProofs/Range1851_1900/N1887.lean) | rel_antisymm (e t f u : ℝ) : rel e t f u = -rel f u e t; actual_input : (∀ i j, 0 < raw i j ∧ raw i j ≤ 1) ∧ raw 3 0=1 ∧ raw 3 1=1; actual_distances : E 0=0 ∧ E 1=33/100 ∧ E 2=3/10 | [source](../Sources/Range1851_1900.md#n1887) | [log](../Verification/Range1851_1900/N1887.log) | ✓ |
 | 1943 | [FreyDueckTwoExemplars](../LeanMathProofs/Range1901_1950/N1943.lean) | first_messages (p q s : ℝ) : r p q s=(p-s,s-p,s-q,q-s) ∧ a p q s=(max 0 (r p q s).2.2.1,min 0 (r p q s).2.2.2, min 0 (r p q s).1,max 0 (r p q s).2.1); unique_both (p q s : ℝ) (hp : | [source](../Sources/Range1901_1950.md#n1943) | [log](../Verification/Range1901_1950/N1943.log) | ✓ |
+| 2013 | [StrictNansonBordaSwitch](../LeanMathProofs/Range2001_2050/N2013.lean) | all_ballots_strict : ∀ i:Fin 5, Function.Injective (ranks i); initial_scores : borda 0=7 ∧ borda 1=6 ∧ borda 2=2; first_elimination : borda 2<5 ∧ 5≤borda 0 ∧ 5≤borda 1 ∧ borda 1<bo | [source](../Sources/Range2001_2050.md#n2013) | [log](../Verification/Range2001_2050/N2013.log) | ✓ |

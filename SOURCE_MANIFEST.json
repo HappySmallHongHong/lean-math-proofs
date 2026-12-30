@@ -19568,6 +19568,606 @@
     "dependencies": []
   },
   {
+    "kind": "main",
+    "number": 1957,
+    "key": "N1957",
+    "display_name": "HMMT2025NovSelfPowerEnding123",
+    "new_path": "LeanMathProofs/Range1951_2000/N1957.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1957",
+    "new_sha": "3d27e86632a59336c991621872c76e729848efdb4d9d09df8f9f114540fa37c4",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1958,
+    "key": "N1958",
+    "display_name": "HMMT2026NovSixDigitMultipleFifteen",
+    "new_path": "LeanMathProofs/Range1951_2000/N1958.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1958",
+    "new_sha": "d4352f4b4faa36fba39a50e7292cfc73d06ac878be60511f02120a10a3c69fcb",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1959,
+    "key": "N1959",
+    "display_name": "HMMT2026NovCyclicHalfRedGreen",
+    "new_path": "LeanMathProofs/Range1951_2000/N1959.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1959",
+    "new_sha": "eef65c39fed84e153f3c43d36fbe5b22736490c885ac99368656ed493b242679",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1960,
+    "key": "N1960",
+    "display_name": "HMMT2026NovDivisorCountClosure",
+    "new_path": "LeanMathProofs/Range1951_2000/N1960.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1960",
+    "new_sha": "ad3673f040c174db7769811775c87363534ae733c59611dade7f6ecae3d79416",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1961,
+    "key": "N1961",
+    "display_name": "HMMT2026NovDegreeTwoBinaryIncidence",
+    "new_path": "LeanMathProofs/Range1951_2000/N1961.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1961",
+    "new_sha": "6b33ad997f34a0ccab2090a5d4f174384a5552b1a25a4bf9c5bdf764a8c46bdd",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1962,
+    "key": "N1962",
+    "display_name": "HMMT2026NovBivariateDegreeFourInterpolation",
+    "new_path": "LeanMathProofs/Range1951_2000/N1962.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1962",
+    "new_sha": "25d88010d39acef73c6d0e6e1adaf82304e2b12879a04568dced4950f8c70c8c",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1963,
+    "key": "N1963",
+    "display_name": "HMMT2026NovWeightedBranchingExpectation",
+    "new_path": "LeanMathProofs/Range1951_2000/N1963.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1963",
+    "new_sha": "faa4ab99ccfd28f2aa23c779f1ff76c6173b199bb604bfb0533b3bee96be509e",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1964,
+    "key": "N1964",
+    "display_name": "HMMT2026NovPowerPairAmbiguity",
+    "new_path": "LeanMathProofs/Range1951_2000/N1964.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1964",
+    "new_sha": "161e3fbcf93e19206afdc36591e566be7f08a6f3207acae943a4cc338bb8bf39",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1965,
+    "key": "N1965",
+    "display_name": "HMMT2026NovIntegerRadicalMinimum",
+    "new_path": "LeanMathProofs/Range1951_2000/N1965.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1965",
+    "new_sha": "167e7fab4ec5fabe640a9fe663c9b5f55df349789df0b3eb6ccb305b5d3a279f",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1966,
+    "key": "N1966",
+    "display_name": "HMMT2026NovSquareDivisibilityMin",
+    "new_path": "LeanMathProofs/Range1951_2000/N1966.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1966",
+    "new_sha": "214a6db8b3929b64ca7a638331ee9b3cc4a3311a8e34fb85f9385aa7b0ec9155",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1967,
+    "key": "N1967",
+    "display_name": "HMMT2026NovOneExceedancePermutation",
+    "new_path": "LeanMathProofs/Range1951_2000/N1967.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1967",
+    "new_sha": "20449a8573ab70652089708d9dea3c584cf7e2a4874fc03449f57d4b0256ead6",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1968,
+    "key": "N1968",
+    "display_name": "HMMT2026NovThreeRadicalSystem",
+    "new_path": "LeanMathProofs/Range1951_2000/N1968.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1968",
+    "new_sha": "19c8879f1ae2b68bcd4776f34ff3afb6ba1a837738edfd3715a7272ed66d8270",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1969,
+    "key": "N1969",
+    "display_name": "HMMT2026NovFourIntegralRectangles",
+    "new_path": "LeanMathProofs/Range1951_2000/N1969.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1969",
+    "new_sha": "08726cf877f4602e27081dac94ec34bec2fe55ff8ebc9f4d654c637c52ea3a4d",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1970,
+    "key": "N1970",
+    "display_name": "HMMT2026NovPathMutualPairs",
+    "new_path": "LeanMathProofs/Range1951_2000/N1970.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1970",
+    "new_sha": "3406ec437445e153f3fe6b2b6e5731b4e24749656b97d946a90e9f3331fa5859",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1971,
+    "key": "N1971",
+    "display_name": "UKMTMOG2026RoomGridPerimeters",
+    "new_path": "LeanMathProofs/Range1951_2000/N1971.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1971",
+    "new_sha": "ca81a24e1d9e9ca340ae0ab5e4adb5277c26ac3344a5652660ebc63ce5ac2302",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1972,
+    "key": "N1972",
+    "display_name": "UKMTMOG2026TwoColorBoxDistributions",
+    "new_path": "LeanMathProofs/Range1951_2000/N1972.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1972",
+    "new_sha": "8e5dcb1228695e3f0672130f05cb505e6fcd1174926254bc4f1bb6e9535378f1",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1973,
+    "key": "N1973",
+    "display_name": "UKMTMOG2026SubtractionGameStrategies",
+    "new_path": "LeanMathProofs/Range1951_2000/N1973.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1973",
+    "new_sha": "29ae73077303fabd00789605687f7ef55937925cb9ce48167bef87700a8d088d",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1974,
+    "key": "N1974",
+    "display_name": "UKMTMOG2026ArithmeticProgressionCuboid",
+    "new_path": "LeanMathProofs/Range1951_2000/N1974.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1974",
+    "new_sha": "0b3b2cc0ce4d4e807d603b4a162d3517105f8adb1f9a09bab5a48c4e8862e397",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1975,
+    "key": "N1975",
+    "display_name": "BMO2026NovSnugColouringTriples",
+    "new_path": "LeanMathProofs/Range1951_2000/N1975.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1975",
+    "new_sha": "962aaaf960fca8542b04762ef7d5a7a78c2b47c391fc42ecc143591093b6a02f",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1976,
+    "key": "N1976",
+    "display_name": "BMO2026NovOddSubsetProductIdentification",
+    "new_path": "LeanMathProofs/Range1951_2000/N1976.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1976",
+    "new_sha": "3905ba3e2150e8d0df2ad2baae61cd9dacae6d8105a68fd21f912a370c60973f",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1977,
+    "key": "N1977",
+    "display_name": "ShattuckCatalanDescentRuns",
+    "new_path": "LeanMathProofs/Range1951_2000/N1977.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1977",
+    "new_sha": "6f3478ee820dbf209c4f87fde84556721e6e5808af9b386c32907c584eb45b89",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1978,
+    "key": "N1978",
+    "display_name": "AdakOffDiagonalRadoParity",
+    "new_path": "LeanMathProofs/Range1951_2000/N1978.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1978",
+    "new_sha": "244cc1b2b230bb63a53486720706545a65e5f0b0dcfa1874358fd99e925df7a9",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1979,
+    "key": "N1979",
+    "display_name": "ProdingerOddLevelMotzkin",
+    "new_path": "LeanMathProofs/Range1951_2000/N1979.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1979",
+    "new_sha": "1bb0a2ba9b0e503541051b3aa3a5ee8f8ca16fc454edb0c71cf83a2b1cde3e8c",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1980,
+    "key": "N1980",
+    "display_name": "DaoIntegerMosaicPrimeLevels",
+    "new_path": "LeanMathProofs/Range1951_2000/N1980.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1980",
+    "new_sha": "95efeb59418912d295e94bcadf49cfc59a2de9cc601d4507b93353a85a8b2d16",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1981,
+    "key": "N1981",
+    "display_name": "PrithivPrimeRecursiveDivisors",
+    "new_path": "LeanMathProofs/Range1951_2000/N1981.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1981",
+    "new_sha": "be13a62cc7773dae740fd58b79d7817ce6d303f47633234318ed5afc6220e7a3",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1982,
+    "key": "N1982",
+    "display_name": "OtmaniBelbachirFranelFourthOrder",
+    "new_path": "LeanMathProofs/Range1951_2000/N1982.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1982",
+    "new_sha": "0e805fe749827302281ab22deb0df47a66555edb98d622c420bc06a57b859adc",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1983,
+    "key": "N1983",
+    "display_name": "SchweigerFlippedMapElimination",
+    "new_path": "LeanMathProofs/Range1951_2000/N1983.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1983",
+    "new_sha": "b4cf7044832ad2d965c46824760f2d9f07ad8f2be31e482003712a6a26f9179e",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1984,
+    "key": "N1984",
+    "display_name": "SetthakaPentagonalThreeAdditivity",
+    "new_path": "LeanMathProofs/Range1951_2000/N1984.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1984",
+    "new_sha": "ce9049ea465a4039416faaa7d7b39ef3df20c44d3ca5335d6da0f4d0d4ec3277",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1985,
+    "key": "N1985",
+    "display_name": "GuptaModularGolombFolding",
+    "new_path": "LeanMathProofs/Range1951_2000/N1985.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1985",
+    "new_sha": "819c500264e89f0dfa8dc27cc44b06c06c05d2bf71f9d18d4b118b33905e833a",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1986,
+    "key": "N1986",
+    "display_name": "MatsudaEtaMultiplierResidueKosets",
+    "new_path": "LeanMathProofs/Range1951_2000/N1986.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1986",
+    "new_sha": "50d575169a70ed9be093a1d7215962e49b8e30bf188a86d5f588c90956236234",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1987,
+    "key": "N1987",
+    "display_name": "MatsunoKellnerPolynomialCoefficients",
+    "new_path": "LeanMathProofs/Range1951_2000/N1987.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1987",
+    "new_sha": "d0642e8cc64ed3fc13af59150f2fa3bed23d68169bbc3c554521ea03e8405ebf",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1988,
+    "key": "N1988",
+    "display_name": "AdinCyclicWeightedInversion",
+    "new_path": "LeanMathProofs/Range1951_2000/N1988.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1988",
+    "new_sha": "5bb35d922b01c61f30c07b6f245b536a57acba02683af1c00ccf101f6f3683d5",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1989,
+    "key": "N1989",
+    "display_name": "NadeauBilateralClosestParking",
+    "new_path": "LeanMathProofs/Range1951_2000/N1989.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1989",
+    "new_sha": "189959846819cf5f4f9629b9c21abe2224f6ced9cdf98f09b939b23b16e5979d",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1990,
+    "key": "N1990",
+    "display_name": "ChapotonQZetaThreeChain",
+    "new_path": "LeanMathProofs/Range1951_2000/N1990.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1990",
+    "new_sha": "dead8e4fee451020d46c966d31fae4e17f0e9bd43426319efd8f110e528d06c6",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1991,
+    "key": "N1991",
+    "display_name": "BarrySprugnoliArrayCoefficients",
+    "new_path": "LeanMathProofs/Range1951_2000/N1991.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1991",
+    "new_sha": "664122e02a30df53c63ffa601a8ca07c34cf6aacbd34094301bade948668b315",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1992,
+    "key": "N1992",
+    "display_name": "JaconAbacusLevelRankRotation",
+    "new_path": "LeanMathProofs/Range1951_2000/N1992.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1992",
+    "new_sha": "80970cb5314c854c18ec2f2d239f790b56fbd04c2710481e1a8268e177013673",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1993,
+    "key": "N1993",
+    "display_name": "DasHyperplaneStabilityWeights",
+    "new_path": "LeanMathProofs/Range1951_2000/N1993.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1993",
+    "new_sha": "f533102aed3f08be57ec55b241400e826b1fa34c2c2a3e26dc25159415d5ede6",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1994,
+    "key": "N1994",
+    "display_name": "LeeRestrictedInversionExamples",
+    "new_path": "LeanMathProofs/Range1951_2000/N1994.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1994",
+    "new_sha": "bc764c78efcb5d62dcbdf31d20697d95f63ba7e819f34598607b4e05e2d90441",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1995,
+    "key": "N1995",
+    "display_name": "ShapiroZeroDegreeEdgeSpace",
+    "new_path": "LeanMathProofs/Range1951_2000/N1995.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1995",
+    "new_sha": "9d472f8e3acf2e6a9513e50e59e16e1e11b849364a2ece24eb568293b064fa5b",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1996,
+    "key": "N1996",
+    "display_name": "CotardoFerrersRookDiagonals",
+    "new_path": "LeanMathProofs/Range1951_2000/N1996.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1996",
+    "new_sha": "12fbc50c60dc56b9d8a158cc4c5ceff7d5daa42c0fe3bf1a66f11bf4fb3c9ad7",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1997,
+    "key": "N1997",
+    "display_name": "HjorthVarianceDynamics",
+    "new_path": "LeanMathProofs/Range1951_2000/N1997.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1997",
+    "new_sha": "ab20f789c48e7ef636614c3ce09871b6cc0b227e0653de7993c7aef3d53daf4e",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1998,
+    "key": "N1998",
+    "display_name": "MarteauTWEDStiffness",
+    "new_path": "LeanMathProofs/Range1951_2000/N1998.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1998",
+    "new_sha": "5b1bb09f84084d231ea306f592a647282927ffc7090d6e3bdb9592e571b7802d",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1999,
+    "key": "N1999",
+    "display_name": "PageOrderedRankSums",
+    "new_path": "LeanMathProofs/Range1951_2000/N1999.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N1999",
+    "new_sha": "5c19736f85343073435925c6e54f35020e02b496375c4d3eaaab8082cf5dedb4",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 2000,
+    "key": "N2000",
+    "display_name": "BartelsRankSuccessiveRatio",
+    "new_path": "LeanMathProofs/Range1951_2000/N2000.lean",
+    "new_ns": "LeanMathProofs.Range1951_2000.N2000",
+    "new_sha": "cc6f75d0fd41e39fc72714ff64db8423f8884ddf44537840ce49e7c775b0fd07",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 2001,
+    "key": "N2001",
+    "display_name": "BuishandRangeOrder",
+    "new_path": "LeanMathProofs/Range2001_2050/N2001.lean",
+    "new_ns": "LeanMathProofs.Range2001_2050.N2001",
+    "new_sha": "759f5d79852ef4d3c96fda4a75613149962427d385fcd226e0f941c9f56d304a",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 2002,
+    "key": "N2002",
+    "display_name": "SiegelRepeatedMedianOutlier",
+    "new_path": "LeanMathProofs/Range2001_2050/N2002.lean",
+    "new_ns": "LeanMathProofs.Range2001_2050.N2002",
+    "new_sha": "d89e3e3a1c02e7fca269aeb87552274ff2eaab2b4963069b4bbf5d0a95630885",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 2003,
+    "key": "N2003",
+    "display_name": "OjaTriangleOutlyingness",
+    "new_path": "LeanMathProofs/Range2001_2050/N2003.lean",
+    "new_ns": "LeanMathProofs.Range2001_2050.N2003",
+    "new_sha": "bc8a0b15824f822c69917b517aa35278ccc0fa7e925a01c2321648e49b98e91f",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 2004,
+    "key": "N2004",
+    "display_name": "MorrisElementaryEffects",
+    "new_path": "LeanMathProofs/Range2001_2050/N2004.lean",
+    "new_ns": "LeanMathProofs.Range2001_2050.N2004",
+    "new_sha": "5b34b16e2048cc25912b050f2988793d068a8b41e0e59d00ee67791c04a6e6bb",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 2005,
+    "key": "N2005",
+    "display_name": "BakerHubertGammaPairs",
+    "new_path": "LeanMathProofs/Range2001_2050/N2005.lean",
+    "new_ns": "LeanMathProofs.Range2001_2050.N2005",
+    "new_sha": "430f2ed5f53fb7b2806ce03bcd8a73627df0f674d98862a9ac8dab7276088e9f",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 2006,
+    "key": "N2006",
+    "display_name": "LindSquareClusteringPendant",
+    "new_path": "LeanMathProofs/Range2001_2050/N2006.lean",
+    "new_ns": "LeanMathProofs.Range2001_2050.N2006",
+    "new_sha": "62f5e40a36ba423622d7a50cb1a289e9af717ec0db0006e52503cfbe04bf684f",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 2007,
+    "key": "N2007",
+    "display_name": "MonesReachingHierarchy",
+    "new_path": "LeanMathProofs/Range2001_2050/N2007.lean",
+    "new_ns": "LeanMathProofs.Range2001_2050.N2007",
+    "new_sha": "67976813764119d970ad01c5d59a68b7b77fac2e6750c3b959d28f3ddd431a80",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 2008,
+    "key": "N2008",
+    "display_name": "FlowHierarchyCycleClosure",
+    "new_path": "LeanMathProofs/Range2001_2050/N2008.lean",
+    "new_ns": "LeanMathProofs.Range2001_2050.N2008",
+    "new_sha": "636ae5aa549af2e418a30059c30719d241bc3f768bea2da52c842daa01caf3ad",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 2009,
+    "key": "N2009",
+    "display_name": "SofferVazquezCapacityTriangle",
+    "new_path": "LeanMathProofs/Range2001_2050/N2009.lean",
+    "new_ns": "LeanMathProofs.Range2001_2050.N2009",
+    "new_sha": "5728ae39ba666a289fc808410394109b64fa4bfa0fb45a2dc21feb1e48b788ff",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 2010,
+    "key": "N2010",
+    "display_name": "CrostonIntermittentRatio",
+    "new_path": "LeanMathProofs/Range2001_2050/N2010.lean",
+    "new_ns": "LeanMathProofs.Range2001_2050.N2010",
+    "new_sha": "3a0c54a6906d1d5d543a3a24d971a322c914efeb138b89cca4e521521c960a2c",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 2011,
+    "key": "N2011",
+    "display_name": "AllanOverlapQuadraticPhase",
+    "new_path": "LeanMathProofs/Range2001_2050/N2011.lean",
+    "new_ns": "LeanMathProofs.Range2001_2050.N2011",
+    "new_sha": "468e6c837ad930c7f5df73ab3c398f9941eb99e2011fd18e13fc431000721553",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 2012,
+    "key": "N2012",
+    "display_name": "PetrosianSignChangeDimension",
+    "new_path": "LeanMathProofs/Range2001_2050/N2012.lean",
+    "new_ns": "LeanMathProofs.Range2001_2050.N2012",
+    "new_sha": "1c1cdb9952ce6ad456602f5e9e3dada9748cc407391ac01f51bc7f7638e74604",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 2013,
+    "key": "N2013",
+    "display_name": "StrictNansonBordaSwitch",
+    "new_path": "LeanMathProofs/Range2001_2050/N2013.lean",
+    "new_ns": "LeanMathProofs.Range2001_2050.N2013",
+    "new_sha": "ecd0254beade42a77899b52a91ed8baaaed93bfd59f3616939ccce96e7b8135d",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 2014,
+    "key": "N2014",
+    "display_name": "HodgesAjneHalfCircleGrid",
+    "new_path": "LeanMathProofs/Range2001_2050/N2014.lean",
+    "new_ns": "LeanMathProofs.Range2001_2050.N2014",
+    "new_sha": "5d6cd76b4e3afcbfd62d97c0ab02cdf7f2dddf35b354385e173116a8af5dbced",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 2015,
+    "key": "N2015",
+    "display_name": "StuartKendallTauCNormalization",
+    "new_path": "LeanMathProofs/Range2001_2050/N2015.lean",
+    "new_ns": "LeanMathProofs.Range2001_2050.N2015",
+    "new_sha": "6e1590f07cb666727e521a0e8a34d0b479b9a93fa8f1a4b46ed857f0a2c89a60",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 2016,
+    "key": "N2016",
+    "display_name": "TukeyMedianPolishSingleCell",
+    "new_path": "LeanMathProofs/Range2001_2050/N2016.lean",
+    "new_ns": "LeanMathProofs.Range2001_2050.N2016",
+    "new_sha": "e33dc5d60166c0c03eb589225128c00dd339334b44288d85df5fbc35a7cd08a1",
+    "dependencies": []
+  },
+  {
     "kind": "correction",
     "number": 1,
     "key": "C0001",

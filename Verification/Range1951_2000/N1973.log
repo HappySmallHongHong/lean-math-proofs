@@ -1,0 +1,9 @@
+'LeanMathProofs.Range1951_2000.N1973.gameA_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1973.first_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1973.move_from_loss' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1973.move_to_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1973.first_B' does not depend on any axioms
+'LeanMathProofs.Range1951_2000.N1973.starting_loss' does not depend on any axioms
+'LeanMathProofs.Range1951_2000.N1973.gameA_winning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1973.gameB_winning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1973.principal' depends on axioms: [propext, Classical.choice, Quot.sound]

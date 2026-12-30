@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1951_2000.N1961.pairs_exact' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1961.pairs_nodup' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1961.no_prune_loss' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1961.update_exact' does not depend on any axioms
+'LeanMathProofs.Range1951_2000.N1961.counts' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1961.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1951_2000.N1986.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1986.kernel_residue_subgroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1986.two_cosets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1986.cyclic_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]

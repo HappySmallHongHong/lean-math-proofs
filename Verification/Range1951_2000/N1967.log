@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1951_2000.N1967.enum_length' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1967.enum_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1967.enum_nodup' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1967.enum_perm_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1967.count_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1967.answer' does not depend on any axioms
+'LeanMathProofs.Range1951_2000.N1967.principal' depends on axioms: [propext, Classical.choice, Quot.sound]

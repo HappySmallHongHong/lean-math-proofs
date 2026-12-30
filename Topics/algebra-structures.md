@@ -8,7 +8,7 @@
 |---:|---|---|---|---|---|
 | 1239 | [COMC1999B2](../LeanMathProofs/Range1201_1250/N1239.lean) | Odd bd+cd excludes a factorization x³+bx²+cx+d=(x+r)(x²+px+q) with integer coefficients. Coefficient identities reduce in ZMod 2; also direct functional-factorization theorem. | [source](../Sources/Range1201_1250.md#n1239) | [log](../Verification/Range1201_1250/N1239.log) | ✓ |
 
-## 期刊与论文命题 / Journal propositions (45)
+## 期刊与论文命题 / Journal propositions (47)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -57,6 +57,8 @@
 | 1737 | [BaginskiDoubleCompleteMapping243](../LeanMathProofs/Range1701_1750/N1737.lean) | Exact printed explicit n=4,m=27 mapping on Z3×Z81, 243 elements. Actual kernel-proved inverse table and bounds for all σ, σ+x, σ+2x; all three are bijections. Source exponent and p | [source](../Sources/Range1701_1750.md#n1737) | [log](../Verification/Range1701_1750/N1737.log) | ✓ |
 | 1805 | [SlilatyK4PreorientationSigns](../LeanMathProofs/Range1801_1850/N1805.lean) | Actual source six tribond constraints on K4, two balanced doubleton pairs and normalized ad=+1 gives unique scalar pattern (+,-,-,+); three balanced pairs gives no sign assignment. | [source](../Sources/Range1801_1850.md#n1805) | [log](../Verification/Range1801_1850/N1805.log) | ✓ |
 | 1933 | [AdenbaumCoxeterTypeC2Intervals](../LeanMathProofs/Range1901_1950/N1933.lean) | Actual finite rank-two dihedral weak order (type C2), eight elements with simple-reflection involutions and order-four composition, exact cover relation and rank interval cardinali | [source](../Sources/Range1901_1950.md#n1933) | [log](../Verification/Range1901_1950/N1933.log) | ✓ |
+| 1986 | [MatsudaEtaMultiplierResidueKosets](../LeanMathProofs/Range1951_2000/N1986.lean) | Actual finite 2×2 matrices over ZMod2 of determinant1; six residues and source three-element kernel-residue subgroup closure, two disjoint explicit cosets partition whole residue g | [source](../Sources/Range1951_2000.md#n1986) | [log](../Verification/Range1951_2000/N1986.log) | ✓ |
+| 1995 | [ShapiroZeroDegreeEdgeSpace](../LeanMathProofs/Range1951_2000/N1995.lean) | Exact characterization of all rational zero-degree 4-vertex edge weights, actual source basis transposition actions (12),(34),(23), summed path action and matrix square3I, first fo | [source](../Sources/Range1951_2000.md#n1995) | [log](../Verification/Range1951_2000/N1995.log) | ✓ |
 
 ## 专门公理体系专题 / Axiomatic studies (108)
 

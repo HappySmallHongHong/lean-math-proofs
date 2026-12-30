@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1951_2000.N1997.population_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1997.scaled_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1997.affine_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1997.actual_order_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]

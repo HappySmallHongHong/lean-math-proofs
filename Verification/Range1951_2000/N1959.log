@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1951_2000.N1959.complement_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1959.witness_total' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1959.witness_halves' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1959.witness_min' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1959.half_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1959.actual_result' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1951_2000.N1999.sharp_row' does not depend on any axioms
+'LeanMathProofs.Range1951_2000.N1999.two_block_bound' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1999.sharp_witness' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1999.reversal' does not depend on any axioms

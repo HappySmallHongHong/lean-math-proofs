@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1951_2000.N1978.red_obstruction' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1978.blue_obstruction' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1978.reversed_red' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1978.reversed_blue' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1978.no_coloring_solution' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+'LeanMathProofs.Range1951_2000.N1998.recurrence_with_infinite_boundaries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1951_2000.N1998.onlyFinitePath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1998.exact_time_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1998.stiffnessStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1998.actual_timestamp_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1951_2000.N1960.taus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1960.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1960.exponent_certificate' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1960.quotient' does not depend on any axioms
+'LeanMathProofs.Range1951_2000.N1960.prime_divisor_choices' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1960.closure_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1960.least' depends on axioms: [propext, Classical.choice, Quot.sound]

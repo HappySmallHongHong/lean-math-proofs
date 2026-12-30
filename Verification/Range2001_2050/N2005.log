@@ -1,0 +1,3 @@
+'LeanMathProofs.Range2001_2050.N2005.actual_pair_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2005.exact_partition_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2005.sharp_sign_range' depends on axioms: [propext, Classical.choice, Quot.sound]

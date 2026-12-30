@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1951_2000.N1988.finite_max' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1988.shift_invariant' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1988.reverse_achieves' depends on axioms: [propext]
