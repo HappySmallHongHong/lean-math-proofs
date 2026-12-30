@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1901_1950.N1930.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1930.forest_cover' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1930.arc_exact' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1930.closed' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1930.path_closed' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1930.no_walk' depends on axioms: [propext, Quot.sound]

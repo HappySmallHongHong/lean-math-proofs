@@ -1,6 +1,6 @@
 # Independently checked mathematical corrections / 独立数学勘误
 
-87 source-local claims; 68 standalone companions. These are separate from the 1,896 numbered main modules and do not increase the 1,880 qualifying total. No official endorsement or whole-paper invalidity is claimed.
+88 source-local claims; 69 standalone companions. These are separate from the 1,956 numbered main modules and do not increase the 1,940 qualifying total. No official endorsement or whole-paper invalidity is claimed.
 
 | claim ID | Paper / 文献 | Precise issue | Verified correction |
 |---|---|---|---|
@@ -91,6 +91,7 @@
 | E0085 | [Antony–Sangeetha (2026), Theorem2.3](Notes/R0077.md) | P4 comb P4 printed equality12 contradicted by cost11 | Actual paired dominating set and residual-independent certificate |
 | E0086 | [Manna–Pandey (2026), Proposition3(a)](Notes/R0078.md) | Three printed cardinalities16 are 15 | Exact finite missing supports; no general inverse theorem claim |
 | E0087 | [Stanić (2026), Theorem2.1](Notes/R0079.md) | Four-cell ±2 cyclic positions coincide | Signed scalar C4 matrix squares to 2I despite nonzero neighboring products |
+| E0088 | [Bu (2024), Def1.1 example](Notes/R0080.md) | Two printed length-four Motzkin example areas | Actual 2,3,2,1,0; first-return formula unchanged |
 
 ## Standalone numbered proofs and fresh logs
 
@@ -164,3 +165,4 @@
 | [C0066](C0066.lean) | AntonySangeethaCombPairedDomination | [log](../Verification/Corrections/C0066.log) |
 | [C0067](C0067.lean) | MannaPandeyDeletedSumsetCorrection | [log](../Verification/Corrections/C0067.log) |
 | [C0068](C0068.lean) | StanicFourCellSignedSquareCorrection | [log](../Verification/Corrections/C0068.log) |
+| [C0069](C0069.lean) | BuMotzkinExampleAreaCorrection | [log](../Verification/Corrections/C0069.log) |

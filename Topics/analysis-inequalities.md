@@ -20,7 +20,7 @@
 | 1653 | [CLMC2025C1TrigRatio](../LeanMathProofs/Range1651_1700/N1653.lean) | L10: theorem ratio (x : ℝ) (hx : 0<x) (hx2 : x<Real.pi/2) (h : (Real.sin x+1)/Real.cos x=4/3) : (Real.cos x+1)/Real.sin x=7 | [source](../Sources/Range1651_1700.md#n1653) | [log](../Verification/Range1651_1700/N1653.log) | ✓ |
 | 1721 | [HMMT2026FebGuts26Q12LogCycle](../LeanMathProofs/Range1701_1750/N1721.lean) | L14: theorem constant_product (a b c d : ℝ) (ha:0<a) (hb:0<b) (hc:0<c) (hd:0<d) (hac:a*c=100) (hbd:b*d=101) : a ^ log10 b * b ^ log10 c * c ^ log10 d * d ^ log10 a = 10201; L33: th | [source](../Sources/Range1701_1750.md#n1721) | [log](../Verification/Range1701_1750/N1721.log) | ✓ |
 
-## 期刊与论文命题 / Journal propositions (203)
+## 期刊与论文命题 / Journal propositions (206)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -227,8 +227,11 @@
 | 1860 | [StevanovicOrderenergeticProduct](../LeanMathProofs/Range1851_1900/N1860.lean) | Conditional exact source normalized graph energy ratios, quadratic reduction for square ratio and Pell discriminant, both source infinite scale families (9s,s,6) and (121s,9s,66) s | [source](../Sources/Range1851_1900.md#n1860) | [log](../Verification/Range1851_1900/N1860.log) | ✓ |
 | 1863 | [ChenNguyenFourHarmonicExpansion](../LeanMathProofs/Range1851_1900/N1863.lean) | Exact source four-consecutive harmonic denominator partial fractions and complete first-term Hk expansion using increments 1/(k+j) for positive rational k. Not final full combined  | [source](../Sources/Range1851_1900.md#n1863) | [log](../Verification/Range1851_1900/N1863.log) | ✓ |
 | 1892 | [DoslicZagrebSpectralThreshold](../LeanMathProofs/Range1851_1900/N1892.lean) | Source normalized Zagreb-to-squared-spectral ratio D(3,3k), exact square reduction and positive polynomial shift for k≥50, k49 fails, parameter order604 and twice edges1212. Condit | [source](../Sources/Range1851_1900.md#n1892) | [log](../Verification/Range1851_1900/N1892.log) | ✓ |
+| 1920 | [GaoInverseSumIndegSwitch](../LeanMathProofs/Range1901_1950/N1920.lean) | Exact inverse sum indeg local leaf reassignment before and after formulas, rational factorization into imbalance a−b−1 times leaf minus hub term, positive degrees and a=b+1 balance | [source](../Sources/Range1901_1950.md#n1920) | [log](../Verification/Range1901_1950/N1920.log) | ✓ |
+| 1929 | [VetrikShiftedDegreePropertyP](../LeanMathProofs/Range1901_1950/N1929.lean) | Shifted product f(x,y)=⟦(x+l)(y+l)⟧², exact finite increment factorization, nonnegative increasing squared shifts and comparison, strict increase under a strict coordinate conditio | [source](../Sources/Range1901_1950.md#n1929) | [log](../Verification/Range1901_1950/N1929.log) | ✓ |
+| 1936 | [AlzerKwongTrigonometricFiniteSums](../LeanMathProofs/Range1901_1950/N1936.lean) | Exact S1,S3,S4 rational finite sums from printed binomial formulas, all equal for k=0..6 and exact S3 values at k=0..3; no S2 or integral/infinite all-k theorem. | [source](../Sources/Range1901_1950.md#n1936) | [log](../Verification/Range1901_1950/N1936.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (17)
+## 专门公理体系专题 / Axiomatic studies (20)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -249,3 +252,6 @@
 | 1824 | [BrennerParityKernel](../LeanMathProofs/Range1801_1850/N1824.lean) | zero_iff_steps (n : ℕ) (x : ℕ → ℝ) : energy n x=0 ↔ ∀ i<n, x (i+2)=x i; parity_constant (n : ℕ) (x : ℕ → ℝ) (h : energy n x=0) (k r : ℕ) (hk : 2*k+r<n+2) : x (2*k+r)=x r; nonconsta | [source](../Sources/Range1801_1850.md#n1824) | [log](../Verification/Range1801_1850/N1824.log) | ✓ |
 | 1870 | [AkimaDistalSecantInfluence](../LeanMathProofs/Range1851_1900/N1870.lean) | distal_strict (a b c d e : ℝ) (hab : a < b) (hbc : b < c) (hcd : c ≤ d) (hde : d < e) : akima a b c e < akima a b c d; actual_secants (d : ℝ) : secant (sample d) 0=0 ∧ secant (samp | [source](../Sources/Range1851_1900.md#n1870) | [log](../Verification/Range1851_1900/N1870.log) | ✓ |
 | 1872 | [PCHIPHermiteInterior](../LeanMathProofs/Range1851_1900/N1872.lean) | positive_slopes (u v : ℝ) (hu : 0 < u) (hv : 0 < v) : slope u v=2*u*v/(u+v) ∧ 0 < slope u v; opposite_slopes (u v : ℝ) (h : u*v ≤ 0) : slope u v=0; deriv_identity (y v a b t : ℝ) : | [source](../Sources/Range1851_1900.md#n1872) | [log](../Verification/Range1851_1900/N1872.log) | ✓ |
+| 1940 | [SauvolaScalarThreshold](../LeanMathProofs/Range1901_1950/N1940.lean) | local_moments (m d : ℝ) : ((m-d)+m+(m+d))/3=m ∧ (((m-d-m)^2+(m-m)^2+(m+d-m)^2)/3)=2*d^2/3; comparison (m s r k : ℝ) (hm : 0 < m) (hr : 0 < r) (hk : 0 < k) : T m s r k < m ↔ s < r;  | [source](../Sources/Range1901_1950.md#n1940) | [log](../Verification/Range1901_1950/N1940.log) | ✓ |
+| 1951 | [DowellJarrattIllinoisStep](../LeanMathProofs/Range1951_2000/N1951.lean) | first : f 2=2 ∧ f 1= -1 ∧ sec 2 1 (f 2) (f 1)=4/3 ∧ f (4/3)= -2/9; branch_change : sec 2 (4/3) (f 2) (f (4/3))=7/5 ∧ f (7/5) < 0 ∧ sec 2 (4/3) (f 2/2) (f (4/3))=16/11 ∧ 0 < f (16/1 | [source](../Sources/Range1951_2000.md#n1951) | [log](../Verification/Range1951_2000/N1951.log) | ✓ |
+| 1955 | [HiguchiArithmeticLengths](../LeanMathProofs/Range1951_2000/N1955.lean) | increment (a b : ℝ) (j k : ℕ) : \|x a b (j+k)-x a b j\|=(k:ℝ)*\|b\|; normalized (a b : ℝ) (N k m q : ℕ) (hk : 0 < k) (hq : 0 < q) : (N-1:ℝ)* (∑ i ∈ Finset.range q, \|x a b (m+(i+1) | [source](../Sources/Range1951_2000.md#n1955) | [log](../Verification/Range1951_2000/N1955.log) | ✓ |

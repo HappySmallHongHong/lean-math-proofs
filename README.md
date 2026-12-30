@@ -10,9 +10,9 @@ The public index uses one sequence: 1–50, 51–100, and so on. Source files, L
 
 ## Scope and counts
 
-- Numbered main sources: 1,896; 1,880 qualifying after bounded public and semantic core screening (current hosted verification is separate), with sixteen valid historical checked-but-excluded records. Renumbering creates no new discoveries or qualifying candidates.
-- Source categories: 640 competition/public-sheet problems, 630 journal propositions, 624 framework studies, two historical screening replacements (raw categories; sixteen total excluded from qualifying count).
-- [Independent local corrections](Errata/README.md): 87 correction claims, 68 standalone companions; one [auxiliary semantic observation](QualityAudit/README.md) is separate from both counts.
+- Numbered main sources: 1,956; 1,940 qualifying after bounded public and semantic core screening (current hosted verification is separate), with sixteen valid historical checked-but-excluded records. Renumbering creates no new discoveries or qualifying candidates.
+- Source categories: 660 competition/public-sheet problems, 650 journal propositions, 644 framework studies, two historical screening replacements (raw categories; sixteen total excluded from qualifying count).
+- [Independent local corrections](Errata/README.md): 88 correction claims, 69 standalone companions; one [auxiliary semantic observation](QualityAudit/README.md) is separate from both counts.
 - [Retrospective direct-overlap audit](Evidence/Records/R0323.md): four earlier valid proofs excluded from repeat-free count; distinct replacements and earlier proof/log history preserved. The [N0061 retrospective public overlap and source retraction](Evidence/Records/R0334.md) adds one further historical nonqualifying entry, independently valid proof unchanged, with a distinct replacement N1827.
 - [Primary-source correspondence and prior-art provenance](Evidence/README.md) preserves prior and newly reviewed source labels, public URLs, source-specific mathematical targets, original document hashes and detailed historical and current bounded screening records.
 - [Fresh compiler verification](Verification/README.md) records current exact source and log SHA-256, actual strict exit codes, named axiom reports and aggregate check. Hosted workflow results are separate.
@@ -29,3 +29,5 @@ Use the pinned Lean 4.19.0 / Mathlib revision in lean-toolchain and lake-manifes
 Original project contributions, where contributors possess licensable rights, are under [Apache License 2.0](LICENSE). This does not relicense third-party literature, problems, data or recordings; see [NOTICE](NOTICE). Mathematical statements and independently encoded proofs preserve attribution to their sources.
 
 The [nine independent Numina retrospective public-core exclusions](Evidence/Records/R0339.md) preserve each old proof/log and original source hash; nine new distinct replacements N1888–N1896 restore eligibility count.
+
+See the [reported Magenta source-status caveat](Evidence/Records/R0344.md): possible prior public reported result, no individually inspectable exact equivalent located; retain status and no global-first claim.

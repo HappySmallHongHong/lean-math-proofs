@@ -8,7 +8,7 @@
 |---:|---|---|---|---|---|
 | 1239 | [COMC1999B2](../LeanMathProofs/Range1201_1250/N1239.lean) | Odd bd+cd excludes a factorization x³+bx²+cx+d=(x+r)(x²+px+q) with integer coefficients. Coefficient identities reduce in ZMod 2; also direct functional-factorization theorem. | [source](../Sources/Range1201_1250.md#n1239) | [log](../Verification/Range1201_1250/N1239.log) | ✓ |
 
-## 期刊与论文命题 / Journal propositions (44)
+## 期刊与论文命题 / Journal propositions (45)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -56,6 +56,7 @@
 | 1736 | [AllaganPrismCassiniQuartics](../LeanMathProofs/Range1701_1750/N1736.lean) | Exact source prism eigenvalue polynomials centered z−3/2 with a²=3/4, squared complex moduli equal explicit real polynomials; exact iff two quartic tie equations and nontrivial z=2 | [source](../Sources/Range1701_1750.md#n1736) | [log](../Verification/Range1701_1750/N1736.log) | ✓ |
 | 1737 | [BaginskiDoubleCompleteMapping243](../LeanMathProofs/Range1701_1750/N1737.lean) | Exact printed explicit n=4,m=27 mapping on Z3×Z81, 243 elements. Actual kernel-proved inverse table and bounds for all σ, σ+x, σ+2x; all three are bijections. Source exponent and p | [source](../Sources/Range1701_1750.md#n1737) | [log](../Verification/Range1701_1750/N1737.log) | ✓ |
 | 1805 | [SlilatyK4PreorientationSigns](../LeanMathProofs/Range1801_1850/N1805.lean) | Actual source six tribond constraints on K4, two balanced doubleton pairs and normalized ad=+1 gives unique scalar pattern (+,-,-,+); three balanced pairs gives no sign assignment. | [source](../Sources/Range1801_1850.md#n1805) | [log](../Verification/Range1801_1850/N1805.log) | ✓ |
+| 1933 | [AdenbaumCoxeterTypeC2Intervals](../LeanMathProofs/Range1901_1950/N1933.lean) | Actual finite rank-two dihedral weak order (type C2), eight elements with simple-reflection involutions and order-four composition, exact cover relation and rank interval cardinali | [source](../Sources/Range1901_1950.md#n1933) | [log](../Verification/Range1901_1950/N1933.log) | ✓ |
 
 ## 专门公理体系专题 / Axiomatic studies (108)
 

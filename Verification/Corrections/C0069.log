@@ -1,0 +1,5 @@
+'LeanMathProofs.Corrections.C0069.exact_trapezoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0069.closed_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0069.actual_table' does not depend on any axioms
+'LeanMathProofs.Corrections.C0069.printed_mismatch' does not depend on any axioms
+'LeanMathProofs.Corrections.C0069.trapezoid_table' does not depend on any axioms

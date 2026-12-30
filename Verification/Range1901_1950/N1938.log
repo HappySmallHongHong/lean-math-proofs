@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1901_1950.N1938.rank_score_geometry' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1938.adjacent_vs_opposite' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1938.orbit_invariance' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1938.exact_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1938.angular_scores' depends on axioms: [propext, Classical.choice, Quot.sound]

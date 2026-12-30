@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1901_1950.N1915.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1915.integer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1915.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1915.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

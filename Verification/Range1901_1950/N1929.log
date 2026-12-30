@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1901_1950.N1929.mono_inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1929.nonneg_inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1929.shift_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1929.propertyP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1929.strict_coord' depends on axioms: [propext, Classical.choice, Quot.sound]

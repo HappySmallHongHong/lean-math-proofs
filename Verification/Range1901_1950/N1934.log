@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1901_1950.N1934.sqrt_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1934.cycle_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1934.branch_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1934.strict_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1934.cycle_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

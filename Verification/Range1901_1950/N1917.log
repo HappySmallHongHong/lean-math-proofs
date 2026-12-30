@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1901_1950.N1917.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1917.append_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1917.first_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1917.sample' does not depend on any axioms

@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1901_1950.N1901.triple_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1901.separated_of_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1901.starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1901.block_spec' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1901.count' does not depend on any axioms
+'LeanMathProofs.Range1901_1950.N1901.exact_words' does not depend on any axioms

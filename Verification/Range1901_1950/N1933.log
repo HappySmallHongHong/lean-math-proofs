@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1901_1950.N1933.interval_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1933.exact_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1933.coxeter_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1933.generators' depends on axioms: [propext]
+'LeanMathProofs.Range1901_1950.N1933.covers' depends on axioms: [propext, Quot.sound]

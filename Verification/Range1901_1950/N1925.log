@@ -1,0 +1,12 @@
+'LeanMathProofs.Range1901_1950.N1925.comp_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1925.comp_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1925.length_le_sum' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1925.cs_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1925.transfer_weight' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1925.merge_weight' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1925.cover_certificate' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1925.count2' does not depend on any axioms
+'LeanMathProofs.Range1901_1950.N1925.count3' does not depend on any axioms
+'LeanMathProofs.Range1901_1950.N1925.turan_certificate' does not depend on any axioms
+'LeanMathProofs.Range1901_1950.N1925.finite_nodup' does not depend on any axioms
+'LeanMathProofs.Range1901_1950.N1925.actual_meet_counts' depends on axioms: [propext]

@@ -8,7 +8,7 @@
 |---:|---|---|---|---|---|
 | 1414 | [B25JournalPawelskiLemma17](../LeanMathProofs/Range1401_1450/N1414.lean) | For odd n, invariant self-dual monotone Boolean function for every permutation; subset representation and majority witness. | [source](../Sources/Range1401_1450.md#n1414) | [log](../Verification/Range1401_1450/N1414.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (61)
+## 专门公理体系专题 / Axiomatic studies (65)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -73,3 +73,7 @@
 | 1881 | [KirillovPanopticUniqueMatch](../LeanMathProofs/Range1851_1900/N1881.lean) | half_implies_inter (A B : Finset ℕ) (h : 1/2 < iou A B) : A.card < 2*(A∩B).card; unique_match (P A B : Finset ℕ) (hd : Disjoint A B) (hA : 1/2 < iou P A) (hB : 1/2 < iou P B) : Fal | [source](../Sources/Range1851_1900.md#n1881) | [log](../Verification/Range1851_1900/N1881.log) | ✓ |
 | 1883 | [CuturiSoftDTWTwoGrid](../LeanMathProofs/Range1851_1900/N1883.lean) | exact_paths (c : ℝ) : paths.map (cost c)=⟦2*c,3*c,3*c⟧; soft_formula (g c : ℝ) : soft g c= -g*Real.log (Real.exp (-(2*c)/g)+2*Real.exp (-(3*c)/g)); strict_below_hard (g c : ℝ) (hg  | [source](../Sources/Range1851_1900.md#n1883) | [log](../Verification/Range1851_1900/N1883.log) | ✓ |
 | 1886 | [AmigoBCubedRefinement](../LeanMathProofs/Range1851_1900/N1886.lean) | item_loss (m n a b : ℝ) (hm : 0 < m) (hn : 0 < n) : 1-avgB m n a b=(2*a*(m-a)/m+2*b*(n-b)/n)/(m+n); tallyA : all.map (fun i=>(countBoth predA i,countT i))= ⟦(2,4),(2,4),(2,4),(2,4) | [source](../Sources/Range1851_1900.md#n1886) | [log](../Verification/Range1851_1900/N1886.log) | ✓ |
+| 1952 | [TunstallBinaryExpansion](../LeanMathProofs/Range1951_2000/N1952.lean) | extension (p : ℚ) (w : List Bool) (b : Bool) : prob p (w++⟦b⟧)=prob p w*(if b then 1-p else p); leaf_gain (p : ℚ) (w : List Bool) : prob p (w++⟦false⟧)+prob p (w++⟦true⟧)=prob p w  | [source](../Sources/Range1951_2000.md#n1952) | [log](../Verification/Range1951_2000/N1952.log) | ✓ |
+| 1953 | [KneserNeyContinuationCounts](../LeanMathProofs/Range1951_2000/N1953.lean) | counts : raw 0=10 ∧ raw 1=3 ∧ (contexts 0).card=1 ∧ (contexts 1).card=3; continuation : ((contexts 0).card:ℚ)/4=1/4 ∧ ((contexts 1).card:ℚ)/4=3/4; normalized (a b D p : ℚ) (h : a+b | [source](../Sources/Range1951_2000.md#n1953) | [log](../Verification/Range1951_2000/N1953.log) | ✓ |
+| 1954 | [BandtPompeOrdinalEntropy](../LeanMathProofs/Range1951_2000/N1954.lean) | actual_patterns : windows !⟦0,1,2,3,4⟧=⟦(true,true,true),(true,true,true),(true,true,true)⟧ ∧ windows !⟦0,2,1,4,3⟧=⟦(true,true,false),(false,true,true),(true,true,false)⟧; monotone | [source](../Sources/Range1951_2000.md#n1954) | [log](../Verification/Range1951_2000/N1954.log) | ✓ |
+| 1956 | [RichmanSampleEntropyBinary](../LeanMathProofs/Range1951_2000/N1956.lean) | nested_count (x : Fin 5 → Bool) : A x ≤ B x; zero_bound (a b : ℝ) (ha : 0 < a) (hab : a ≤ b) : 0 ≤ S a b ∧ (S a b=0 ↔ a=b); witness_counts : A !⟦false,false,false,false,true⟧=3 ∧ B | [source](../Sources/Range1951_2000.md#n1956) | [log](../Verification/Range1951_2000/N1956.log) | ✓ |

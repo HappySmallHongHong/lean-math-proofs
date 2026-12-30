@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1901_1950.N1947.cross_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1947.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1947.witness_one_edge' depends on axioms: [propext, Classical.choice, Quot.sound]

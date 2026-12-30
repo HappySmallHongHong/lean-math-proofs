@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1901_1950.N1920.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1920.difference_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1920.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

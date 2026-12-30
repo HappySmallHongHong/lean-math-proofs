@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1951_2000.N1953.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1953.continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1953.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1953.actual_discount' depends on axioms: [propext, Classical.choice, Quot.sound]

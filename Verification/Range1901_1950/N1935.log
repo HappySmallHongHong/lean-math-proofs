@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1901_1950.N1935.table123' does not depend on any axioms
+'LeanMathProofs.Range1901_1950.N1935.table132' does not depend on any axioms
+'LeanMathProofs.Range1901_1950.N1935.source_cycle' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1901_1950.N1935.actual_representation_counts' does not depend on any axioms
