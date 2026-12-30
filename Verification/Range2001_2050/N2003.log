@@ -1,0 +1,4 @@
+'LeanMathProofs.Range2001_2050.N2003.actual_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2003.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2003.minimum_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2003.interior_and_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]

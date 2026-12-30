@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1951_2000.N1980.union_levels' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1980.multiplicative' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1980.source_exact_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1980.source_example' depends on axioms: [propext, Classical.choice, Quot.sound]

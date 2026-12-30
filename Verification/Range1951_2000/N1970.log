@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1951_2000.N1970.words_length' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1970.words_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1970.favorable' does not depend on any axioms
+'LeanMathProofs.Range1951_2000.N1970.probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1970.words_nodup' does not depend on any axioms

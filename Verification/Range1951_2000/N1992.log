@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1951_2000.N1992.source_bead_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1992.rotation_inverse' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1992.inverse_rotation' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1992.block_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1992.source_two_by_three' does not depend on any axioms

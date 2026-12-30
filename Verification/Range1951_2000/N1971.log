@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1951_2000.N1971.area_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1971.part_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1971.part_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1971.part_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1971.part_d' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1971.witnesses' does not depend on any axioms

@@ -20,7 +20,7 @@
 | 1653 | [CLMC2025C1TrigRatio](../LeanMathProofs/Range1651_1700/N1653.lean) | L10: theorem ratio (x : ℝ) (hx : 0<x) (hx2 : x<Real.pi/2) (h : (Real.sin x+1)/Real.cos x=4/3) : (Real.cos x+1)/Real.sin x=7 | [source](../Sources/Range1651_1700.md#n1653) | [log](../Verification/Range1651_1700/N1653.log) | ✓ |
 | 1721 | [HMMT2026FebGuts26Q12LogCycle](../LeanMathProofs/Range1701_1750/N1721.lean) | L14: theorem constant_product (a b c d : ℝ) (ha:0<a) (hb:0<b) (hc:0<c) (hd:0<d) (hac:a*c=100) (hbd:b*d=101) : a ^ log10 b * b ^ log10 c * c ^ log10 d * d ^ log10 a = 10201; L33: th | [source](../Sources/Range1701_1750.md#n1721) | [log](../Verification/Range1701_1750/N1721.log) | ✓ |
 
-## 期刊与论文命题 / Journal propositions (206)
+## 期刊与论文命题 / Journal propositions (207)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -230,6 +230,7 @@
 | 1920 | [GaoInverseSumIndegSwitch](../LeanMathProofs/Range1901_1950/N1920.lean) | Exact inverse sum indeg local leaf reassignment before and after formulas, rational factorization into imbalance a−b−1 times leaf minus hub term, positive degrees and a=b+1 balance | [source](../Sources/Range1901_1950.md#n1920) | [log](../Verification/Range1901_1950/N1920.log) | ✓ |
 | 1929 | [VetrikShiftedDegreePropertyP](../LeanMathProofs/Range1901_1950/N1929.lean) | Shifted product f(x,y)=⟦(x+l)(y+l)⟧², exact finite increment factorization, nonnegative increasing squared shifts and comparison, strict increase under a strict coordinate conditio | [source](../Sources/Range1901_1950.md#n1929) | [log](../Verification/Range1901_1950/N1929.log) | ✓ |
 | 1936 | [AlzerKwongTrigonometricFiniteSums](../LeanMathProofs/Range1901_1950/N1936.lean) | Exact S1,S3,S4 rational finite sums from printed binomial formulas, all equal for k=0..6 and exact S3 values at k=0..3; no S2 or integral/infinite all-k theorem. | [source](../Sources/Range1901_1950.md#n1936) | [log](../Verification/Range1901_1950/N1936.log) | ✓ |
+| 1983 | [SchweigerFlippedMapElimination](../LeanMathProofs/Range1951_2000/N1983.lean) | Exact rational polynomial elimination identities for the three displayed CT/CR conditions in Theorem1, with nonzero μ in case1 (positive source parameters), and all three explicit  | [source](../Sources/Range1951_2000.md#n1983) | [log](../Verification/Range1951_2000/N1983.log) | ✓ |
 
 ## 专门公理体系专题 / Axiomatic studies (20)
 

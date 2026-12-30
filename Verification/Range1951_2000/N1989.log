@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1951_2000.N1989.nearest_sample' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1989.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1989.translated_place' depends on axioms: [propext, Quot.sound]

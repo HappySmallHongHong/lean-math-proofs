@@ -205,7 +205,7 @@
 | 1275 | [ThresholdImageChainBounds](../LeanMathProofs/Range1251_1300/N1275.lean) | Analysis: diameter and diagonal-aware variance bounds for finite components, using graph-diameter length witnesses in a pseudometric color space. Sharpness classification not claim | [source](../Sources/Range1251_1300.md#n1275) | [log](../Verification/Range1251_1300/N1275.log) | ✓ |
 | 1932 | [SlapalDigitalTetrahedronPaths](../LeanMathProofs/Range1901_1950/N1932.lean) | Actual origin-based integer tetrahedron x+y≤2n, z≤x with coordinates nonnegative. Explicit monotone unit-coordinate A6 paths from origin to every point using x then y then z steps, | [source](../Sources/Range1901_1950.md#n1932) | [log](../Verification/Range1901_1950/N1932.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (62)
+## 专门公理体系专题 / Axiomatic studies (63)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -271,3 +271,4 @@
 | 1143 | [LevineGeneralizedClosed](../LeanMathProofs/Range1101_1150/N1143.lean) | Closed implies g-closed, binary unions g-closed, T1 equivalence; indiscrete two-point singleton g-closed but not closed. | [source](../Sources/Range1101_1150.md#n1143) | [log](../Verification/Range1101_1150/N1143.log) | ✓ |
 | 1944 | [CentroidLinkageInversion](../LeanMathProofs/Range1901_1950/N1944.lean) | strict_inversion (h : ℝ) (hl : 3 < h^2) (hu : h^2 < 4) : dist2 (-1,0) (1,0) < dist2 (-1,0) (0,h) ∧ dist2 (-1,0) (1,0) < dist2 (1,0) (0,h) ∧ dist2 (mid (-1,0) (1,0)) (0,h) < dist2 ( | [source](../Sources/Range1901_1950.md#n1944) | [log](../Verification/Range1901_1950/N1944.log) | ✓ |
 | 1950 | [SammonPairWeightReversal](../LeanMathProofs/Range1901_1950/N1950.lean) | actual_reversal : ordinary (dist (0,1,21/5))=72/25 ∧ ordinary (dist (0,2,3))=2 ∧ weighted (dist (0,1,21/5))=1/5 ∧ weighted (dist (0,2,3))=1/4; scale_gap (A B C t : ℝ) (ha : 0 < A)  | [source](../Sources/Range1901_1950.md#n1950) | [log](../Verification/Range1901_1950/N1950.log) | ✓ |
+| 2003 | [OjaTriangleOutlyingness](../LeanMathProofs/Range2001_2050/N2003.lean) | actual_triangle (x y:ℝ) : out x y=(\|x\|+\|y\|+\|1-x-y\|)/6; lower_bound (x y:ℝ) : 1/6≤out x y; minimum_region (x y:ℝ) : out x y=1/6 ↔ 0≤x ∧ 0≤y ∧ x+y≤1; interior_and_exterior : ou | [source](../Sources/Range2001_2050.md#n2003) | [log](../Verification/Range2001_2050/N2003.log) | ✓ |

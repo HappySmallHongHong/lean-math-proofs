@@ -1,0 +1,4 @@
+'LeanMathProofs.Range2001_2050.N2014.actual_grid_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2014.quarter_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2014.sharp_half_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2014.exact_small_examples' depends on axioms: [propext, Classical.choice, Quot.sound]

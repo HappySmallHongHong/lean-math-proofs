@@ -1,0 +1,5 @@
+'LeanMathProofs.Range2001_2050.N2006.actual_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2006.pendant_reduces_square_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range2001_2050.N2006.both_triangle_free_at_center' depends on axioms: [propext]

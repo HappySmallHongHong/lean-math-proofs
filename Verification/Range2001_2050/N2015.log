@@ -1,0 +1,5 @@
+'LeanMathProofs.Range2001_2050.N2015.exact_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2015.category_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2015.tau_normalizations_rank_reversal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

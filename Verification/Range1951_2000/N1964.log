@@ -1,0 +1,8 @@
+'LeanMathProofs.Range1951_2000.N1964.exponent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1964.relation_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1964.exact_candidates' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1964.answer' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1964.js_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1964.ss_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1964.candidates_spec' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1964.unique_ambiguity' depends on axioms: [propext, Quot.sound]

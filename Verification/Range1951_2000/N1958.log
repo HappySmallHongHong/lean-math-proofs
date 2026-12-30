@@ -1,0 +1,8 @@
+'LeanMathProofs.Range1951_2000.N1958.mod_three' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1958.mod_five' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1958.divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1958.first_step' does not depend on any axioms
+'LeanMathProofs.Range1951_2000.N1958.residue_count' does not depend on any axioms
+'LeanMathProofs.Range1951_2000.N1958.probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1958.grouped' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1958.exact_favorable' depends on axioms: [propext, Quot.sound]

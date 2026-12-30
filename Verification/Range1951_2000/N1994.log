@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1951_2000.N1994.source8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1994.source9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1994.source9_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

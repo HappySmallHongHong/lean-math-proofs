@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1951_2000.N1982.macmahon_strehl_prefix' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1982.nontrivial_value' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1982.recurrence_prefix' depends on axioms: [propext]

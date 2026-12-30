@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1951_2000.N1990.three_chain' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1990.two_chain' depends on axioms: [propext, Quot.sound]

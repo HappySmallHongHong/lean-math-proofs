@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1951_2000.N1979.open_coefficients' does not depend on any axioms
+'LeanMathProofs.Range1951_2000.N1979.dynamic_prefix' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1979.finite_bridge' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1979.small_ends' does not depend on any axioms
+'LeanMathProofs.Range1951_2000.N1979.two_variants' does not depend on any axioms

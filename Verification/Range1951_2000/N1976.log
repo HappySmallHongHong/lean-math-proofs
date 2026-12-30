@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1951_2000.N1976.ratio_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1976.unique_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1976.even_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]

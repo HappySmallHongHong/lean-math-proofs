@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1951_2000.N1966.bound_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1966.finite_exclusion' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N1966.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1966.witness' depends on axioms: [propext]

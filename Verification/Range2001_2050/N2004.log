@@ -1,0 +1,6 @@
+'LeanMathProofs.Range2001_2050.N2004.bilinear_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2004.additive_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2004.cancellation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2004.actual_equal_muStar_different_mu_sigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

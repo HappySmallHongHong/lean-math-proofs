@@ -1,0 +1,4 @@
+'LeanMathProofs.Range2001_2050.N2012.actual_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2012.dim_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2012.positive_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2012.actual_shape_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]

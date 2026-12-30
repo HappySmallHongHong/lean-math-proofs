@@ -1,0 +1,6 @@
+'LeanMathProofs.Range2001_2050.N2002.threeEqual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2002.four_uncontaminated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2002.repeated_median_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range2001_2050.N2002.actual_intercept_residuals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

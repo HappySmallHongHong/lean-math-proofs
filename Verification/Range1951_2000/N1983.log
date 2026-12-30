@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1951_2000.N1983.elim1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1983.elim2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1983.elim3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1983.solutions' depends on axioms: [propext, Classical.choice, Quot.sound]

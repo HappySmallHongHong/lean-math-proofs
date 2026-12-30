@@ -63,3 +63,10 @@ Third-party source documents remain private; indexed-only formula checks are exp
 - [Framework source review](Records/R0342.md)
 - [Bounded public and semantic core screen](Records/R0343.md)
 - [Reported Magenta public prior caveat](Records/R0344.md)
+
+## Current N1957–N2016
+
+- [Contest source review](Records/R0345.md)
+- [Journal source review](Records/R0346.md)
+- [Framework source review](Records/R0347.md)
+- [Bounded public and semantic core screen](Records/R0348.md)

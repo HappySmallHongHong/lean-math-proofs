@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1951_2000.N2000.exact_bounds' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N2000.actual_extrema' depends on axioms: [propext]
+'LeanMathProofs.Range1951_2000.N2000.standardized_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N2000.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]

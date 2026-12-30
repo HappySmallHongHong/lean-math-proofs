@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1951_2000.N1974.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1974.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1951_2000.N1974.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
