@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1801_1850.N1808.spread_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1808.spread_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1808.offset_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1808.cyclic_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1808.sample_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1808.valid_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

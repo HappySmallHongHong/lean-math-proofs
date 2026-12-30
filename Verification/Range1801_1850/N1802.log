@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1801_1850.N1802.actual_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1802.no_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1802.four_witness' does not depend on any axioms

@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1751_1800.N1791.block_design' depends on axioms: [propext]
+'LeanMathProofs.Range1751_1800.N1791.triple_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1791.two_group_example' depends on axioms: [propext]

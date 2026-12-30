@@ -39,3 +39,11 @@ Third-party source documents remain private; indexed-only formula checks are exp
 - [Journal source correspondence](Records/R0327.md)
 - [Framework source correspondence](Records/R0328.md)
 - [Current bounded source and mathematical-core screening](Records/R0329.md)
+
+## Current N1767–N1827
+
+- [Contest source review](Records/R0330.md)
+- [Journal source review and replacement](Records/R0331.md)
+- [Framework source review](Records/R0332.md)
+- [Bounded public and semantic core screen](Records/R0333.md)
+- [N0061 independent retrospective](Records/R0334.md)

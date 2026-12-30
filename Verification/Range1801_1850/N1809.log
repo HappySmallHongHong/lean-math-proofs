@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1801_1850.N1809.decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1809.contiguous_preferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1809.actual_example' depends on axioms: [propext, Classical.choice, Quot.sound]

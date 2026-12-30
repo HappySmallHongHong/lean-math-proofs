@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1801_1850.N1812.unique_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1812.center_higher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1812.actual_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

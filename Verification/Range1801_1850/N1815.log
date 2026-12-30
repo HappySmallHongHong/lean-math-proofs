@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1801_1850.N1815.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1815.dimension_shrinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1815.actual_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1815.axis_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1815.axis_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]

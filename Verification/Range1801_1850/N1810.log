@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1801_1850.N1810.pair_shrinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1810.outer_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1810.actual_two_point_clusters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1801_1850.N1810.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

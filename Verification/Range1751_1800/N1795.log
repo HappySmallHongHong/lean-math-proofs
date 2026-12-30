@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1751_1800.N1795.blossom_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1795.path_odds' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1795.triangle_path_witness' does not depend on any axioms
+'LeanMathProofs.Range1751_1800.N1795.actual_flower' depends on axioms: [propext]

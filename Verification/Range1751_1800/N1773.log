@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1751_1800.N1773.rootclass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1773.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]

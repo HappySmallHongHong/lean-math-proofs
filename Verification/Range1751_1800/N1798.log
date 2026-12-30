@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1751_1800.N1798.exact_minima' depends on axioms: [propext]
+'LeanMathProofs.Range1751_1800.N1798.witnesses' depends on axioms: [propext]
+'LeanMathProofs.Range1751_1800.N1798.single_leaf_fails' depends on axioms: [propext]
+'LeanMathProofs.Range1751_1800.N1798.source_small_star_formula' depends on axioms: [propext]

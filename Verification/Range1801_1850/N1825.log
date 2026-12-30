@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1801_1850.N1825.balanced_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1825.unbalanced_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1825.entropy_preference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1825.opposite_otsu' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1751_1800.N1772.digit_encoding' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1772.step' does not depend on any axioms
+'LeanMathProofs.Range1751_1800.N1772.increasing' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1772.value_inj' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1772.nth_count' does not depend on any axioms
+'LeanMathProofs.Range1751_1800.N1772.target' does not depend on any axioms

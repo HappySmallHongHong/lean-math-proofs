@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1751_1800.N1769.cycle' does not depend on any axioms
+'LeanMathProofs.Range1751_1800.N1769.final' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1769.bridge' depends on axioms: [propext]

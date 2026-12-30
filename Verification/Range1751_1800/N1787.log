@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1751_1800.N1787.blocks_valid' depends on axioms: [propext]
+'LeanMathProofs.Range1751_1800.N1787.point_replication' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1787.triples_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1787.order_three' does not depend on any axioms
+'LeanMathProofs.Range1751_1800.N1787.incidence_automorphism' depends on axioms: [propext]
+'LeanMathProofs.Range1751_1800.N1787.printed_T2' depends on axioms: [propext]

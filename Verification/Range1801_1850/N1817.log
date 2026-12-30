@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1801_1850.N1817.boost_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1817.boost_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1817.actual_zero_window' does not depend on any axioms
+'LeanMathProofs.Range1801_1850.N1817.actual_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1817.triangle_fails' depends on axioms: [propext, Classical.choice, Quot.sound]

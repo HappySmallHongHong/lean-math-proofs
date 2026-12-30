@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1801_1850.N1822.split_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1822.dissimilarity_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1822.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1822.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1801_1850.N1819.extension_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1819.actual_averages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1819.first_increase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1819.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

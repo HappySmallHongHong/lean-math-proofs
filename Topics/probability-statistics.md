@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Numbered directory](../编号目录.md)
 
-## 竞赛与公开题单 / Competition problems (33)
+## 竞赛与公开题单 / Competition problems (36)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -39,8 +39,11 @@
 | 1722 | [HMMT2026FebGuts26Q26FibWalk](../LeanMathProofs/Range1701_1750/N1722.lean) | L21: theorem steps_exact : steps=⟦1,1,2,3,5,8,13,21,34,55⟧; L22: theorem total_paths : (positions steps).length=1024; L23: theorem total_distance : ((positions steps).map Int.natAb | [source](../Sources/Range1701_1750.md#n1722) | [log](../Verification/Range1701_1750/N1722.log) | ✓ |
 | 1723 | [HMMT2025NovGuts25Q11RectangleFlips](../LeanMathProofs/Range1701_1750/N1723.lean) | L25: theorem total : (flipWords 8).length=256; L26: theorem count : ((flipWords 8).filter preserves).length=128 | [source](../Sources/Range1701_1750.md#n1723) | [log](../Verification/Range1701_1750/N1723.log) | ✓ |
 | 1725 | [HMMT2025NovGuts25Q23MarbleTurns](../LeanMathProofs/Range1701_1750/N1725.lean) | L25: theorem paths_count : paths.length=924; L26: theorem total_turns : (paths.map fun xs=>firstCount xs true).sum=5940; L27: theorem answer : ((paths.map fun xs=>firstCount xs tru | [source](../Sources/Range1701_1750.md#n1725) | [log](../Verification/Range1701_1750/N1725.log) | ✓ |
+| 1767 | [HMMT2025FebConditionalDiceParity](../LeanMathProofs/Range1751_1800/N1767.lean) | L18: theorem count_good : good.length=90; L19: theorem probability : (good.length : ℚ)/216=5/12 | [source](../Sources/Range1751_1800.md#n1767) | [log](../Verification/Range1751_1800/N1767.log) | ✓ |
+| 1774 | [HMMT2025FebUrnBlueExpectation](../LeanMathProofs/Range1751_1800/N1774.lean) | L12: theorem step (x z : ℚ) (hz:z≠0) : (x/z)*x+((z-x)/z)*(x+1)=x+(z-x)/z; L14: theorem closed (n:ℕ) : expect n=(45+n-(220:ℚ)/(44+n))/2; L18: theorem answer : expect 44=173/4 | [source](../Sources/Range1751_1800.md#n1774) | [log](../Verification/Range1751_1800/N1774.log) | ✓ |
+| 1784 | [HMMT2024NovTransferVolumeExpectation](../LeanMathProofs/Range1751_1800/N1784.lean) | L18: theorem stage (a b c:ℚ) : ((a+1)*(b-1)*c+(a-1)*(b+1)*c+(a+1)*b*(c-1)+(a-1)*b*(c+1)+a*(b+1)*(c-1)+a*(b-1)*(c+1))/6=a*b*c-(a+b+c)/3; L19: theorem invariant (a b c:ℚ) : (a+1)+(b- | [source](../Sources/Range1751_1800.md#n1784) | [log](../Verification/Range1751_1800/N1784.log) | ✓ |
 
-## 期刊与论文命题 / Journal propositions (15)
+## 期刊与论文命题 / Journal propositions (16)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -59,8 +62,9 @@
 | 1090 | [WFNMFractionSimpson](../LeanMathProofs/Range1051_1100/N1090.lean) | Bart 5/11 vs Lisa 3/7 first session, possible strict overall reversal despite Bart strictly better again in second session. Necessary and sufficient integer inequalities for arbitr | [source](../Sources/Range1051_1100.md#n1090) | [log](../Verification/Range1051_1100/N1090.log) | ✓ |
 | 1215 | [SharmaKurtosisVarianceBound](../LeanMathProofs/Range1201_1250/N1215.lean) | Finite real weighted distributions supported ⟦a,b⟧, 3V²≤M. Exact chain V≤(b−a)√((m−a)(b−m)/6)≤(b−a)²/(2√6), independent of the subset-variance theorem. | [source](../Sources/Range1201_1250.md#n1215) | [log](../Verification/Range1201_1250/N1215.log) | ✓ |
 | 1216 | [SharmaSubsetVarianceBound](../LeanMathProofs/Range1201_1250/N1216.lean) | For any nonempty finite subset S of n indexed observations with r=card S, norm squared of difference of its mean and overall mean ≤ (n−r)/r times overall mean squared deviation. In | [source](../Sources/Range1201_1250.md#n1216) | [log](../Verification/Range1201_1250/N1216.log) | ✓ |
+| 1799 | [BickleSmallestLastPrismProbability](../LeanMathProofs/Range1751_1800/N1799.lean) | Actual triangular prism C3□K2 minimum-current-degree deletion and reverse greedy coloring, each first vertex 28 valid orders (8 three-color,20 four-color). Locally uniform tie choi | [source](../Sources/Range1751_1800.md#n1799) | [log](../Verification/Range1751_1800/N1799.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (175)
+## 专门公理体系专题 / Axiomatic studies (187)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -239,3 +243,15 @@
 | 1764 | [ConwayMaxwellPoissonAdjacent](../LeanMathProofs/Range1751_1800/N1764.lean) | adjacent (lam : ℝ) (ν k : ℕ) : weight lam ν (k+1)=weight lam ν k * (lam/((k:ℝ)+1)^ν); adjacent_order (lam : ℝ) (ν k : ℕ) (hlam : 0 < lam) : weight lam ν k≤weight lam ν (k+1) ↔ ((k: | [source](../Sources/Range1751_1800.md#n1764) | [log](../Verification/Range1751_1800/N1764.log) | ✓ |
 | 1765 | [HedgesBiasCorrectionRecurrence](../LeanMathProofs/Range1751_1800/N1765.lean) | positive (m : ℝ) (hm : 1 < m) : 0 < J m; recurrence (m : ℝ) (hm : 1 < m) : J (m+2) = (m/(m-1))*(Real.sqrt (m/2)/Real.sqrt ((m+2)/2))*J m; even_step_increase (m : ℝ) (hm : 1 < m) :  | [source](../Sources/Range1751_1800.md#n1765) | [log](../Verification/Range1751_1800/N1765.log) | ✓ |
 | 1766 | [AnsariBradleyEvenScores](../LeanMathProofs/Range1751_1800/N1766.lean) | mirror (m r : ℕ) (hr : r<2*m) : score m (2*m-1-r)=score m r; pair_score_sum (m k : ℕ) (hk : k < m) : score m k + score m (m+k)=m+1; total_score (m : ℕ) : ∑ r ∈ range (2*m), score m | [source](../Sources/Range1751_1800.md#n1766) | [log](../Verification/Range1751_1800/N1766.log) | ✓ |
+| 1807 | [QuadeWeightedBlock](../LeanMathProofs/Range1801_1850/N1807.lean) | residual_identity (a b c d e f : ℝ) : within a b c d e f = ss (a-d) (b-e) (c-f)/2; zero_residual (a b c d e f : ℝ) : within a b c d e f = 0 ↔ a=d ∧ b=e ∧ c=f; aligned_and_reversed  | [source](../Sources/Range1801_1850.md#n1807) | [log](../Verification/Range1801_1850/N1807.log) | ✓ |
+| 1808 | [KuiperCyclicOffsets](../LeanMathProofs/Range1801_1850/N1808.lean) | spread_shift (a b c t : ℝ) : spread (a+t) (b+t) (c+t) = spread a b c; spread_rotate (a b c : ℝ) : spread b c a = spread a b c; offset_form (a b c : ℝ) : statistic a b c = 1/3+sprea | [source](../Sources/Range1801_1850.md#n1808) | [log](../Verification/Range1801_1850/N1808.log) | ✓ |
+| 1809 | [CalinskiHarabaszPartition](../LeanMathProofs/Range1801_1850/N1809.lean) | decomposition (a b c d : ℝ) : total a b c d = within a b c d + between a b c d; contiguous_preferred (a g b : ℝ) (ha : 0<a) (hg : 0<g) (hb : 0<b) : ch 0 a (a+g) (a+g+b) > ch 0 (a+g | [source](../Sources/Range1801_1850.md#n1809) | [log](../Verification/Range1801_1850/N1809.log) | ✓ |
+| 1810 | [DaviesBouldinOuterCluster](../LeanMathProofs/Range1801_1850/N1810.lean) | pair_shrinks (s t d e : ℝ) (hs : 0<s) (ht : 0<t) (hd : 0<d) (hde : d<e) : pair s t e < pair s t d; outer_move (s t u x y z z' : ℝ) (hs : 0<s) (ht : 0<t) (hu : 0<u) (hxy : x<y) (hyz | [source](../Sources/Range1801_1850.md#n1810) | [log](../Verification/Range1801_1850/N1810.log) | ✓ |
+| 1813 | [KemenyTwoState](../LeanMathProofs/Range1801_1850/N1813.lean) | stationary_unique (a b x y : ℝ) (ha : 0<a) (hb : 0<b) : stationary a b x y ↔ x=pi0 a b ∧ y=pi1 a b; hitting_unique (p t : ℝ) (hp : 0<p) : hit p t ↔ t=1/p; constant_rows (a b : ℝ) ( | [source](../Sources/Range1801_1850.md#n1813) | [log](../Verification/Range1801_1850/N1813.log) | ✓ |
+| 1814 | [MandelConcurrentTable](../LeanMathProofs/Range1801_1850/N1814.lean) | row_mean (r c d m p : ℝ) (hcd : c+d=2*m) (hm : m≠p) : (cell r c m p+cell r d m p)/2=r; column_mean (r s c m p : ℝ) (hrs : r+s=2*m) (hm : m≠p) : (cell r c m p+cell s c m p)/2=c; det | [source](../Sources/Range1801_1850.md#n1814) | [log](../Verification/Range1801_1850/N1814.log) | ✓ |
+| 1815 | [HopkinsDimension](../LeanMathProofs/Range1801_1850/N1815.lean) | complement (d : ℕ) (u w : ℝ) (hu : 0<u) (hw : 0<w) : metric d u w + metric d w u = 1; dimension_shrinks (d : ℕ) (u w : ℝ) (hu : 0<u) (huw : u<w) : metric (d+1) u w < metric d u w;  | [source](../Sources/Range1801_1850.md#n1815) | [log](../Verification/Range1801_1850/N1815.log) | ✓ |
+| 1816 | [TukeyGHSkew](../LeanMathProofs/Range1801_1850/N1816.lean) | reflection (a b g h z : ℝ) (hg : g≠0) : transform a b (-g) h (-z) = 2*a-transform a b g h z; strict_skew (a b g h z : ℝ) (hb : 0<b) (hg : 0<g) (hz : 0<z) : 2*a<transform a b g h z+ | [source](../Sources/Range1801_1850.md#n1816) | [log](../Verification/Range1801_1850/N1816.log) | ✓ |
+| 1821 | [VariogramTwoEnsemble](../LeanMathProofs/Range1801_1850/N1821.lean) | translate (a b c d y z t : ℝ) : score (a+t) (b+t) (c+t) (d+t) (y+t) (z+t)=score a b c d y z; zero_characterization (a b c d y z : ℝ) : score a b c d y z = 0 ↔ (y-z)^2=moment a b c  | [source](../Sources/Range1801_1850.md#n1821) | [log](../Verification/Range1801_1850/N1821.log) | ✓ |
+| 1822 | [RaoStirlingClone](../LeanMathProofs/Range1801_1850/N1822.lean) | split_invariant (x y q r a b c : ℝ) : cloned x y q r a b c=orig (x+y) q r a b c; dissimilarity_form (p q r a b c : ℝ) (h : p+q+r=1) : orig p q r a b c=2*((1-a)*p*q+(1-b)*p*r+(1-c)* | [source](../Sources/Range1801_1850.md#n1822) | [log](../Verification/Range1801_1850/N1822.log) | ✓ |
+| 1823 | [GMSDUniformMismatch](../LeanMathProofs/Range1801_1850/N1823.lean) | variance_exact (s t : ℝ) : variance s t=(s-t)^2/4; gms_gap (a b c : ℝ) (hc : 0<c) : 1-gms a b c=(a-b)^2/(a^2+b^2+c); zero_iff_same_local_score (a b d e c : ℝ) : gmsd2 a b d e c=0 ↔ | [source](../Sources/Range1801_1850.md#n1823) | [log](../Verification/Range1801_1850/N1823.log) | ✓ |
+| 1826 | [XieBeniMembership](../LeanMathProofs/Range1801_1850/N1826.lean) | gap (a b u : ℝ) (ha : 0<a) (hb : 0<b) : objective a b u-objective a b (opt a b)=(a+b)*(u-opt a b)^2; inside (a b : ℝ) (ha : 0<a) (hb : 0<b) : 0<opt a b ∧ opt a b<1; unique_pair (c  | [source](../Sources/Range1801_1850.md#n1826) | [log](../Verification/Range1801_1850/N1826.log) | ✓ |

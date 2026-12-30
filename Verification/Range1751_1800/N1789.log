@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1751_1800.N1789.small_counts' depends on axioms: [propext]
+'LeanMathProofs.Range1751_1800.N1789.last_vertex_partition' depends on axioms: [propext]
+'LeanMathProofs.Range1751_1800.N1789.recurrence_instance' depends on axioms: [propext]
+'LeanMathProofs.Range1751_1800.N1789.actual_avoiding_counts' depends on axioms: [propext]
