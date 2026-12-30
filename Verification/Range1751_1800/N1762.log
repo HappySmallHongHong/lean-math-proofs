@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1751_1800.N1762.graph_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1762.sharp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1762.star_and_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]

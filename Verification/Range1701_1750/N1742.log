@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1701_1750.N1742.neighbor_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1742.row_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1742.domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1742.horizontal_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1742.vertical_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]

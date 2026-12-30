@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1751_1800.N1764.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1764.adjacent_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1764.mode_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

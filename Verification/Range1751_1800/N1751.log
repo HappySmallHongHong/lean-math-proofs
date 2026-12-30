@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1751_1800.N1751.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1751.weighted_log_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1751.optimal_two_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1751.admissible_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

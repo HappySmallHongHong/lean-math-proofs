@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1701_1750.N1722.total_distance' depends on axioms: [propext]
+'LeanMathProofs.Range1701_1750.N1722.fourth_step_large_before' does not depend on any axioms
+'LeanMathProofs.Range1701_1750.N1722.steps_exact' does not depend on any axioms
+'LeanMathProofs.Range1701_1750.N1722.total_paths' does not depend on any axioms
+'LeanMathProofs.Range1701_1750.N1722.expected_distance' depends on axioms: [propext, Classical.choice, Quot.sound]

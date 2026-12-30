@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1751_1800.N1758.source_spacing_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1758.affine_spacings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1758.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

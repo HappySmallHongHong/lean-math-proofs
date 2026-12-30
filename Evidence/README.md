@@ -32,3 +32,10 @@ Third-party source documents remain private; indexed-only formula checks are exp
 - [Direct mathematical-core retrospective audit](Records/R0323.md)
 - [Distinct replacement source correspondence](Records/R0324.md)
 - [Bounded source and semantic screening](Records/R0325.md)
+
+## Current N1707–N1766
+
+- [Contest source and solution correspondence](Records/R0326.md)
+- [Journal source correspondence](Records/R0327.md)
+- [Framework source correspondence](Records/R0328.md)
+- [Current bounded source and mathematical-core screening](Records/R0329.md)

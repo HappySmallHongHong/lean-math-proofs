@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1701_1750.N1748.true_sample_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1748.weight_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1748.sharp_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1748.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

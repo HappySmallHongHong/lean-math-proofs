@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1751_1800.N1763.exact_influence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1763.strict_if' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1763.data_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Numbered directory](../编号目录.md)
 
-## 竞赛与公开题单 / Competition problems (276)
+## 竞赛与公开题单 / Competition problems (286)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -282,8 +282,18 @@
 | 1657 | [CLMC2024Q9ZeroSumGrid](../LeanMathProofs/Range1651_1700/N1657.lean) | L10: theorem grid (a b c d e f g h i : ℤ) (hb : b = -4) (hf : f=2) (r1 : a+b+c=0) (r2 : d+e+f=0) (r3 : g+h+i=0) (c1 : a+d+g=0) (c2 : b+e+h=0) (_c3 : c+f+i=0) (d1 : a+e+i=0) (d2 : c | [source](../Sources/Range1651_1700.md#n1657) | [log](../Verification/Range1651_1700/N1657.log) | ✓ |
 | 1658 | [CLMC2024Q11MobiusIteration](../LeanMathProofs/Range1651_1700/N1658.lean) | L14: theorem period (n : ℕ) : iter (n+3)=iter n; L18: theorem reduce (n : ℕ) : iter (3*n+2)=iter 2; L22: theorem answer : -(5/2:ℚ) < iter 2024 ∧ iter 2024 < -(3/2:ℚ); L26: theorem  | [source](../Sources/Range1651_1700.md#n1658) | [log](../Verification/Range1651_1700/N1658.log) | ✓ |
 | 1659 | [CLMC2024Q12IncreasingFibonacciSequence](../LeanMathProofs/Range1651_1700/N1659.lean) | L14: theorem answer (x y : ℕ) (hx : 0<x) (hxy : x<y) (h : seq x y 6=184) : seq x y 11=2042 | [source](../Sources/Range1651_1700.md#n1659) | [log](../Verification/Range1651_1700/N1659.log) | ✓ |
+| 1707 | [HMMT2026FebAlg1CubicLine](../LeanMathProofs/Range1701_1750/N1707.lean) | L17: theorem third_coordinate (m b x : ℝ) (hx : x ≠ 0) (h6 : m*6+b=6^2+2/6) (h7 : m*7+b=7^2+2/7) (h : m*x+b=x^2+2/x) (h6x : x≠6) (h7x : x≠7) : x= -1/21; L30: theorem attainable : ∃ | [source](../Sources/Range1701_1750.md#n1707) | [log](../Verification/Range1701_1750/N1707.log) | ✓ |
+| 1708 | [HMMT2026FebAlg2SubstringMultiple](../LeanMathProofs/Range1701_1750/N1708.lean) | L18: theorem bounded_candidates (n : ℕ) (hn : n ≤ 420261) (hd : 101 ∣ n) (hs : hasSubstring n) : n=202606 ∨ n=420261; L48: theorem two_smallest : 101 ∣ 202606 ∧ hasSubstring 202606 | [source](../Sources/Range1701_1750.md#n1708) | [log](../Verification/Range1701_1750/N1708.log) | ✓ |
+| 1709 | [HMMT2026FebAlg4ComplexEqualities](../LeanMathProofs/Range1701_1750/N1709.lean) | L17: theorem solve (a b c : ℂ) (hbc : b≠c) (h1 : a^2+a*b+b^2=3*(a+b)) (h2 : a^2+a*c+c^2=3*(a+c)) (h3 : b^2+b*c+c^2=5*(b+c)+1) : a=7/2 | [source](../Sources/Range1701_1750.md#n1709) | [log](../Verification/Range1701_1750/N1709.log) | ✓ |
+| 1710 | [HMMT2026FebAlg8ModularTelescoping](../LeanMathProofs/Range1701_1750/N1710.lean) | L18: theorem solution (a : ℕ → ZMod 397) (h0 : a 0=1) (hrec : ∀ n, a (n+1)*(a n+1)^2=a n) (hfinal : a 2026=9) : (∑ n ∈ Finset.range 2027, a n)=279 | [source](../Sources/Range1701_1750.md#n1710) | [log](../Verification/Range1701_1750/N1710.log) | ✓ |
+| 1715 | [HMMT2025NovGeneral9ComplexReciprocal](../LeanMathProofs/Range1701_1750/N1715.lean) | L17: theorem solve (a b c : ℂ) (hab : a≠b) (hac : a≠c) (hbc : b≠c) (ha : a≠0) (hb : b≠0) (hc : c≠0) (h1 : (10*a+b)*(10*a+c)=a+1/a) (h2 : (10*b+a)*(10*b+c)=b+1/b) (h3 : (10*c+a)*(10 | [source](../Sources/Range1701_1750.md#n1715) | [log](../Verification/Range1701_1750/N1715.log) | ✓ |
+| 1716 | [HMMT2025NovTheme4EarthDigits](../LeanMathProofs/Range1701_1750/N1716.lean) | L17: theorem unique_digits (e a r t h : ℕ) (he : 0<e) (hh : 0<h) (eb : e<10) (ab : a<10) (rb : r<10) (tb : t<10) (hb : h<10) (eqn : (10000*h+1000*a+100*t+10*e+r)+(10000*h+1000*e+10 | [source](../Sources/Range1701_1750.md#n1716) | [log](../Verification/Range1701_1750/N1716.log) | ✓ |
+| 1718 | [HMMT2026FebGuts26Q1HMMTDigits](../LeanMathProofs/Range1701_1750/N1718.lean) | L17: theorem unique_digits (h m t : ℕ) (hpos : 0<h) (hb : h<10) (mb : m<10) (tb : t<10) (he : 1000*h+110*m+t = (100*h+10*t+m)*(10*h+t)) : h=1 ∧ m=0 ∧ t=0; L27: theorem witness : 10 | [source](../Sources/Range1701_1750.md#n1718) | [log](../Verification/Range1701_1750/N1718.log) | ✓ |
+| 1720 | [HMMT2026FebGuts26Q4BilinearMinimum](../LeanMathProofs/Range1701_1750/N1720.lean) | L17: theorem lower (a b c d : ℤ) (ha:0≤a) (hb:0≤b) (hc:0≤c) (hd:0≤d) (h1 : a*b+c*d=31) (h2 : a*c+b*d=29) : 17≤a+b+c+d; L42: theorem attain : ∃ a b c d : ℤ, 0≤a ∧ 0≤b ∧ 0≤c ∧ 0≤d ∧  | [source](../Sources/Range1701_1750.md#n1720) | [log](../Verification/Range1701_1750/N1720.log) | ✓ |
+| 1724 | [HMMT2025NovGuts25Q22ComplexCubic](../LeanMathProofs/Range1701_1750/N1724.lean) | L17: theorem solve (a b c : ℂ) (hab : a≠b) (hac : a≠c) (hbc : b≠c) (h1 : a^3-4*a^2+5*b*c=67) (h2 : b^3-4*b^2+5*a*c=67) (h3 : c^3-4*c^2+5*a*b=67) : a*b*c=42 | [source](../Sources/Range1701_1750.md#n1724) | [log](../Verification/Range1701_1750/N1724.log) | ✓ |
+| 1726 | [HMMT2025NovGuts25Q27ResidueRecurrence](../LeanMathProofs/Range1701_1750/N1726.lean) | L20: theorem seq_cast (a : ℕ → ℤ) (h0 : a 0=2) (hr : ∀ n, a (n+1)=a n^7-a n+1) : ∀ n, (a n : ZMod 343)=residue n; L26: theorem residue_period : ∀ n, residue (n+15)=residue (n+1); L | [source](../Sources/Range1701_1750.md#n1726) | [log](../Verification/Range1701_1750/N1726.log) | ✓ |
 
-## 期刊与论文命题 / Journal propositions (106)
+## 期刊与论文命题 / Journal propositions (107)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -393,3 +403,4 @@
 | 1421 | [B25JournalSchwabTheorem5a](../LeanMathProofs/Range1401_1450/N1421.lean) | Both identities of Theorem 5(a), odd and even weighted Lucas sums. | [source](../Sources/Range1401_1450.md#n1421) | [log](../Verification/Range1401_1450/N1421.log) | ✓ |
 | 1422 | [B25JournalShakovLemma5](../LeanMathProofs/Range1401_1450/N1422.lean) | Full integer pair tree invariant under exact printed edges; positive first component, nonnegative second, divisibility. | [source](../Sources/Range1401_1450.md#n1422) | [log](../Verification/Range1401_1450/N1422.log) | ✓ |
 | 1620 | [MunagiPowerTwoFactorEncoding](../LeanMathProofs/Range1601_1650/N1620.lean) | Power-of-two ordered-factor exponent encoding: product and exact multiplicity of factor 2. Pre-enumeration identity, not source full binomial count. | [source](../Sources/Range1601_1650.md#n1620) | [log](../Verification/Range1601_1650/N1620.log) | ✓ |
+| 1731 | [KulogluPellNarayanaStatePeriods](../LeanMathProofs/Range1701_1750/N1731.lean) | Exact companion-state recurrence s=(x,y,z)→(y,z,(x+2z) mod m), starting (0,1,1). Least return periods mod2,3,4,6 certified by bounded kernel check plus no-earlier return and orbit  | [source](../Sources/Range1701_1750.md#n1731) | [log](../Verification/Range1701_1750/N1731.log) | ✓ |

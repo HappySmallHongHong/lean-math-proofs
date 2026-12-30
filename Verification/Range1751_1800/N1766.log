@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1751_1800.N1766.mirror' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1766.pair_score_sum' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1766.total_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1766.split_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1766.nondegenerate_witness' depends on axioms: [propext, Quot.sound]

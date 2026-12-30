@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1701_1750.N1733.same_class_left' depends on axioms: [propext]
+'LeanMathProofs.Range1701_1750.N1733.same_class_right' depends on axioms: [propext]
+'LeanMathProofs.Range1701_1750.N1733.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1733.nontrivial' depends on axioms: [propext]

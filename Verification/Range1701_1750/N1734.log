@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1701_1750.N1734.decode' depends on axioms: [propext]
+'LeanMathProofs.Range1701_1750.N1734.encode' depends on axioms: [propext]
+'LeanMathProofs.Range1701_1750.N1734.proper_iff' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1734.endpoint' depends on axioms: [propext]
+'LeanMathProofs.Range1701_1750.N1734.zero_endpoint' depends on axioms: [propext]
+'LeanMathProofs.Range1701_1750.N1734.nontrivial' depends on axioms: [propext, Quot.sound]

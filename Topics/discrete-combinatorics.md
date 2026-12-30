@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Numbered directory](../编号目录.md)
 
-## 竞赛与公开题单 / Competition problems (88)
+## 竞赛与公开题单 / Competition problems (91)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -94,8 +94,11 @@
 | 1655 | [CLMC2025C4DiverseStrings](../LeanMathProofs/Range1651_1700/N1655.lean) | L18: theorem count : ((strings 9).filter valid).length=21; L21: theorem complete (n : ℕ) (xs : List Bool) : xs ∈ strings n ↔ xs.length=n; L29: theorem unique (n : ℕ) : (strings n). | [source](../Sources/Range1651_1700.md#n1655) | [log](../Verification/Range1651_1700/N1655.log) | ✓ |
 | 1661 | [CJMC2025C4DigitProductCount](../LeanMathProofs/Range1651_1700/N1661.lean) | L14: theorem count : ((Finset.Icc 100 999).filter qualifies).card=52 | [source](../Sources/Range1651_1700.md#n1661) | [log](../Verification/Range1651_1700/N1661.log) | ✓ |
 | 1662 | [CJMC2026C4FriendlessCardArrangements](../LeanMathProofs/Range1651_1700/N1662.lean) | L14: theorem count : (allCards.permutations'.filter good).length=240; L16: theorem enumeration (xs : List ℕ) : xs ∈ allCards.permutations' ↔ xs.Perm allCards; L17: theorem unique : | [source](../Sources/Range1651_1700.md#n1662) | [log](../Verification/Range1651_1700/N1662.log) | ✓ |
+| 1714 | [HMMT2025NovGeneral3Overlays](../LeanMathProofs/Range1701_1750/N1714.lean) | L20: theorem row_column (f : Layout) (i j : Fin 3) (k : Fin 4) : (∃! c, containsLabel f i c k) ∧ (∃! r, containsLabel f r j k); L44: theorem grid_recovers (C : Fin 3 → Fin 3 → Fin  | [source](../Sources/Range1701_1750.md#n1714) | [log](../Verification/Range1701_1750/N1714.log) | ✓ |
+| 1717 | [HMMT2025NovTheme5SUNSSubsequence](../LeanMathProofs/Range1701_1750/N1717.lean) | L23: theorem block_order_iff (a b c d : ℕ) : (3*a < 3*b+1 ∧ 3*b+1 < 3*c+2 ∧ 3*c+2 < 3*d) ↔ a≤b ∧ b≤c ∧ c<d; L26: theorem count : (selections.filter valid).length=495 | [source](../Sources/Range1701_1750.md#n1717) | [log](../Verification/Range1701_1750/N1717.log) | ✓ |
+| 1719 | [HMMT2026FebGuts26Q2OuterGrid](../LeanMathProofs/Range1701_1750/N1719.lean) | L19: theorem missing (x y : ℕ) (hx:x<3) (hy:y<3) (hne:x≠y) : ∃! z : ℕ, z<3 ∧ z≠x ∧ z≠y; L25: theorem count : (corners.filter valid).length=18 | [source](../Sources/Range1701_1750.md#n1719) | [log](../Verification/Range1701_1750/N1719.log) | ✓ |
 
-## 期刊与论文命题 / Journal propositions (182)
+## 期刊与论文命题 / Journal propositions (195)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -281,8 +284,21 @@
 | 1679 | [GubanyiLeafReattachmentIsomorphism](../LeanMathProofs/Range1651_1700/N1679.lean) | Tree leaf with unique neighbor and isolated external star root: swapping leaf and root is exact adjacency equivalence of reattached relation. Explicit ambient graph relation; secon | [source](../Sources/Range1651_1700.md#n1679) | [log](../Verification/Range1651_1700/N1679.log) | ✓ |
 | 1681 | [BarghiIndependentPairRearrangements](../LeanMathProofs/Range1651_1700/N1681.lean) | n independent paired vertices each swap/stay, exact finite permutation-family cardinal 2^n and all-pairs swapped witness. Pairwise independent model explicit, no count for other gr | [source](../Sources/Range1651_1700.md#n1681) | [log](../Verification/Range1651_1700/N1681.log) | ✓ |
 | 1682 | [BoncompagniCombLatticeCount](../LeanMathProofs/Range1651_1700/N1682.lean) | Comb integer lattice model at bound k: nondecreasing x in 0..k, dependent independent y_i bounded by x_i. Exact Sigma/Pi finite cardinal equals weighted complete-homogeneous sum, r | [source](../Sources/Range1651_1700.md#n1682) | [log](../Verification/Range1651_1700/N1682.log) | ✓ |
+| 1728 | [ShiuSuperGracefulLabelExtremes](../LeanMathProofs/Range1701_1750/N1728.lean) | For source total range and endpoint absolute-difference edge labels, no top-k label can occur on an edge, every covered top label is a vertex label, and vertices from the top k or  | [source](../Sources/Range1701_1750.md#n1728) | [log](../Verification/Range1701_1750/N1728.log) | ✓ |
+| 1730 | [KathiresanSquareDifferenceTriangle](../LeanMathProofs/Range1701_1750/N1730.lean) | Exact square-difference graph on 1..n has triangle iff n≥26. Arithmetic encoding ordered vertices with all three positive square differences; r≤4 contradictions and 1,10,26 witness | [source](../Sources/Range1701_1750.md#n1730) | [log](../Verification/Range1701_1750/N1730.log) | ✓ |
+| 1732 | [DossouAttachmentCountImprovement](../LeanMathProofs/Range1701_1750/N1732.lean) | Exact two source count-difference formulas imply strict improvement on at least one side under positive rooted counts, as a conditional count identity. Explicit finite induced conn | [source](../Sources/Range1701_1750.md#n1732) | [log](../Verification/Range1701_1750/N1732.log) | ✓ |
+| 1735 | [DekhtiarBackwardEdgeRestriction](../LeanMathProofs/Range1701_1750/N1735.lean) | Backward edge-preserving preimage-of-each-target-edge exactly two endpoints, plus homomorphism and loopless target imply active-vertex equivalence, active restriction injectivity/s | [source](../Sources/Range1701_1750.md#n1735) | [log](../Verification/Range1701_1750/N1735.log) | ✓ |
+| 1738 | [HajeSignedRomanLadderSmall](../LeanMathProofs/Range1701_1750/N1738.lean) | Exact finite 2×2 and 2×3 ladder assignments over {-1,1,2}, closed-neighborhood total≥1 and each -1 adjacent 2; all 81/729 ternary codes split into nine-item blocks, weight≥3 and at | [source](../Sources/Range1701_1750.md#n1738) | [log](../Verification/Range1701_1750/N1738.log) | ✓ |
+| 1739 | [DaagaDirectedSourceSinkStarCounts](../LeanMathProofs/Range1701_1750/N1739.lean) | Rooted directed source/sink stars with r leaves are encoded by neighbor subsets of size r; unique root+leaf decoding when nonempty, cardinal sum of binomial coefficients, orientati | [source](../Sources/Range1701_1750.md#n1739) | [log](../Verification/Range1701_1750/N1739.log) | ✓ |
+| 1740 | [ChangatBookGraphCenters](../LeanMathProofs/Range1701_1750/N1740.lean) | Explicit book-square graph distance table with arbitrary number of pages: two-profile radius minimum1 and exact center sets {u,y_i} for v,x_i and singleton u for two distinct x_i,x | [source](../Sources/Range1701_1750.md#n1740) | [log](../Verification/Range1701_1750/N1740.log) | ✓ |
+| 1741 | [CichaczTotalBalancedAntimagic](../LeanMathProofs/Range1701_1750/N1741.lean) | Regular graph distinct vertex weights in source interval imply cardinal≤k². Explicit complete-graph label encoding, all K2 k1 and K3 k2 assignments impossible, K4 k3 actual witness | [source](../Sources/Range1701_1750.md#n1741) | [log](../Verification/Range1701_1750/N1741.log) | ✓ |
+| 1742 | [OsbornProperCylinderDomination](../LeanMathProofs/Range1701_1750/N1742.lean) | All even cycle lengths n≥4 and path rows m≥3: alternating full/sparse rows exactly count selected horizontal modulo and vertical neighbor weights, positive and unequal on every hor | [source](../Sources/Range1701_1750.md#n1742) | [log](../Verification/Range1701_1750/N1742.log) | ✓ |
+| 1743 | [GadouleauTrapspaceComparison](../LeanMathProofs/Range1701_1750/N1743.lean) | Coordinate-cube trap intersection containing state x itself is trap and nests for y in hull. Pointwise-between comparison of dynamics implies hull inclusion; additionally g(y)∈hull | [source](../Sources/Range1701_1750.md#n1743) | [log](../Verification/Range1701_1750/N1743.log) | ✓ |
+| 1744 | [ManesCriticalValleyWordBijection](../LeanMathProofs/Range1701_1750/N1744.lean) | Source Q0 ternary words starting u or p with odd p multiplicity: every arbitrary tail has unique leading letter selected by parity, inverse tail recovery, length shift and 3^n fini | [source](../Sources/Range1701_1750.md#n1744) | [log](../Verification/Range1701_1750/N1744.log) | ✓ |
+| 1745 | [OgandzhanyantsStarterProjection](../LeanMathProofs/Range1701_1750/N1745.lean) | Exact mod-m residue fibers among nonzero residues 1..3m−1 have two at zero and three at each nonzero r<m, source strong-starter projected endpoint multiplicity step. Does not prove | [source](../Sources/Range1701_1750.md#n1745) | [log](../Verification/Range1701_1750/N1745.log) | ✓ |
+| 1746 | [FolsterReachableConnectFourCounts](../LeanMathProofs/Range1701_1750/N1746.lean) | Actual alternating red/yellow gravity state transition without victory stop, complete finite deduplicated reachable boards. Exact full-column T(4,3)=18,T(4,4)=6,T(3,2)=6 matches so | [source](../Sources/Range1701_1750.md#n1746) | [log](../Verification/Range1701_1750/N1746.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (60)
+## 专门公理体系专题 / Axiomatic studies (63)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -346,6 +362,9 @@
 | 1429 | [FertinStarColoringCycle](../LeanMathProofs/Range1401_1450/N1429.lean) | Finite 5-cycle with cyclic consecutive paths, proper edge-neighbor constraints, and no alternating 2-color 4-vertex path. No 3-color assignment, explicit 4-color coloring. No gener | [source](../Sources/Range1401_1450.md#n1429) | [log](../Verification/Range1401_1450/N1429.log) | ✓ |
 | 1434 | [IntervalEdgeCycle](../LeanMathProofs/Range1401_1450/N1434.lean) | On degree-2 cyclic ordered edges adjacent incident colors differ exactly one. Parity alternates, any closed cycle length is even; positive colors 1,2 alternate. This is a necessary | [source](../Sources/Range1401_1450.md#n1434) | [log](../Verification/Range1401_1450/N1434.log) | ✓ |
 | 1440 | [QiLaplacianCentrality](../LeanMathProofs/Range1401_1450/N1440.lean) | Undirected weighted 3-vertex path with positive edge weights a,b. Energy degree-square sum plus twice edge-weight squares; deleting left/right leaves a single edge energy 4b²/4a²,  | [source](../Sources/Range1401_1450.md#n1440) | [log](../Verification/Range1401_1450/N1440.log) | ✓ |
+| 1754 | [BurtTwoAlterConstraint](../LeanMathProofs/Range1751_1800/N1754.lean) | strict_indirect (x y z : ℝ) (hx : 0<x) (hy : 0<y) (hz : 0<z) : (directA x y)^2+(directB x y)^2<constraint x y z; triangle_witness : constraint 1 1 1=9/8 ∧ 1<constraint 1 1 1 ∧ cons | [source](../Sources/Range1751_1800.md#n1754) | [log](../Verification/Range1751_1800/N1754.log) | ✓ |
+| 1755 | [BarratWeightedEgoThree](../LeanMathProofs/Range1751_1800/N1755.lean) | source_reduction (a b c : ℝ) : sourceOrdered a b c=weighted a b c; dangling_weight (a b c d : ℝ) (ha : 0<a) (hb : 0<b) (hc : 0<c) (hd : c<d) : weighted a b d<weighted a b c ∧ weigh | [source](../Sources/Range1751_1800.md#n1755) | [log](../Verification/Range1751_1800/N1755.log) | ✓ |
+| 1762 | [FreemanDegreeCentralization](../LeanMathProofs/Range1751_1800/N1762.lean) | sharp_bound {ι : Type*} (s : Finset ι) (D : ℝ) (deg : ι → ℝ) (hn : 2<(s.card:ℝ)) (hmax : ∀ i∈s,deg i≤D) (hD : D≤(s.card:ℝ)-1) (handshake : 2*D≤∑ i∈s,deg i) : 0≤central s D deg ∧ ce | [source](../Sources/Range1751_1800.md#n1762) | [log](../Verification/Range1751_1800/N1762.log) | ✓ |
 
 ## 复查补位 / Screening replacements (2)
 

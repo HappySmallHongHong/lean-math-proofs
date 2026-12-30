@@ -1,0 +1,8 @@
+'LeanMathProofs.Corrections.C0064.printed_coefficient_four' depends on axioms: [propext]
+'LeanMathProofs.Corrections.C0064.block_exact' depends on axioms: [propext]
+'LeanMathProofs.Corrections.C0064.all_masks_exact' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Corrections.C0064.five_factors' depends on axioms: [propext]
+'LeanMathProofs.Corrections.C0064.supports_five' depends on axioms: [propext]
+'LeanMathProofs.Corrections.C0064.distinct_sets' depends on axioms: [propext]
+'LeanMathProofs.Corrections.C0064.exact_supports' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Corrections.C0064.duplicated_full_set' depends on axioms: [propext]

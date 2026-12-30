@@ -4,7 +4,7 @@ The public project now has one unique continuous number per main source; the ran
 
 - Number 1: LeanMathProofs/Range0001_0050/N0001.lean, namespace LeanMathProofs.Range0001_0050.N0001.
 - Number 1498: LeanMathProofs/Range1451_1500/N1498.lean, namespace LeanMathProofs.Range1451_1500.N1498.
-- Standalone correction proof identifiers C0001–C0062 and auxiliary Q0001 are separate from main numbering and never increase the main count.
+- Standalone correction proof identifiers C0001–C0064 and auxiliary Q0001 are separate from main numbering and never increase the main count.
 
 The migration modified file paths, namespace identifiers, explicitly known internal imports and qualified references, and two prose-comment cross-references. It did not change mathematical expressions, assumptions, original proof tactics or source-specific count policy. Namespace names that were previously reused are now unique. A reversible private mapping was checked against all 1,585 original source files and the aggregate: exact inverse replay reconstructed all original bytes.
 

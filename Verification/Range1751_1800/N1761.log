@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1751_1800.N1761.mean_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1761.variance_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1761.ratio_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1761.affine_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1761.nonzero_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

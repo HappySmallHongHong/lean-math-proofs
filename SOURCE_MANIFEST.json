@@ -17068,6 +17068,606 @@
     "dependencies": []
   },
   {
+    "kind": "main",
+    "number": 1707,
+    "key": "N1707",
+    "display_name": "HMMT2026FebAlg1CubicLine",
+    "new_path": "LeanMathProofs/Range1701_1750/N1707.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1707",
+    "new_sha": "a81bd363218a64e2b2089b5910cbbd4aef3472ffc101c3774611efdc6f477153",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1708,
+    "key": "N1708",
+    "display_name": "HMMT2026FebAlg2SubstringMultiple",
+    "new_path": "LeanMathProofs/Range1701_1750/N1708.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1708",
+    "new_sha": "7ba3d3f2967c93564faa8559e15dbb04e0fa5b7be123580cb79776c3872aabca",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1709,
+    "key": "N1709",
+    "display_name": "HMMT2026FebAlg4ComplexEqualities",
+    "new_path": "LeanMathProofs/Range1701_1750/N1709.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1709",
+    "new_sha": "0d94c2e33c383c7242b7e3475e19a458adf14b00d48decdb595e96f7238221f3",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1710,
+    "key": "N1710",
+    "display_name": "HMMT2026FebAlg8ModularTelescoping",
+    "new_path": "LeanMathProofs/Range1701_1750/N1710.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1710",
+    "new_sha": "214dcdb177e9330e64c865d8c81a04e41700b2cbb1804b9ef061ec380fa02262",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1711,
+    "key": "N1711",
+    "display_name": "HMMT2026FebComb1Topics",
+    "new_path": "LeanMathProofs/Range1701_1750/N1711.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1711",
+    "new_sha": "83b97b7d92355333445d25cb9d4c5ef32de51e0328279a3ee20acf769898b5b6",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1712,
+    "key": "N1712",
+    "display_name": "HMMT2026FebComb2DisappearingFaces",
+    "new_path": "LeanMathProofs/Range1701_1750/N1712.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1712",
+    "new_sha": "72a41b47f6bac59d8bab43f28a6636d53937a3e574998a2efbcdbf68d1d7aace",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1713,
+    "key": "N1713",
+    "display_name": "HMMT2026FebComb4MarkedFragment",
+    "new_path": "LeanMathProofs/Range1701_1750/N1713.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1713",
+    "new_sha": "d8f74a0fed3225232c3e283c451afd265883daa2075d9ffd5bf00be9dadfa579",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1714,
+    "key": "N1714",
+    "display_name": "HMMT2025NovGeneral3Overlays",
+    "new_path": "LeanMathProofs/Range1701_1750/N1714.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1714",
+    "new_sha": "9b542c8ab4215c8c408c2c8b5706106aa14059fccbf373e37bc15cffbe446b2f",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1715,
+    "key": "N1715",
+    "display_name": "HMMT2025NovGeneral9ComplexReciprocal",
+    "new_path": "LeanMathProofs/Range1701_1750/N1715.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1715",
+    "new_sha": "ff6a701a608ec5ccc518f12a8926cf3da5ad52a3619af7183533cdf3b8f69e0c",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1716,
+    "key": "N1716",
+    "display_name": "HMMT2025NovTheme4EarthDigits",
+    "new_path": "LeanMathProofs/Range1701_1750/N1716.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1716",
+    "new_sha": "7ce3971a03dc66a11892565791559154c8f8fbbf529bf607ba8583035d4de580",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1717,
+    "key": "N1717",
+    "display_name": "HMMT2025NovTheme5SUNSSubsequence",
+    "new_path": "LeanMathProofs/Range1701_1750/N1717.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1717",
+    "new_sha": "c69b3d363cdccda901b716646ff774caa843fa9ae1ae69e01ce24ad061081ec3",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1718,
+    "key": "N1718",
+    "display_name": "HMMT2026FebGuts26Q1HMMTDigits",
+    "new_path": "LeanMathProofs/Range1701_1750/N1718.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1718",
+    "new_sha": "4ae1e5159cc8648cd30a03e1c341207d0f45bb9debed2ef67e78ca444b3975df",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1719,
+    "key": "N1719",
+    "display_name": "HMMT2026FebGuts26Q2OuterGrid",
+    "new_path": "LeanMathProofs/Range1701_1750/N1719.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1719",
+    "new_sha": "52d386b0702748f87febd8bddf7bc0ccb02f72af224f1f0ab027214caa9d0f34",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1720,
+    "key": "N1720",
+    "display_name": "HMMT2026FebGuts26Q4BilinearMinimum",
+    "new_path": "LeanMathProofs/Range1701_1750/N1720.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1720",
+    "new_sha": "6a0bca91373b0293fe4dc4cfe39079de7f70eef699af4cf236ae633ceb6a53f7",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1721,
+    "key": "N1721",
+    "display_name": "HMMT2026FebGuts26Q12LogCycle",
+    "new_path": "LeanMathProofs/Range1701_1750/N1721.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1721",
+    "new_sha": "a9d1f6726219a7b2047e14f1414e3d5f9e10a3b3c9df1b4a831a9f3bb2948900",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1722,
+    "key": "N1722",
+    "display_name": "HMMT2026FebGuts26Q26FibWalk",
+    "new_path": "LeanMathProofs/Range1701_1750/N1722.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1722",
+    "new_sha": "c737cc144a2178a1b34b61240d4e2afb058d56a748d243bd7ad4c1a7a61257ae",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1723,
+    "key": "N1723",
+    "display_name": "HMMT2025NovGuts25Q11RectangleFlips",
+    "new_path": "LeanMathProofs/Range1701_1750/N1723.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1723",
+    "new_sha": "66f64d7b60489ca62c142798929c163ddbf2eb27c57fb254e2d273cc89e8f673",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1724,
+    "key": "N1724",
+    "display_name": "HMMT2025NovGuts25Q22ComplexCubic",
+    "new_path": "LeanMathProofs/Range1701_1750/N1724.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1724",
+    "new_sha": "f191b3995a2c8b1c5865d2f5928edb690c289af00d9fd216d99937617a0742b6",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1725,
+    "key": "N1725",
+    "display_name": "HMMT2025NovGuts25Q23MarbleTurns",
+    "new_path": "LeanMathProofs/Range1701_1750/N1725.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1725",
+    "new_sha": "ab21515ea6b7f6ac831ebe5ec23dc90cd41e6686084038c482ddf94ad68ca54b",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1726,
+    "key": "N1726",
+    "display_name": "HMMT2025NovGuts25Q27ResidueRecurrence",
+    "new_path": "LeanMathProofs/Range1701_1750/N1726.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1726",
+    "new_sha": "13e97627789b7652e2b7c27489407fd40af590de0b703d22c3085c174ae29677",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1727,
+    "key": "N1727",
+    "display_name": "GuRepunitGeneratorMinimality",
+    "new_path": "LeanMathProofs/Range1701_1750/N1727.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1727",
+    "new_sha": "4522d8ebf0e598d57c06a8dec0c4c9197472d95846e5c895ce33d74462c85109",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1728,
+    "key": "N1728",
+    "display_name": "ShiuSuperGracefulLabelExtremes",
+    "new_path": "LeanMathProofs/Range1701_1750/N1728.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1728",
+    "new_sha": "7575437f87b1121207802087565dee707f18f68e338fd7bf90b5fc1c77be24db",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1729,
+    "key": "N1729",
+    "display_name": "AliabadiVerticalDigitCancellation",
+    "new_path": "LeanMathProofs/Range1701_1750/N1729.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1729",
+    "new_sha": "c0b76b2f7c7b948cddf0abd11449d0f713e06290d70fb602e5b0600b2119580f",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1730,
+    "key": "N1730",
+    "display_name": "KathiresanSquareDifferenceTriangle",
+    "new_path": "LeanMathProofs/Range1701_1750/N1730.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1730",
+    "new_sha": "33f78c7249337dba2ad7e18c927bdad3e1fae7b3523d87e2b22213fb469eb011",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1731,
+    "key": "N1731",
+    "display_name": "KulogluPellNarayanaStatePeriods",
+    "new_path": "LeanMathProofs/Range1701_1750/N1731.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1731",
+    "new_sha": "a322465e6d0658351ae361c83b3c694ab8cf72fa8ae37ee38bd7e9dc0c50d5b1",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1732,
+    "key": "N1732",
+    "display_name": "DossouAttachmentCountImprovement",
+    "new_path": "LeanMathProofs/Range1701_1750/N1732.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1732",
+    "new_sha": "822297d06f929214e3503935b5a1395d17a0ae547ad2c3cffcf6ff7b8b78cc74",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1733,
+    "key": "N1733",
+    "display_name": "KushwahUnitGraphBipartition",
+    "new_path": "LeanMathProofs/Range1701_1750/N1733.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1733",
+    "new_sha": "ad55c933988e6b52992441d74d16b88bd643d56240ff810ec1118fdc5649e3e1",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1734,
+    "key": "N1734",
+    "display_name": "EgeciogluGroupCompositionColoring",
+    "new_path": "LeanMathProofs/Range1701_1750/N1734.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1734",
+    "new_sha": "ecc1b16d6f45e947f16b85b3bcdd9909e490822ab91fc54c22c71af65cfd8843",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1735,
+    "key": "N1735",
+    "display_name": "DekhtiarBackwardEdgeRestriction",
+    "new_path": "LeanMathProofs/Range1701_1750/N1735.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1735",
+    "new_sha": "fa0d231035e162893cc6d91b416996d302c9853ce64d943a95f1e334b990179a",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1736,
+    "key": "N1736",
+    "display_name": "AllaganPrismCassiniQuartics",
+    "new_path": "LeanMathProofs/Range1701_1750/N1736.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1736",
+    "new_sha": "e3f315397f12aa801143ba77e744f3ee8ecc999f40521c98c3acf43f68d928f0",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1737,
+    "key": "N1737",
+    "display_name": "BaginskiDoubleCompleteMapping243",
+    "new_path": "LeanMathProofs/Range1701_1750/N1737.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1737",
+    "new_sha": "9ead38042384246733d77e9bb2f6198d2f80e98115977b152f65065624d51d06",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1738,
+    "key": "N1738",
+    "display_name": "HajeSignedRomanLadderSmall",
+    "new_path": "LeanMathProofs/Range1701_1750/N1738.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1738",
+    "new_sha": "2273b1c920041d9ff0517d23838e53c3cf4bac7dfdfd9338a7d2bcab0dad522b",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1739,
+    "key": "N1739",
+    "display_name": "DaagaDirectedSourceSinkStarCounts",
+    "new_path": "LeanMathProofs/Range1701_1750/N1739.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1739",
+    "new_sha": "a26e986a515c919cd5f9c34dbb2dcb70e447c772f2a1223053310edda9a308d8",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1740,
+    "key": "N1740",
+    "display_name": "ChangatBookGraphCenters",
+    "new_path": "LeanMathProofs/Range1701_1750/N1740.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1740",
+    "new_sha": "c239583cfdb2003e30dbd92b26c4b35bdfb8347049f5ffb0302d8aebe36e0f64",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1741,
+    "key": "N1741",
+    "display_name": "CichaczTotalBalancedAntimagic",
+    "new_path": "LeanMathProofs/Range1701_1750/N1741.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1741",
+    "new_sha": "924d8b3f9c786658f279293b442a6c22ba10720b254c2270fc823e36f95eee1a",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1742,
+    "key": "N1742",
+    "display_name": "OsbornProperCylinderDomination",
+    "new_path": "LeanMathProofs/Range1701_1750/N1742.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1742",
+    "new_sha": "91d1a2b539917ebd4f84a16cf6ebb35643816bfb0182a15286d4ecd810a5296d",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1743,
+    "key": "N1743",
+    "display_name": "GadouleauTrapspaceComparison",
+    "new_path": "LeanMathProofs/Range1701_1750/N1743.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1743",
+    "new_sha": "e97570d14e8e3ab01a665696a94c6de4b6761ed9ffc437b04b2caff6f2b8f44d",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1744,
+    "key": "N1744",
+    "display_name": "ManesCriticalValleyWordBijection",
+    "new_path": "LeanMathProofs/Range1701_1750/N1744.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1744",
+    "new_sha": "ad055d45ad2bdbbfe5b44fbbbe2305129eaf6917220ae38f491017a060a1928a",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1745,
+    "key": "N1745",
+    "display_name": "OgandzhanyantsStarterProjection",
+    "new_path": "LeanMathProofs/Range1701_1750/N1745.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1745",
+    "new_sha": "cf9c500f98471028d3c80b74341c230a6ab3654249881816c4bde99174279b76",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1746,
+    "key": "N1746",
+    "display_name": "FolsterReachableConnectFourCounts",
+    "new_path": "LeanMathProofs/Range1701_1750/N1746.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1746",
+    "new_sha": "616583e46b70f2ffedd1c669b16080e0b6c9edc7a395fd9bbc9c39f84f616bc2",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1747,
+    "key": "N1747",
+    "display_name": "KPSSCenteredThree",
+    "new_path": "LeanMathProofs/Range1701_1750/N1747.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1747",
+    "new_sha": "475d4ddaf83405f50f249197b17d9f87fb8a634f2e4e237c8b8b13812902ece5",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1748,
+    "key": "N1748",
+    "display_name": "LjungBoxTwoLag",
+    "new_path": "LeanMathProofs/Range1701_1750/N1748.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1748",
+    "new_sha": "de7fd34c7206e3df361346b727fa3bac6376994a0abf9d2b2a3bb0722d750bb5",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1749,
+    "key": "N1749",
+    "display_name": "BDSVarianceTwo",
+    "new_path": "LeanMathProofs/Range1701_1750/N1749.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1749",
+    "new_sha": "0f482238674be8475edc6ce2c16940d8af6b1aae676524beccf0f563a3980282",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1750,
+    "key": "N1750",
+    "display_name": "MardiaMahalanobisTwo",
+    "new_path": "LeanMathProofs/Range1701_1750/N1750.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1750",
+    "new_sha": "3e80f190052b41af16d3de008b97a833dadcc3aecb8ea60b77d748103ce0a7ac",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1751,
+    "key": "N1751",
+    "display_name": "AndersonDarlingTwo",
+    "new_path": "LeanMathProofs/Range1751_1800/N1751.lean",
+    "new_ns": "LeanMathProofs.Range1751_1800.N1751",
+    "new_sha": "347f263ed3a7b16e2bbc4b94d160878740890a954591d6203bbdfe5de934dde1",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1752,
+    "key": "N1752",
+    "display_name": "DunnSmythThreeBin",
+    "new_path": "LeanMathProofs/Range1751_1800/N1752.lean",
+    "new_ns": "LeanMathProofs.Range1751_1800.N1752",
+    "new_sha": "8580831e0869ece71615604b313f08544f8517eab95e79fd66291f1858da561e",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1753,
+    "key": "N1753",
+    "display_name": "FlemingHarringtonCrossing",
+    "new_path": "LeanMathProofs/Range1751_1800/N1753.lean",
+    "new_ns": "LeanMathProofs.Range1751_1800.N1753",
+    "new_sha": "bbe00d70cf5c69e2718b3b36bf5048b4ae4864b84d25e869b518473f0b3ff192",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1754,
+    "key": "N1754",
+    "display_name": "BurtTwoAlterConstraint",
+    "new_path": "LeanMathProofs/Range1751_1800/N1754.lean",
+    "new_ns": "LeanMathProofs.Range1751_1800.N1754",
+    "new_sha": "c9dfcc0238a1965001fa535ab53a73dbaffa98744fe229ab7fcd240f74612c24",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1755,
+    "key": "N1755",
+    "display_name": "BarratWeightedEgoThree",
+    "new_path": "LeanMathProofs/Range1751_1800/N1755.lean",
+    "new_ns": "LeanMathProofs.Range1751_1800.N1755",
+    "new_sha": "714320327e713defcc4bd4b59ae402e5bd93a86e2136d86abca2c711aeddbd96",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1756,
+    "key": "N1756",
+    "display_name": "ClercConstrictionFactor",
+    "new_path": "LeanMathProofs/Range1751_1800/N1756.lean",
+    "new_ns": "LeanMathProofs.Range1751_1800.N1756",
+    "new_sha": "7e32a672a77838ebde80c8ad7bef7634bc823246f644849e532b566ace99a59f",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1757,
+    "key": "N1757",
+    "display_name": "RogersSatchellRange",
+    "new_path": "LeanMathProofs/Range1751_1800/N1757.lean",
+    "new_ns": "LeanMathProofs.Range1751_1800.N1757",
+    "new_sha": "db5aaa224b674431e08371a65b0914f641b6d5945428dc92b812e9f31add62cf",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1758,
+    "key": "N1758",
+    "display_name": "VasicekSpacingAffine",
+    "new_path": "LeanMathProofs/Range1751_1800/N1758.lean",
+    "new_ns": "LeanMathProofs.Range1751_1800.N1758",
+    "new_sha": "52508c13bc255bbba84a1a83b1c4e4958dd47b1c1ce0e6acc12f06bf5044a335",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1759,
+    "key": "N1759",
+    "display_name": "KleinbergBurstCost",
+    "new_path": "LeanMathProofs/Range1751_1800/N1759.lean",
+    "new_ns": "LeanMathProofs.Range1751_1800.N1759",
+    "new_sha": "02d431260b09ae4126c2fed4561f2789a50072de0966a62236721773b20e35a5",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1760,
+    "key": "N1760",
+    "display_name": "CovarianceIntersectionScalar",
+    "new_path": "LeanMathProofs/Range1751_1800/N1760.lean",
+    "new_ns": "LeanMathProofs.Range1751_1800.N1760",
+    "new_sha": "cca19f7e2c0f964393119f8b44310a549f9e6699649768cf3b62e5eb77a5128c",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1761,
+    "key": "N1761",
+    "display_name": "EppsPulleyAffineThree",
+    "new_path": "LeanMathProofs/Range1751_1800/N1761.lean",
+    "new_ns": "LeanMathProofs.Range1751_1800.N1761",
+    "new_sha": "eacb051b8da7e4621b5a77b86d543bdb22adae2ef2126ceb0366ca75677b913b",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1762,
+    "key": "N1762",
+    "display_name": "FreemanDegreeCentralization",
+    "new_path": "LeanMathProofs/Range1751_1800/N1762.lean",
+    "new_ns": "LeanMathProofs.Range1751_1800.N1762",
+    "new_sha": "282ddcda48290c3f0609c358ed53535b4cbcd41736fa491da3ee285d20735ff1",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1763,
+    "key": "N1763",
+    "display_name": "CookDistanceScalarRegression",
+    "new_path": "LeanMathProofs/Range1751_1800/N1763.lean",
+    "new_ns": "LeanMathProofs.Range1751_1800.N1763",
+    "new_sha": "8d37710cc3a7c6d8f1aa8e9da8749a0cff98e6f5085853fac680ec4403569b17",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1764,
+    "key": "N1764",
+    "display_name": "ConwayMaxwellPoissonAdjacent",
+    "new_path": "LeanMathProofs/Range1751_1800/N1764.lean",
+    "new_ns": "LeanMathProofs.Range1751_1800.N1764",
+    "new_sha": "7197ac6c3fe01a753210abb8ed29af9bdff84cb221bd610cce1960a1946c6a79",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1765,
+    "key": "N1765",
+    "display_name": "HedgesBiasCorrectionRecurrence",
+    "new_path": "LeanMathProofs/Range1751_1800/N1765.lean",
+    "new_ns": "LeanMathProofs.Range1751_1800.N1765",
+    "new_sha": "ddae7bde30b3ee1281fc7dcc34523aee2581b5e9ef6a2c579fe72073f9152241",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1766,
+    "key": "N1766",
+    "display_name": "AnsariBradleyEvenScores",
+    "new_path": "LeanMathProofs/Range1751_1800/N1766.lean",
+    "new_ns": "LeanMathProofs.Range1751_1800.N1766",
+    "new_sha": "56bbac826d9691901b57a89df57cd4ee4ed1a4b089eeeaac6382a053999bb55c",
+    "dependencies": []
+  },
+  {
     "kind": "correction",
     "number": 1,
     "key": "C0001",
@@ -17697,6 +18297,16 @@
     "new_path": "Errata/C0063.lean",
     "new_ns": "LeanMathProofs.Corrections.C0063",
     "new_sha": "e75c5a8c456a3c6c2878f4a8dfaa145d31fa8d798c3e20d95aefe7652ed55212",
+    "dependencies": []
+  },
+  {
+    "kind": "correction",
+    "number": 64,
+    "key": "C0064",
+    "display_name": "OoTwoFactoredDominatingSetCount",
+    "new_path": "Errata/C0064.lean",
+    "new_ns": "LeanMathProofs.Corrections.C0064",
+    "new_sha": "9c6ea3cb83b8c816c36fdc6c386d760759633fc82fbc974692637cc020ece484",
     "dependencies": []
   },
   {

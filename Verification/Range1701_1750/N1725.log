@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1701_1750.N1725.paths_count' does not depend on any axioms
+'LeanMathProofs.Range1701_1750.N1725.total_turns' depends on axioms: [propext]
+'LeanMathProofs.Range1701_1750.N1725.answer' depends on axioms: [propext, Classical.choice, Quot.sound]

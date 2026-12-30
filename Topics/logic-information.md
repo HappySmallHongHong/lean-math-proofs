@@ -8,7 +8,7 @@
 |---:|---|---|---|---|---|
 | 1414 | [B25JournalPawelskiLemma17](../LeanMathProofs/Range1401_1450/N1414.lean) | For odd n, invariant self-dual monotone Boolean function for every permutation; subset representation and majority witness. | [source](../Sources/Range1401_1450.md#n1414) | [log](../Verification/Range1401_1450/N1414.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (52)
+## 专门公理体系专题 / Axiomatic studies (53)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -64,3 +64,4 @@
 | 1521 | [XGBoostLeafOptimum](../LeanMathProofs/Range1501_1550/N1521.lean) | Optimal regularized second-order tree leaf weight, exact excess objective and uniqueness for positive curvature. | [source](../Sources/Range1501_1550.md#n1521) | [log](../Verification/Range1501_1550/N1521.log) | ✓ |
 | 1691 | [ExpectedReciprocalRank](../LeanMathProofs/Range1651_1700/N1691.lean) | survival_step (r : ℕ → ℝ) (n : ℕ) : survival r (n+1) = survival r n*(1-r n); cascade_mass (r : ℕ → ℝ) (n : ℕ) : ∑ i ∈ Finset.range n,survival r i*r i = 1-survival r n; survival_non | [source](../Sources/Range1651_1700.md#n1691) | [log](../Verification/Range1651_1700/N1691.log) | ✓ |
 | 1692 | [ReciprocalRankFusion](../LeanMathProofs/Range1651_1700/N1692.lean) | adjacent_gain (k : ℝ) (r : ℕ) (hk : 0<k) : part k r-part k (r+1) = 1/((k+r)*(k+r+1)); monotone_rank (k : ℝ) (r t : ℕ) (hk : 0<k) (h : r≤t) : part k t ≤ part k r; dominance {ι : Typ | [source](../Sources/Range1651_1700.md#n1692) | [log](../Verification/Range1651_1700/N1692.log) | ✓ |
+| 1759 | [KleinbergBurstCost](../LeanMathProofs/Range1751_1800/N1759.lean) | triangle (γ n : ℝ) (i j k : ℕ) (hg : 0<γ) (hn : 1<n) : cost γ n i k ≤ cost γ n i j+cost γ n j k; monotone_exact (γ n : ℝ) (i j k : ℕ) (h : i≤j) (h' : j≤k) : cost γ n i k=cost γ n i | [source](../Sources/Range1751_1800.md#n1759) | [log](../Verification/Range1751_1800/N1759.log) | ✓ |
