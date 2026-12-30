@@ -1,0 +1,8 @@
+'LeanMathProofs.Range1701_1750.N1704.basket_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1704.basket_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1704.time_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1704.proportional_basket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1704.proportional_quantities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1704.factor_reversal_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

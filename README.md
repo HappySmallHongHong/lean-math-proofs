@@ -10,9 +10,10 @@ The public index uses one sequence: 1–50, 51–100, and so on. Source files, L
 
 ## Scope and counts
 
-- Numbered main sources: 1,702; 1,700 qualifying after bounded public screening, plus two historical excluded learning records. Renumbering creates no new discoveries or qualifying candidates.
-- Source categories: 580 competition/public-sheet problems, 560 journal propositions, 560 framework studies, two screening replacements.
+- Numbered main sources: 1,706; 1,700 qualifying after corrective bounded public screening and overlap audit, with six valid historical checked-but-excluded records. Renumbering creates no new discoveries or qualifying candidates.
+- Source categories: 580 competition/public-sheet problems, 560 journal propositions, 564 framework studies, two historical screening replacements (raw categories; six total excluded from qualifying count).
 - [Independent local corrections](Errata/README.md): 81 correction claims, 63 standalone companions; one [auxiliary semantic observation](QualityAudit/README.md) is separate from both counts.
+- [Retrospective direct-overlap audit](Evidence/Records/R0323.md): four earlier valid proofs excluded from repeat-free count; distinct replacements and earlier proof/log history preserved.
 - [Primary-source correspondence and prior-art provenance](Evidence/README.md) preserves prior and newly reviewed source labels, public URLs, source-specific mathematical targets, original document hashes and detailed historical and current bounded screening records.
 - [Fresh compiler verification](Verification/README.md) records current exact source and log SHA-256, actual strict exit codes, named axiom reports and aggregate check. Hosted workflow results are separate.
 - [Contribution guide](CONTRIBUTING.md) · [Release checklist](RELEASE_CHECKLIST.md) · [Catalogue guide](CATALOG.md).

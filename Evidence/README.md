@@ -26,3 +26,9 @@ Third-party source documents remain private; indexed-only formula checks are exp
 - [Journal source correspondence](Records/R0320.md)
 - [Framework source correspondence](Records/R0321.md)
 - [Current bounded screening, exclusions and hashes](Records/R0322.md)
+
+## Corrective count reconciliation & N1703–N1706
+
+- [Direct mathematical-core retrospective audit](Records/R0323.md)
+- [Distinct replacement source correspondence](Records/R0324.md)
+- [Bounded source and semantic screening](Records/R0325.md)

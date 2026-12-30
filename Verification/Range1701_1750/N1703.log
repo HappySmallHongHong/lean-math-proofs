@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1701_1750.N1703.nonzero_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1703.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1703.strict_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1703.linear_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1703.inverse_link' depends on axioms: [propext, Classical.choice, Quot.sound]

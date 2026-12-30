@@ -4,7 +4,8 @@ from pathlib import Path
 import argparse,csv,zipfile,io
 p=argparse.ArgumentParser();p.add_argument('--check',action='store_true');a=p.parse_args();root=Path(__file__).resolve().parent
 with (root/'CATALOG.csv').open(encoding='utf-8-sig',newline='') as f:rows=list(csv.DictReader(f))
-subject='数学lean形式化证明';flat=[f'# {subject} · 编号目录','',f'共 {len(rows)} 项，每 50 项一组；唯一连续编号。含两个历史排除记录，详见总清单。','', '[首页](README.md) · [主题](Topics/README.md) · [下载编号文件夹](编号文件夹.zip)','']
+excluded=sum(not r['counted'].startswith('yes') for r in rows)
+subject='数学lean形式化证明';flat=[f'# {subject} · 编号目录','',f'共 {len(rows)} 项，每 50 项一组；唯一连续编号。含 {excluded} 个历史排除记录，详见总清单。','', '[首页](README.md) · [主题](Topics/README.md) · [下载编号文件夹](编号文件夹.zip)','']
 home=[f'# {subject} · 编号目录','','[首页](../README.md) · [主题](../Topics/README.md)','','| 范围 | 项数 |','|---|---:|']
 pages={}
 for start in range(0,len(rows),50):

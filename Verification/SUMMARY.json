@@ -1,32 +1,45 @@
 {
-  "passed": 1766,
+  "passed": 1770,
   "failed": 0,
   "blocked": [],
   "failures": {},
-  "reports": 4594,
-  "standard": 4156,
+  "reports": 4617,
+  "standard": 4179,
   "axiom_free": 438,
   "lean_version": "Lean 4.19.0 (new direct logs x86_64 Linux; inherited exact earlier source/log receipts; full aggregate arm64 macOS)",
   "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
   "aggregate": {
     "exit": 0,
-    "source_sha": "4dca12e4c705708feacbdfbfab4ec5aadd49d3a8e4ff43360ed4eac86ea3df82",
+    "source_sha": "11e982186a8ffab1ae99b7570b929fbc3194cd35e3c44c31d7a7aa8dc9680ba3",
     "log_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "olean_sha": "459bf6b3c3691186e03d91b73c1fef381816c2206e68082ed0ce77f850abc44e"
+    "olean_sha": "b5782869055e4eeafa5ea4fc4d6eab5b900fedd3595f77ad88b46cdb84509a32"
   },
   "all_pass": true,
-  "new_fresh_files": 61,
-  "new_main": 60,
-  "new_correction": 1,
-  "inherited_exact_source_log_rows": 1705,
-  "inherited_historical_object_hash_matches": 1645,
-  "inherited_prior_mac_status_and_named_log_matches_new_object_hash": 60,
+  "new_fresh_files": 4,
+  "new_main": 4,
+  "new_correction": 0,
+  "inherited_exact_source_log_rows": 1766,
+  "inherited_prior_object_hash_matches": 1766,
   "new_linux_stack_kib": 1024,
-  "new_mac_strict_exit0": 61,
+  "new_mac_strict_exit0": 4,
   "new_mac_stack_kib": 1024,
   "new_mac_single_worker": true,
-  "inherited_old_hosted_main": "de24dd5c32589f4c9c4f30b6b1ff6a2d419afcf9",
-  "inherited_old_hosted_run": 52506021790,
+  "inherited_old_hosted_main": "f96116602bd70be0e09bd9ccd8d0eabf4a963a11",
+  "inherited_old_hosted_run": 52521763684,
+  "inherited_old_hosted_job": 162492697221,
+  "inherited_old_hosted_raw_sha256": "4854a56f5f5fd133b9cddaf814fcf5ba9ad1e0ccac1b1dd7b1e14cf51c30dd02",
+  "retrospective_raw_main": 1702,
+  "retrospective_qualified": 1696,
+  "retrospective_excluded": [
+    1,
+    124,
+    1675,
+    1683,
+    1693,
+    1695
+  ],
+  "candidate_raw_main": 1706,
+  "candidate_qualified_pending_hosted": 1700,
   "portable_previous_fix": {
     "module": "N1526",
     "prior_failed_hosted_run": 52486093622,
@@ -39,6 +52,6 @@
     "olean_sha": "312443fe911379f883cc9df611fc6c034dfe5f18b24bfd801fa89a303d6a8c41",
     "hosted_rerun_status": "SUCCESS on prior accepted main fbec0bbb761c61e5e8dc59fdaa2f8b887bd4f349; run 52492589255 job 162394190367"
   },
-  "hosted_ci_status": "separate gate for current candidate",
-  "actual_mac_receipt_archive_sha256": "faef006b43262685e747b0abe4640c1b4398ec1ee3bdf82e04601650a86a8b26"
+  "hosted_ci_status": "separate gate for current corrective candidate",
+  "actual_mac_receipt_archive_sha256": "e0fa503e1bbded7dfaeed6550b58b7f325372b0283738d6ebad2cf3fcde50fc4"
 }
