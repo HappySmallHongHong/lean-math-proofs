@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1751_1800.N1754.strict_indirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1754.triangle_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

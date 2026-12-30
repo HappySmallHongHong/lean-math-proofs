@@ -1,6 +1,6 @@
 # Independently checked mathematical corrections / 独立数学勘误
 
-81 source-local claims; 63 standalone companions. These are separate from the 1,706 numbered main modules and do not increase the 1,700 qualifying total. No official endorsement or whole-paper invalidity is claimed.
+83 source-local claims; 64 standalone companions. These are separate from the 1,766 numbered main modules and do not increase the 1,760 qualifying total. No official endorsement or whole-paper invalidity is claimed.
 
 | claim ID | Paper / 文献 | Precise issue | Verified correction |
 |---|---|---|---|
@@ -85,6 +85,8 @@
 | E0079 | [Pirzada et al. (2026), Theorem 3.1 proof](Notes/R0072.md) | Printed 4c²c instead of 4a²c in M′22 | Correct determinant and exact counterexample |
 | E0080 | [Sugeng et al. (2026), Theorem 2.1 proof](Notes/R0073.md) | Printed theorem-reference congruence 1 instead of 2 mod 4 | Exact order congruence and obstruction |
 | E0081 | [Sugeng et al. (2026), Theorem 2.1 proof](Notes/R0073.md) | Printed preamble case partition differs from detailed cases | Exact corrected partition |
+| E0082 | [Oo et al. (2026), Theorem 2.1](Notes/R0074.md) | 2×4 generating-series coefficient counts five factor witnesses, not four distinct vertex sets | Exact all-1024-edge-subset finite counterexample and four distinct supports |
+| E0083 | [HMMT February 2026 Guts Q26 solution](Notes/R0075.md) | Large preceding displacement wording 1/2 instead of exact 1/4 in fourth-step example | Correct local event and unchanged official answer, verified within N1722 |
 
 ## Standalone numbered proofs and fresh logs
 
@@ -153,3 +155,4 @@
 | [C0061](C0061.lean) | ZuoRenDecreasingPowerRatio | [log](../Verification/Corrections/C0061.log) |
 | [C0062](C0062.lean) | ZuoRenSignedPowerGap | [log](../Verification/Corrections/C0062.log) |
 | [C0063](C0063.lean) | PirzadaSignedMinorTypographicalCorrections | [log](../Verification/Corrections/C0063.log) |
+| [C0064](C0064.lean) | OoTwoFactoredDominatingSetCount | [log](../Verification/Corrections/C0064.log) |

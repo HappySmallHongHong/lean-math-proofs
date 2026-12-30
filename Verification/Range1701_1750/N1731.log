@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1701_1750.N1731.no_earlier' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1731.exact2' does not depend on any axioms
+'LeanMathProofs.Range1701_1750.N1731.exact3' does not depend on any axioms
+'LeanMathProofs.Range1701_1750.N1731.exact4' does not depend on any axioms
+'LeanMathProofs.Range1701_1750.N1731.exact6' does not depend on any axioms
+'LeanMathProofs.Range1701_1750.N1731.lcm_case' depends on axioms: [propext]
+'LeanMathProofs.Range1701_1750.N1731.return_repeats' depends on axioms: [propext]

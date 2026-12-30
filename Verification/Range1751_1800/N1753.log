@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1751_1800.N1753.swapped_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1753.swapped_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1753.weighted_group_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1753.crossing_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

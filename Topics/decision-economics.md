@@ -11,7 +11,7 @@
 | 1490 | [DanaiVectorSubtractionPPositions](../LeanMathProofs/Range1451_1500/N1490.lean) | Exact residue-class P-position classification of the four permitted subtraction moves, with well-founded outcome uniqueness. | [source](../Sources/Range1451_1500.md#n1490) | [log](../Verification/Range1451_1500/N1490.log) | ✓ |
 | 1491 | [DanaiVersionBSmallPiles](../LeanMathProofs/Range1451_1500/N1491.lean) | Version B, at most three tokens per pile: count-vector classification including empty terminal, unioption and alloption transitions and unique outcome recurrence. Distinct game fro | [source](../Sources/Range1451_1500.md#n1491) | [log](../Verification/Range1451_1500/N1491.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (110)
+## 专门公理体系专题 / Axiomatic studies (111)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -125,3 +125,4 @@
 | 1693 | [BennetPriceIndicator](../LeanMathProofs/Range1651_1700/N1693.lean) | exact_decomposition {ι : Type*} (s : Finset ι) (p0 p1 q0 q1 : ι → ℝ) : price s p0 p1 q0 q1 + quantity s p0 p1 q0 q1 = ∑ i ∈ s, (p1 i*q1 i-p0 i*q0 i); reversal {ι : Type*} (s : Fins | [source](../Sources/Range1651_1700.md#n1693) | [log](../Verification/Range1651_1700/N1693.log) | excluded |
 | 1694 | [SatoVartiaIndex](../LeanMathProofs/Range1651_1700/N1694.lean) | logmean_positive (a b : ℝ) (ha : 0<a) (hb : 0<b) : 0<logmean a b; logmean_symmetric (a b : ℝ) : logmean a b = logmean b a; normalized {ι : Type*} (s : Finset ι) (a b : ι → ℝ) (hn : | [source](../Sources/Range1651_1700.md#n1694) | [log](../Verification/Range1651_1700/N1694.log) | ✓ |
 | 1704 | [WalshGeometricQuantityBasket](../LeanMathProofs/Range1701_1750/N1704.lean) | basket_pos; basket_symm; time_reversal; proportional_basket; proportional_quantities; factor_reversal_counterexample. Geometric quantity-weight basket index; positive denominator,  | [source](../Sources/Range1701_1750.md#n1704) | [log](../Verification/Range1701_1750/N1704.log) | ✓ |
+| 1756 | [ClercConstrictionFactor](../LeanMathProofs/Range1751_1800/N1756.lean) | positive_form (φ : ℝ) (h : 4<φ) : chi φ=2/(φ-2+Real.sqrt (φ*(φ-4))); factor_interval (φ : ℝ) (h : 4<φ) : 0<chi φ ∧ chi φ<1; characteristic_identity (φ : ℝ) (h : 4<φ) : (chi φ)^2-(φ | [source](../Sources/Range1751_1800.md#n1756) | [log](../Verification/Range1751_1800/N1756.log) | ✓ |

@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1701_1750.N1707.third_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1707.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]

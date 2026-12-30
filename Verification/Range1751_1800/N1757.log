@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1751_1800.N1757.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1757.gap_from_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1757.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1757.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

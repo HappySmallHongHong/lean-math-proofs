@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1751_1800.N1756.positive_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1756.factor_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1756.characteristic_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1756.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

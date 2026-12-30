@@ -8,7 +8,7 @@
 |---:|---|---|---|---|---|
 | 1239 | [COMC1999B2](../LeanMathProofs/Range1201_1250/N1239.lean) | Odd bd+cd excludes a factorization x³+bx²+cx+d=(x+r)(x²+px+q) with integer coefficients. Coefficient identities reduce in ZMod 2; also direct functional-factorization theorem. | [source](../Sources/Range1201_1250.md#n1239) | [log](../Verification/Range1201_1250/N1239.log) | ✓ |
 
-## 期刊与论文命题 / Journal propositions (37)
+## 期刊与论文命题 / Journal propositions (43)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -49,6 +49,12 @@
 | 1675 | [PirzadaThreeBlockCharacteristic](../LeanMathProofs/Range1651_1700/N1675.lean) | Exact 3×3 signed equitable quotient characteristic determinant; no eigenvalue multiplicity or graph realization. | [source](../Sources/Range1651_1700.md#n1675) | [log](../Verification/Range1651_1700/N1675.log) | excluded |
 | 1676 | [PirzadaNetLaplacianQuotientVectors](../LeanMathProofs/Range1651_1700/N1676.lean) | Four-block net Laplacian block-constant quotient: displayed constant zero vector, two contrast eigenvectors at n−2(a+b+c), outer-block vector at n. Exact multiplication, no multipl | [source](../Sources/Range1651_1700.md#n1676) | [log](../Verification/Range1651_1700/N1676.log) | ✓ |
 | 1680 | [PirzadaFourBlockCharacteristic](../LeanMathProofs/Range1651_1700/N1680.lean) | Exact ordinary signed four-block quotient characteristic determinant with printed C1/C0, including −4b²c. No spectrum multiplicity or graph existence assertion; final theorem formu | [source](../Sources/Range1651_1700.md#n1680) | [log](../Verification/Range1651_1700/N1680.log) | ✓ |
+| 1727 | [GuRepunitGeneratorMinimality](../LeanMathProofs/Range1701_1750/N1727.lean) | Exact source scaled generators t_i=C b^i−1 with C=(b−1)b^(k+n)+b^n: no earlier nonnegative integer combination represents t_j for 1≤j≤k+n, proven by sum congruence and magnitude. S | [source](../Sources/Range1701_1750.md#n1727) | [log](../Verification/Range1701_1750/N1727.log) | ✓ |
+| 1729 | [AliabadiVerticalDigitCancellation](../LeanMathProofs/Range1701_1750/N1729.lean) | Exact same-position digit deletion ratio iff source linear constraint, with nonzero denominators and positive base power B. Example 166/664→16/64; no rarity/asymptotic claim. Publi | [source](../Sources/Range1701_1750.md#n1729) | [log](../Verification/Range1701_1750/N1729.log) | ✓ |
+| 1733 | [KushwahUnitGraphBipartition](../LeanMathProofs/Range1701_1750/N1733.lean) | For distinct primes p,q, nonzero zero-divisor classes positive multiples of p below pq and of q below pq have no intra-class unit sum and every cross-class sum divisible by neither | [source](../Sources/Range1701_1750.md#n1733) | [log](../Verification/Range1701_1750/N1733.log) | ✓ |
+| 1734 | [EgeciogluGroupCompositionColoring](../LeanMathProofs/Range1701_1750/N1734.lean) | Ordered additive-group prefix walk and adjacent-difference map are mutual inverse on words with fixed start; consecutive colors differ iff components nonzero, terminal color equals | [source](../Sources/Range1701_1750.md#n1734) | [log](../Verification/Range1701_1750/N1734.log) | ✓ |
+| 1736 | [AllaganPrismCassiniQuartics](../LeanMathProofs/Range1701_1750/N1736.lean) | Exact source prism eigenvalue polynomials centered z−3/2 with a²=3/4, squared complex moduli equal explicit real polynomials; exact iff two quartic tie equations and nontrivial z=2 | [source](../Sources/Range1701_1750.md#n1736) | [log](../Verification/Range1701_1750/N1736.log) | ✓ |
+| 1737 | [BaginskiDoubleCompleteMapping243](../LeanMathProofs/Range1701_1750/N1737.lean) | Exact printed explicit n=4,m=27 mapping on Z3×Z81, 243 elements. Actual kernel-proved inverse table and bounds for all σ, σ+x, σ+2x; all three are bijections. Source exponent and p | [source](../Sources/Range1701_1750.md#n1737) | [log](../Verification/Range1701_1750/N1737.log) | ✓ |
 
 ## 专门公理体系专题 / Axiomatic studies (108)
 

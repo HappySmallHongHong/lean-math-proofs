@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1701_1750.N1708.bounded_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1708.two_smallest' depends on axioms: [propext, Classical.choice, Quot.sound]

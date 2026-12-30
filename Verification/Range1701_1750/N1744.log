@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1701_1750.N1744.tails_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1744.complete_good' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1744.recover' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1744.complete_injective' does not depend on any axioms
+'LeanMathProofs.Range1701_1750.N1744.complete_length' does not depend on any axioms
+'LeanMathProofs.Range1701_1750.N1744.parity_example' does not depend on any axioms

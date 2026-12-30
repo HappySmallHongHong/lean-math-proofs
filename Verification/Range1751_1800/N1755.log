@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1751_1800.N1755.source_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1755.dangling_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1755.nonconstant_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

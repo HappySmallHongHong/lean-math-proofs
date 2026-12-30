@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1751_1800.N1765.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1765.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1765.even_step_increase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1765.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

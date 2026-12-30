@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Numbered directory](../编号目录.md)
 
-## 竞赛与公开题单 / Competition problems (12)
+## 竞赛与公开题单 / Competition problems (13)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -18,6 +18,7 @@
 | 1525 | [CIMC2026A5LeakingTanks](../LeanMathProofs/Range1501_1550/N1525.lean) | Two 650 L tanks start 20 L and 0 L at time zero; fills and timed leaks give exactly 4, 55, 135 minutes of equal volumes. Piecewise volumes follow rates and shutoff; bounds over 0.. | [source](../Sources/Range1501_1550.md#n1525) | [log](../Verification/Range1501_1550/N1525.log) | ✓ |
 | 1646 | [CLMC2026B5QuarticMinimum](../LeanMathProofs/Range1601_1650/N1646.lean) | L11: theorem lower (x : ℝ) : -16 ≤ f x; L12: theorem attained : f (Real.sqrt 5) = -16 | [source](../Sources/Range1601_1650.md#n1646) | [log](../Verification/Range1601_1650/N1646.log) | ✓ |
 | 1653 | [CLMC2025C1TrigRatio](../LeanMathProofs/Range1651_1700/N1653.lean) | L10: theorem ratio (x : ℝ) (hx : 0<x) (hx2 : x<Real.pi/2) (h : (Real.sin x+1)/Real.cos x=4/3) : (Real.cos x+1)/Real.sin x=7 | [source](../Sources/Range1651_1700.md#n1653) | [log](../Verification/Range1651_1700/N1653.log) | ✓ |
+| 1721 | [HMMT2026FebGuts26Q12LogCycle](../LeanMathProofs/Range1701_1750/N1721.lean) | L14: theorem constant_product (a b c d : ℝ) (ha:0<a) (hb:0<b) (hc:0<c) (hd:0<d) (hac:a*c=100) (hbd:b*d=101) : a ^ log10 b * b ^ log10 c * c ^ log10 d * d ^ log10 a = 10201; L33: th | [source](../Sources/Range1701_1750.md#n1721) | [log](../Verification/Range1701_1750/N1721.log) | ✓ |
 
 ## 期刊与论文命题 / Journal propositions (199)
 
