@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1801_1850.N1827.shift_valid' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1827.unshift_valid' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1827.inverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1827.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1827.witness' does not depend on any axioms
+'LeanMathProofs.Range1801_1850.N1827.source_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1827.adjacent_prefix_gap' depends on axioms: [propext, Quot.sound]

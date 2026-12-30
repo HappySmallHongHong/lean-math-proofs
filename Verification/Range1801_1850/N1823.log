@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1801_1850.N1823.variance_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1823.gms_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1823.zero_iff_same_local_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1801_1850.N1823.uniform_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1823.actual_gradient_signals' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1751_1800.N1785.row_spec' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1785.neighbor_spec' depends on axioms: [propext]
+'LeanMathProofs.Range1751_1800.N1785.count' depends on axioms: [propext]

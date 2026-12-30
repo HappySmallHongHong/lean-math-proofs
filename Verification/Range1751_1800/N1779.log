@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1751_1800.N1779.bounded' depends on axioms: [propext]
+'LeanMathProofs.Range1751_1800.N1779.first_three' depends on axioms: [propext, Quot.sound]

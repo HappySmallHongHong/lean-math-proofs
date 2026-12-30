@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1801_1850.N1824.zero_iff_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1824.parity_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1824.nonconstant_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

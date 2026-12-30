@@ -224,7 +224,7 @@
 | 1522 | [XuWangChenPadeExponential](../LeanMathProofs/Range1501_1550/N1522.lean) | Exact rational Padé bounds on exp(y) for 0<y<1 with denominator positivity, derivatives and strict-log comparison. | [source](../Sources/Range1501_1550.md#n1522) | [log](../Verification/Range1501_1550/N1522.log) | ✓ |
 | 1558 | [OmarExplicit48thRootBound](../LeanMathProofs/Range1551_1600/N1558.lean) | Explicit c=17,t=48 candidate bound (48!)^(1/48)·15^(17/48)/17<72/25, not asymptotic infimum. | [source](../Sources/Range1551_1600.md#n1558) | [log](../Verification/Range1551_1600/N1558.log) | ✓ |
 
-## 专门公理体系专题 / Axiomatic studies (14)
+## 专门公理体系专题 / Axiomatic studies (15)
 
 | No. | Module | Formal target | Source | Log | Counted |
 |---:|---|---|---|---|---|
@@ -242,3 +242,4 @@
 | 1425 | [BevertonHoltRecurrence](../LeanMathProofs/Range1401_1450/N1425.lean) | Abstract positive real recurrence rKx/(K+(r−1)x), r>1,K,x>0. Unique positive fixed point K, reciprocal affine linearization. No application to biological systems or global converge | [source](../Sources/Range1401_1450.md#n1425) | [log](../Verification/Range1401_1450/N1425.log) | ✓ |
 | 1511 | [PiyavskiiShubertInterval](../LeanMathProofs/Range1501_1550/N1511.lean) | Two-endpoint Lipschitz lower-bound candidate minimization and placement | [source](../Sources/Range1501_1550.md#n1511) | [log](../Verification/Range1501_1550/N1511.log) | ✓ |
 | 1515 | [SplineSpectralDF](../LeanMathProofs/Range1501_1550/N1515.lean) | Nonnegative smoothing spectrum: effective degrees of freedom monotonicity, strict if positive spectrum exists. | [source](../Sources/Range1501_1550.md#n1515) | [log](../Verification/Range1501_1550/N1515.log) | ✓ |
+| 1824 | [BrennerParityKernel](../LeanMathProofs/Range1801_1850/N1824.lean) | zero_iff_steps (n : ℕ) (x : ℕ → ℝ) : energy n x=0 ↔ ∀ i<n, x (i+2)=x i; parity_constant (n : ℕ) (x : ℕ → ℝ) (h : energy n x=0) (k r : ℕ) (hk : 2*k+r<n+2) : x (2*k+r)=x r; nonconsta | [source](../Sources/Range1801_1850.md#n1824) | [log](../Verification/Range1801_1850/N1824.log) | ✓ |

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1801_1850.N1821.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1821.zero_characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1821.dependence_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1821.same_marginal_multisets' depends on axioms: [propext, Classical.choice, Quot.sound]

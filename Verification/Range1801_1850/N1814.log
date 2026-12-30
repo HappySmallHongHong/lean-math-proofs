@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1801_1850.N1814.row_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1814.column_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1814.determinant_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1814.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1814.nonadditive_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

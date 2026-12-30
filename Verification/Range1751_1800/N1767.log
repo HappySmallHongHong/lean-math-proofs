@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1751_1800.N1767.count_good' does not depend on any axioms
+'LeanMathProofs.Range1751_1800.N1767.probability' depends on axioms: [propext, Classical.choice, Quot.sound]

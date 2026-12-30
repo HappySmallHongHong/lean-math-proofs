@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1801_1850.N1813.stationary_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1813.hitting_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1813.constant_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1813.sharp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1813.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1813.return_time' depends on axioms: [propext, Classical.choice, Quot.sound]

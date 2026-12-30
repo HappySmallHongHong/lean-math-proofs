@@ -1,0 +1,3 @@
+'LeanMathProofs.Corrections.C0066.paired_dominating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0066.residual_independent' does not depend on any axioms
+'LeanMathProofs.Corrections.C0066.printed_counterexample' does not depend on any axioms

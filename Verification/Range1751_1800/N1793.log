@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1751_1800.N1793.right_center_obstruction' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1793.left_center_obstruction' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1793.mixed_degree_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1793.K43_obstruction' depends on axioms: [propext]

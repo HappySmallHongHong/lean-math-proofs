@@ -1,0 +1,5 @@
+'LeanMathProofs.Corrections.C0065.leaf_pairs' depends on axioms: [propext]
+'LeanMathProofs.Corrections.C0065.star_no_two' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Corrections.C0065.star_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Corrections.C0065.triangle_one' depends on axioms: [propext]
+'LeanMathProofs.Corrections.C0065.triangle_has_three_edges' depends on axioms: [propext]

@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1751_1800.N1770.word_spec' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1770.counts' does not depend on any axioms
+'LeanMathProofs.Range1751_1800.N1770.answer' depends on axioms: [propext]
+'LeanMathProofs.Range1751_1800.N1770.table_exact' does not depend on any axioms
+'LeanMathProofs.Range1751_1800.N1770.distinct_numbers' does not depend on any axioms
+'LeanMathProofs.Range1751_1800.N1770.exact_count' does not depend on any axioms

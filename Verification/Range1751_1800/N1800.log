@@ -1,0 +1,2 @@
+'LeanMathProofs.Range1751_1800.N1800.factors' does not depend on any axioms
+'LeanMathProofs.Range1751_1800.N1800.all_nonpartner_edges' depends on axioms: [propext, Classical.choice, Quot.sound]

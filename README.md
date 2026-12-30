@@ -10,10 +10,10 @@ The public index uses one sequence: 1–50, 51–100, and so on. Source files, L
 
 ## Scope and counts
 
-- Numbered main sources: 1,766; 1,760 qualifying after bounded public and semantic core screening (current hosted verification is separate), with six valid historical checked-but-excluded records. Renumbering creates no new discoveries or qualifying candidates.
-- Source categories: 600 competition/public-sheet problems, 580 journal propositions, 584 framework studies, two historical screening replacements (raw categories; six total excluded from qualifying count).
-- [Independent local corrections](Errata/README.md): 83 correction claims, 64 standalone companions; one [auxiliary semantic observation](QualityAudit/README.md) is separate from both counts.
-- [Retrospective direct-overlap audit](Evidence/Records/R0323.md): four earlier valid proofs excluded from repeat-free count; distinct replacements and earlier proof/log history preserved.
+- Numbered main sources: 1,827; 1,820 qualifying after bounded public and semantic core screening (current hosted verification is separate), with seven valid historical checked-but-excluded records. Renumbering creates no new discoveries or qualifying candidates.
+- Source categories: 620 competition/public-sheet problems, 601 journal propositions, 604 framework studies, two historical screening replacements (raw categories; seven total excluded from qualifying count).
+- [Independent local corrections](Errata/README.md): 85 correction claims, 66 standalone companions; one [auxiliary semantic observation](QualityAudit/README.md) is separate from both counts.
+- [Retrospective direct-overlap audit](Evidence/Records/R0323.md): four earlier valid proofs excluded from repeat-free count; distinct replacements and earlier proof/log history preserved. The [N0061 retrospective public overlap and source retraction](Evidence/Records/R0334.md) adds one further historical nonqualifying entry, independently valid proof unchanged, with a distinct replacement N1827.
 - [Primary-source correspondence and prior-art provenance](Evidence/README.md) preserves prior and newly reviewed source labels, public URLs, source-specific mathematical targets, original document hashes and detailed historical and current bounded screening records.
 - [Fresh compiler verification](Verification/README.md) records current exact source and log SHA-256, actual strict exit codes, named axiom reports and aggregate check. Hosted workflow results are separate.
 - [Contribution guide](CONTRIBUTING.md) · [Release checklist](RELEASE_CHECKLIST.md) · [Catalogue guide](CATALOG.md).

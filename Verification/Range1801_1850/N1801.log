@@ -1,0 +1,8 @@
+'LeanMathProofs.Range1801_1850.N1801.lower6_red' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1801.lower6_blue' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1801.lower7_blue' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1801.red_copy_no_hub_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1801.three_disjoint_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanMathProofs.Range1801_1850.N1801.source_eight' depends on axioms: [propext, Classical.choice, Quot.sound]

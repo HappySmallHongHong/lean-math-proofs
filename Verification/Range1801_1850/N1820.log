@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1801_1850.N1820.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1820.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1820.switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1820.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

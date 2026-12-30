@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1801_1850.N1826.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1826.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1826.unique_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1826.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1826.two_point_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

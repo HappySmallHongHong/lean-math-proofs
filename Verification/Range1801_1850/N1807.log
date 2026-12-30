@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1801_1850.N1807.residual_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1807.zero_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1807.aligned_and_reversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1807.distinct_range_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1807.source_rank_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

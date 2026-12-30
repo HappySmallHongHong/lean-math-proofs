@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1751_1800.N1792.involution' does not depend on any axioms
+'LeanMathProofs.Range1751_1800.N1792.complement' does not depend on any axioms
+'LeanMathProofs.Range1751_1800.N1792.unique_z_side' depends on axioms: [propext, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1792.necessary_pure' depends on axioms: [propext, Classical.choice, Quot.sound]

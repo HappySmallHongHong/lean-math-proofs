@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1801_1850.N1806.independent_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1806.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1806.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

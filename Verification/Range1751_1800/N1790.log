@@ -1,0 +1,6 @@
+'LeanMathProofs.Range1751_1800.N1790.path_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1790.exact_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1790.permutation_invariance' does not depend on any axioms
+'LeanMathProofs.Range1751_1800.N1790.class_counts' depends on axioms: [propext]
+'LeanMathProofs.Range1751_1800.N1790.rename_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1790.orbit_representative' depends on axioms: [propext, Classical.choice, Quot.sound]

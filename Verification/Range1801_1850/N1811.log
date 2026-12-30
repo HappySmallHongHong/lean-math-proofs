@@ -1,0 +1,5 @@
+'LeanMathProofs.Range1801_1850.N1811.residual_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1811.sign_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1811.unique_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1811.iterate_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1801_1850.N1811.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

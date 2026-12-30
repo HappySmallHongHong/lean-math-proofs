@@ -1,0 +1,3 @@
+'LeanMathProofs.Range1751_1800.N1780.term_tel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1780.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1780.answer' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LeanMathProofs.Range1751_1800.N1784.stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1784.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1784.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1751_1800.N1784.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
