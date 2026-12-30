@@ -1,0 +1,7 @@
+'LeanMathProofs.Range1701_1750.N1706.complement_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1706.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1706.valid_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1706.strict_monotonicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathProofs.Range1701_1750.N1706.zero_proportion_size_dependence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

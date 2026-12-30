@@ -17028,6 +17028,46 @@
     "dependencies": []
   },
   {
+    "kind": "main",
+    "number": 1703,
+    "key": "N1703",
+    "display_name": "ArandaOrdazSymmetricLink",
+    "new_path": "LeanMathProofs/Range1701_1750/N1703.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1703",
+    "new_sha": "06fed3ded598a49f6f26123e94e7f65d054ff044a71e37f523f2391532d157c7",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1704,
+    "key": "N1704",
+    "display_name": "WalshGeometricQuantityBasket",
+    "new_path": "LeanMathProofs/Range1701_1750/N1704.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1704",
+    "new_sha": "05fe21dd9ee108f2a6c00ff6db57d7a19cc26c2f8796917966c0df19242b1614",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1705,
+    "key": "N1705",
+    "display_name": "TweedieInteriorUnitDeviance",
+    "new_path": "LeanMathProofs/Range1701_1750/N1705.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1705",
+    "new_sha": "b9be4a7e96021ab9ef61a288d21a2ddbb233deb82399e4388492529f194cce3d",
+    "dependencies": []
+  },
+  {
+    "kind": "main",
+    "number": 1706,
+    "key": "N1706",
+    "display_name": "FreemanTukeyBinomialArcsine",
+    "new_path": "LeanMathProofs/Range1701_1750/N1706.lean",
+    "new_ns": "LeanMathProofs.Range1701_1750.N1706",
+    "new_sha": "5e0a5237a86eeabbf99ef21ef69f3ccf5f86e22b4677a900d9a5c207dd66c6b4",
+    "dependencies": []
+  },
+  {
     "kind": "correction",
     "number": 1,
     "key": "C0001",
